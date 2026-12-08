@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prepper Disk TR</title>
+<style>
+  body { margin:0; font:16px/1.5 system-ui, sans-serif; background:#f6f7f9; color:#1a1a1a; }
+  header { background:#1f2a36; color:#fff; padding:16px; }
+  header h1 { margin:0; font-size:20px; }
+  main { padding:16px; max-width:640px; margin:auto; }
+  input { width:100%; font-size:18px; padding:12px; border-radius:10px; border:1px solid #ccc; }
+  .kart { background:#fff; border-radius:12px; padding:16px; margin-top:16px; box-shadow:0 1px 3px #0001; }
+  .uyari { background:#fff3cd; }
+  code { background:#eee; padding:1px 4px; border-radius:4px; }
+  footer { font-size:13px; color:#666; text-align:center; padding:24px; }
+</style>
+</head>
+<body>
+  <header><h1>Prepper Disk TR · Tam mod</h1></header>
+  <main>
+    <input id="soru" placeholder="Ne arıyorsun? (ör. kanama, en yakın hastane)" disabled>
+    <div class="kart uyari">
+      Bu cihaz tıbbi teşhis koymaz. <b>112'ye ulaşabiliyorsan önce ara.</b>
+    </div>
+    <div class="kart">
+      <b>Cihaz durumu</b>
+      <pre id="durum">yükleniyor…</pre>
+    </div>
+    <div class="kart">
+      <b>Geliştirme notu</b><br>
+      Arama ve asistan Aşama 1–2'de bağlanacak. Cihaz ekranı için <a href="/basit/">/basit/</a>,
+      API için <a href="/docs">/docs</a>.
+    </div>
+  </main>
+  <footer>Harita verisi © OpenStreetMap katkıcıları · İçerik kaynakları için atıf sayfası (yakında)</footer>
+<script>
+fetch('/api/durum').then(r => r.json())
+  .then(d => document.getElementById('durum').textContent = JSON.stringify(d, null, 2))
+  .catch(() => document.getElementById('durum').textContent = 'Sunucuya ulaşılamadı');
+</script>
+</body>
+</html>

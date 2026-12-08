@@ -1,0 +1,13 @@
+# Çekirdek
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pyyaml>=6.0
+
+# Geliştirme / test
+pytest>=8.0
+httpx>=0.27
+
+# --- İleride (ilgili aşamada yorumu kaldır) ---
+# python-frontmatter>=1.1    # Aşama 1: kart dosyalarındaki YAML başlığını okumak
+# rapidfuzz>=3.9             # Aşama 1: yazım hatası toleransı ("hastahane")
+# libzim>=3.4                # Aşama 3: ZIM'den doğrudan okuma (kiwix-serve yerine)

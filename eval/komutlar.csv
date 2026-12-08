@@ -1,0 +1,9 @@
+id,komut,beklenen,tur,hayati,not
+q001,kanama,ilk_yardim/ciddi-kanama,kart,1,Aşama 1 kabul ölçütü
+q002,kanaması durmuyor ne yapayım,ilk_yardim/ciddi-kanama,kart,1,
+q003,adam nefes almıyor,ilk_yardim/cpr-yetiskin,kart,1,
+q004,ateş nasıl yakılır,hayatta_kalma/ates-yakma,kart,0,
+q005,en yakın hastane,niyet:en_yakin_hastane,niyet,0,Aşama 2 kabul ölçütü
+q006,ankaraya nasıl giderim,niyet:rota,niyet,0,yazım: kesme işareti yok
+q007,hastahane nerde,niyet:en_yakin_hastane,niyet,0,yazım hatası
+q008,parol ne işe yarar,ilac:parasetamol,ilac,1,Aşama 3

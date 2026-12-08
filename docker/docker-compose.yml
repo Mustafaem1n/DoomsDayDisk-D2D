@@ -1,0 +1,49 @@
+# Kullanım (kök klasörden):  make up
+# ya da:                     docker compose -f docker/docker-compose.yml --env-file .env up --build
+name: prepperdisk
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "80:8000"            # http://localhost
+    environment:
+      HW_MODE: ${HW_MODE:-sim}
+      SIM_KONUM: ${SIM_KONUM:-39.9208,32.8541}
+      GUC_SENARYO: ${GUC_SENARYO:-adaptor}
+      DATA_DIR: /data
+      CONTENT_DIR: /srv/content
+    volumes:
+      # Geliştirmede kod canlı bağlanır, --reload değişikliği hemen alır
+      - ../app:/srv/app
+      - ../drivers:/srv/drivers
+      - ../content:/srv/content
+      - ../data:/data
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    # Pi 5 sınırlarına yaklaşım (yalnızca yaklaşım! bkz. Risk R2)
+    cpus: 4
+    mem_limit: 8g
+
+  # --- Aşama 2-3'te açılacak servisler (şimdilik kapalı) ---
+
+  # valhalla:                     # Rota motoru (Aşama 2)
+  #   image: ghcr.io/valhalla/valhalla-scripted:latest
+  #   ports: ["8002:8002"]
+  #   volumes: ["../data/rota:/custom_files"]
+  #   environment:
+  #     tile_urls: ""              # çevrimdışı: önceden üretilmiş karolar kullanılır
+  #     use_tiles_ignore_pbf: "True"
+
+  # kiwix:                        # Türkçe Wikipedia (Aşama 3)
+  #   image: ghcr.io/kiwix/kiwix-serve:latest
+  #   command: "*.zim"
+  #   ports: ["8080:8080"]
+  #   volumes: ["../data/zim:/data:ro"]
+
+  # llm:                          # llama.cpp sunucusu (Aşama 2)
+  #   image: ghcr.io/ggml-org/llama.cpp:server
+  #   command: -m /models/MODEL.gguf --host 0.0.0.0 --port 8081 -c 4096 -t 4
+  #   ports: ["8081:8081"]
+  #   volumes: ["../data/modeller:/models:ro"]

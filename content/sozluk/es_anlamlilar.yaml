@@ -1,0 +1,17 @@
+# Arama için eş anlamlılar ve yaygın yazım hataları.
+# Biçim:  ana_kelime: [eş anlamlı / yazım hatası listesi]
+# Arama servisi sorgudaki her kelimeyi bu listeye göre genişletir.
+# Ana kelimeyi Türkçe karakterli yazın; arama zaten ı/i, ş/s katlaması yapar.
+
+hastane: [hastahane, hastene, acil, acil servis, sağlık ocağı, doktor]
+kanama: [kan, kanıyor, kan akıyor, kan kaybı]
+kalp masajı: [cpr, canlandırma, suni teneffüs, kalp durması]
+boğulma: [nefes alamıyor, tıkandı, heimlich, lokma kaçtı]
+yanık: [yandı, haşlandı, kaynar su]
+kırık: [kemik kırıldı, çıkık, burkulma]
+deprem: [sarsıntı, zelzele, enkaz]
+su: [içme suyu, su arıtma, temiz su]
+ateş: [ateş yakmak, kamp ateşi, odun]
+eczane: [ilaç, nöbetçi eczane]
+toplanma alanı: [toplanma yeri, afad alanı, güvenli alan]
+yol tarifi: [nasıl giderim, rota, yol]

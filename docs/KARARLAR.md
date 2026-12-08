@@ -1,0 +1,42 @@
+# Kararlar ve açık sorular
+
+> Aşama 0 hedefi (14 Aralık'a kadar): aşağıdaki tabloların "Karar" sütunu dolu olsun.
+> Her karara tarih ve kimin onayladığını yazın.
+
+## A. Açık sorular (Yol haritası Bölüm 8)
+
+| # | Soru | Plandaki öneri | Karar | Tarih | Onaylayan |
+|---|---|---|---|---|---|
+| 1 | Raporun akademik çekirdeği ne olsun? | **C:** Arama, dil modeli ve ikisi birlikte. Doğruluk, süre, enerji | | | |
+| 2 | Cihaz jüriye hangi adla sunulsun? | **Afet Bilgi Kutusu** | | | |
+| 3 | Cihaz güneş altında sık kullanılacak mı? | Çoğunlukla içeride → resmi 7" ekran yeter | | | |
+| 4 | Kasa nasıl yapılacak? | Hazır IP65 kutu, işlenerek | | | |
+| 5 | İlk yardım kartlarını kim kontrol edecek? | — | | | |
+| 6 | Danışman yeni kapsamı ve donanımsız başlamayı gördü mü? | — | | | |
+| 7 | Donanım gelmezse akademik çekirdek doğruluk + süre ile mi sınırlı kalsın? | Evet, enerji "donanımla ölçülecek" | | | |
+| 8 | Bütçe kaynağı: okul, TÜBİTAK 2209-A, sponsor, ödünç kart? | Ocak sonuna kadar en az birine başvur | | | |
+
+## B. İki belgenin ayrıştığı yerler (Bölüm 4)
+
+| Konu | Öneri | Karar | Tarih |
+|---|---|---|---|
+| Güç | Pil yok. Sahte servisin adı "güç servisi". Sunumdaki "pil" ifadeleri düzeltilsin | | |
+| Takvim | Donanımsız başla, donanım aşamaları bütçeye bağlı | | |
+| Wi-Fi / giriş sayfası | Captive portal Mac etkin noktasıyla tam test edilemez → Risk R3 önlemi | | |
+| Bütçe | Parça listesi Ocak'ta güncel fiyatlarla | | |
+| Cihazın adı | Soru 2 ile aynı | | |
+
+## C. Diğer kararlar (karar günlüğü)
+
+| Tarih | Karar | Gerekçe | Kim |
+|---|---|---|---|
+| | Kart formatı (content/KART_FORMATI.md) kabul edildi | | |
+| | | | |
+
+## D. Donanım karar noktaları (Bölüm 7)
+
+| Tarih | Durum | Sonuç |
+|---|---|---|
+| 15 Şubat | Bütçe geldi mi? → Tam donanım (D1–D3) | |
+| 15 Mart | Bütçe geldi mi? → Kısmi (D1 + D2) | |
+| 15 Mart sonrası | Gelmediyse → donanımsız sunum | |

@@ -1,0 +1,44 @@
+# app/web/ — Arayüz
+
+**Aşama:** 1 (iki mod) · 2 (harita) · 4 (erişilebilirlik kontrolü)
+
+Tek web uygulaması, iki görünüm:
+
+| Klasör | Adres | Kim kullanır | Kural |
+|---|---|---|---|
+| `basit/` | `/basit/` | Cihazın kendi ekranı (7" dokunmatik, 720×1280 dikey) | 6 büyük kutucuk, her karta **en fazla 3 dokunuş**, büyük yazı, yüksek kontrast |
+| `tam/` | `/` | Wi-Fi'ye bağlanan telefon | Arama kutusu, harita, asistan sohbeti, Hayattayım |
+
+## Nasıl denenir
+
+- **Basit mod:** Chrome'da `/basit/` aç → Geliştirici araçları (⌥⌘I) → cihaz araç çubuğu → özel boyut 720×1280.
+  Klavye kısayolları: `G` güç, `W` Wi-Fi, `K` konum, `H` ana sayfa. `Shift` ile basmak = 3 sn basılı tutma.
+- **Telefondan:** Mac ile telefonu aynı ağa al (Mac'in etkin noktası ya da aynı Wi-Fi) → Mac'in IP'sini bul
+  (`ipconfig getifaddr en0`) → telefonda `http://<ip>` aç.
+
+## Yapılacaklar
+
+### Aşama 1
+- [x] Basit mod iskeleti: 6 kutucuk, durum çubuğu, sahte tuş kısayolları, kablo çekildi uyarısı
+- [ ] Kutucuklardan kart listelerine ve karta geçiş (≤ 3 dokunuş)
+- [ ] Kart görünümü: uyarı kutusu, adımlar, "Kendine / Başkasına" sekmeleri, kaynak, kontrol eden
+- [ ] Tam mod: arama kutusu → `/api/arama` sonuçları
+- [ ] Telefonla bağlantı testi (etkin nokta üzerinden `http://<ip>`)
+
+### Aşama 2
+- [ ] MapLibre GL JS + PMTiles harita (kütüphaneleri **yerel** dosya olarak koy, CDN yok: cihaz internetsiz!)
+- [ ] Acil noktalar katmanı ve "En yakın hastane" listesi + "Yol tarifi"
+- [ ] Asistan sohbet ekranı
+
+### Aşama 3
+- [ ] İlaç, bitki/mantar sayfaları, Hayattayım formu
+- [ ] Wi-Fi herkese açık modda Hayattayım'ı öne çıkar
+- [ ] Atıf sayfası (OSM, Wikipedia, Commons, TİTCK…)
+
+### Aşama 4
+- [ ] Erişilebilirlik: kontrast, yazı boyutu, dokunma alanı ≥ 48 px, "3 dokunuş" sayımı
+
+## Kurallar
+- **Dış kaynak yok.** Font, ikon, JS kütüphanesi: hepsi bu klasörde dosya olarak dursun. CDN bağlantısı internetsiz cihazda çalışmaz.
+- Her kart sayfasının altında: "Bu cihaz tıbbi teşhis koymaz" ve "112'ye ulaşabiliyorsan önce ara".
+- Harita görünen her yerde: "© OpenStreetMap katkıcıları".

@@ -1,0 +1,14 @@
+# Dosya adı: etken maddenin Türkçe karaktersiz adı, ör. parasetamol.yaml
+etken_madde: ""
+ticari_adlar: []            # ör. [Parol, ...] — TİTCK listesinden
+halk_dili: []               # ör. [ağrı kesici, ateş düşürücü]
+ne_icin_kullanilir: ""      # KT'deki "ne için kullanılır" bölümünden, kendi cümlenizle
+kimler_kullanmamali: []     # KT'deki uyarılar, özet
+onemli_uyarilar: []         # ör. alkol, hamilelik, başka ilaçlarla birlikte
+# doz: YOK — bu alan bilerek bulunmaz
+kaynak:
+  belge: "TİTCK KT / KÜB"
+  url: ""
+  erisim_tarihi: null
+kontrol_eden: null
+durum: taslak               # taslak | kontrolde | onayli
