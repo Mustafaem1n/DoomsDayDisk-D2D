@@ -31,4 +31,4 @@ Kullanılan **her** dış kaynak buraya. Rapordaki "İçerik kaynakları ve lisa
 - Türkilaçrehberi, RxMediaPharma: metin alınmaz, yalnızca kontrol (R7)
 - iFixit: ticari olmayan lisans, doğrudan alınmaz (R9)
 - Çizimler: ekipçe yapılır ya da açık lisanslı (R9)
-- "Prepper Disk" adı ABD'de satılan bir ürünün adı → jüriye farklı adla (R8)
+- "Prepper Disk" adı ABD'de satılan bir ürünün adı → jüriye Doomsday Disk adla (R8)

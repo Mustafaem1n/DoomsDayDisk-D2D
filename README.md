@@ -1,4 +1,4 @@
-# Prepper Disk TR (çalışma adı) — Afet Bilgi Kutusu
+# Doomsday Disk TR (çalışma adı) — Afet Bilgi Kutusu
 
 İnternetsiz çalışan, çantaya sığan Türkçe bilgi cihazı. Önce bilgisayarda Docker içinde
 **sanal cihaz** olarak geliştirilir. Bütçe gelince aynı yazılım Raspberry Pi 5'e taşınır.
