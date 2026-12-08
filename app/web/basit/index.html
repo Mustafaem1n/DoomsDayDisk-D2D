@@ -7,7 +7,8 @@
 <style>
   /* Cihaz ekranı: 720×1280 dikey. Simde tarayıcı penceresini bu boyuta getirin. */
   :root { --zemin:#111; --kutu:#1f2a36; --kutu2:#2b3a4a; --yazi:#fff; --soluk:#b8c0c8;
-          --vurgu:#e53935; --sari:#ffb300; }
+          --vurgu:#e53935; --sari:#ffb300; --kagit:#f7f4ec; --murekkep:#15181c; --gri:#5d646c;
+          --mavi:#0f3d6e; --kirmizi:#d32f2f; --yesil:#1f6f43; }
   * { box-sizing: border-box; }
   [hidden] { display:none !important; }
   body { margin:0; background:var(--zemin); color:var(--yazi); font:20px/1.3 system-ui, sans-serif;
@@ -22,30 +23,62 @@
   #uyari { display:none; background:var(--sari); color:#000; padding:16px; font-weight:700; text-align:center; }
   footer { padding:12px 20px; font-size:14px; opacity:.6; }
 
-  /* Liste ve kart ekranı */
-  #ekran { flex:1; padding:16px 20px 32px; font-size:24px; line-height:1.4; }
+  /* Liste ekranı */
+  #ekran { flex:1; padding:12px 16px 20px; font-size:24px; line-height:1.4; display:flex; flex-direction:column; }
   #ekran h1 { font-size:36px; line-height:1.15; margin:18px 0 16px; }
-  #ekran h2 { font-size:26px; margin:28px 0 10px; color:var(--soluk); }
   a.geri { display:inline-flex; align-items:center; min-height:64px; padding:0 22px; border-radius:16px;
-           background:var(--kutu2); color:inherit; text-decoration:none; font-size:24px; font-weight:700; }
+           background:var(--kutu2); color:inherit; text-decoration:none; font-size:24px; font-weight:700; flex:none; }
   a.satir { display:flex; flex-direction:column; justify-content:center; min-height:88px; padding:14px 22px;
             margin:0 0 12px; border-radius:16px; background:var(--kutu); color:inherit;
             text-decoration:none; font-size:28px; font-weight:700; }
   a.satir small { font-size:18px; font-weight:600; color:var(--sari); margin-top:4px; }
-  a.geri:focus-visible, a.satir:focus-visible, a.kutu:focus-visible, .sekmeler button:focus-visible
-    { outline:4px solid var(--sari); outline-offset:3px; }
-  .taslak { background:var(--sari); color:#000; font-weight:800; padding:12px 16px; border-radius:12px; margin-top:16px; }
-  .uyari-kutu { background:var(--vurgu); color:#fff; font-weight:800; font-size:26px; padding:18px 20px; border-radius:16px; }
-  #ekran ol, #ekran ul { margin:0; padding-left:1.4em; }
-  #ekran li { margin:0 0 14px; }
-  #ekran ol li::marker { font-weight:800; }
-  #ekran p { margin:0 0 12px; }
-  .sekmeler { display:flex; gap:10px; margin:28px 0 14px; }
-  .sekmeler button { flex:1; min-height:64px; border-radius:14px; border:2px solid var(--kutu2);
-                     background:transparent; color:inherit; font:inherit; font-weight:700; cursor:pointer; }
-  .sekmeler button[aria-pressed=true] { background:var(--kutu2); border-color:var(--yazi); }
-  .alt { margin-top:36px; padding-top:16px; border-top:1px solid var(--kutu2); font-size:17px; color:var(--soluk); }
   .bos { color:var(--soluk); margin-top:24px; }
+
+  /* Kart ekranı: her adım ayrı bir kart */
+  .kust { display:flex; align-items:center; gap:14px; }
+  .kust h1 { margin:0 !important; font-size:30px !important; }
+  .taslak { background:var(--sari); color:#000; font-weight:800; padding:10px 16px; border-radius:12px; margin-top:12px; }
+  .ilerleme { display:flex; gap:6px; margin:14px 0 12px; }
+  .ilerleme i { flex:1; height:8px; border-radius:4px; background:#333; }
+  .ilerleme i.tamam { background:#8fa3b8; }
+  .ilerleme i.simdi { background:#fff; }
+  .sahne { flex:1; display:flex; touch-action:pan-y; min-height:0; }
+  .kart { flex:1; display:flex; flex-direction:column; background:var(--kagit); color:var(--murekkep);
+          border-radius:24px; overflow:hidden; box-shadow:0 8px 30px rgba(0,0,0,.5); }
+  .kart.uyari { background:#fff1f0; }
+  .cizim { flex:1; display:flex; align-items:center; background-color:var(--mavi);
+           background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),
+             linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
+           background-size:20px 20px; min-height:0; }
+  .cizim img { width:100%; height:auto; display:block; }
+  .yazi { padding:22px 26px 28px; display:flex; flex-direction:column; gap:12px; }
+  .kart > .yazi:only-child { flex:1; }
+  .etiket { font-size:20px; font-weight:800; letter-spacing:.06em; color:var(--gri); text-transform:uppercase; }
+  .kart.uyari .etiket { color:var(--kirmizi); }
+  .fiil { font-size:60px; font-weight:900; line-height:1; letter-spacing:-.01em; }
+  .cumle { font-size:34px; line-height:1.3; font-weight:500; }
+  .kart.uyari .cumle { font-weight:800; color:#8e1b1b; }
+  ul.liste { margin:4px 0 0; padding:0; list-style:none; display:grid; gap:14px; }
+  ul.liste li { font-size:26px; line-height:1.3; display:flex; gap:14px; align-items:flex-start; }
+  ul.liste li b { flex:none; width:40px; height:40px; border-radius:50%; display:grid; place-items:center;
+                  font-size:24px; color:#fff; background:var(--gri); margin-top:-2px; }
+  ul.liste.yapma li b { background:var(--kirmizi); }
+  ul.liste.yardim li b { background:var(--yesil); }
+  a.ara { display:flex; justify-content:center; align-items:center; min-height:84px; margin-top:auto;
+          border-radius:18px; background:var(--kirmizi); color:#fff; font-size:34px; font-weight:900; text-decoration:none; }
+  .sekmeler { display:flex; gap:10px; }
+  .sekmeler button { flex:1; min-height:64px; border-radius:14px; border:2px solid #c9c4b8;
+                     background:transparent; color:inherit; font:inherit; font-size:24px; font-weight:800; cursor:pointer; }
+  .sekmeler button[aria-pressed=true] { background:var(--murekkep); color:#fff; border-color:var(--murekkep); }
+  .gezin { display:flex; gap:12px; margin-top:14px; }
+  .gezin button { flex:1; min-height:88px; border-radius:18px; border:0; font:inherit; font-size:28px;
+                  font-weight:800; cursor:pointer; }
+  .gezin .onceki { background:var(--kutu2); color:#fff; flex:.7; }
+  .gezin .sonraki { background:#fff; color:#111; }
+  .gezin button:disabled { opacity:.3; cursor:default; }
+  .kaynak { font-size:15px; color:#9aa3ad; margin:12px 2px 0; line-height:1.35; }
+  a.geri:focus-visible, a.satir:focus-visible, a.kutu:focus-visible, .gezin button:focus-visible,
+  .sekmeler button:focus-visible, a.ara:focus-visible { outline:4px solid var(--sari); outline-offset:3px; }
 </style>
 </head>
 <body>
@@ -61,7 +94,7 @@
     <a class="kutu" href="#liste/tamir"><span>🔧</span>Tamir</a>
   </main>
   <section id="ekran" hidden></section>
-  <footer>Kısayollar (sim): G güç · W Wi-Fi · K konum · H ana sayfa · Shift = 3 sn basılı tut</footer>
+  <footer>Kısayollar (sim): G güç · W Wi-Fi · K konum · H ana sayfa · ← → adım · Shift = 3 sn basılı tut</footer>
 <script>
 async function yenile() {
   try {
@@ -80,6 +113,8 @@ yenile(); setInterval(yenile, 1000);
 
 const KISAYOL = { g:'guc', w:'wifi', k:'konum', h:'ana_sayfa' };
 addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') return kartGit(1);
+  if (e.key === 'ArrowLeft') return kartGit(-1);
   const tus = KISAYOL[e.key.toLowerCase()];
   if (!tus) return;
   fetch(`/api/sim/tus/${tus}?uzun=${e.shiftKey}`, { method:'POST' });
@@ -89,40 +124,43 @@ addEventListener('keydown', e => {
 /* ---------------------------------------------------------------- Ekranlar
    #                              → ana sayfa (kutucuklar)
    #liste/<kategori>              → kart listesi
-   #kart/<kategori>/<ad>          → kart
+   #kart/<kategori>/<ad>[/<n>]    → kartın n. ekranı (0: ilk)
    #yakinda/<bolum>               → henüz yapılmamış bölüm                */
 const AD = { ilk_yardim:'İlk yardım', hayatta_kalma:'Hayatta kalma', tamir:'Tamir' };
 const YAKINDA = { harita:'Harita', asistan:'Asistan', ilaclar:'İlaçlar' };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ANA_SAYFA = `<a class="geri" href="#">‹ Ana sayfa</a>`;
+let acik = null;   // açık kart: {kat, ad, kart, ekranlar, i}
 
 async function goster() {
-  const [tur, a, b] = decodeURIComponent(location.hash.slice(1)).split('/');
+  const [tur, a, b, n] = decodeURIComponent(location.hash.slice(1)).split('/');
   const ana = document.querySelector('main'), ekran = document.getElementById('ekran');
-  if (!tur) { ana.hidden = false; ekran.hidden = true; ekran.innerHTML = ''; return; }
+  if (!tur) { ana.hidden = false; ekran.hidden = true; ekran.innerHTML = ''; acik = null; return; }
   ana.hidden = true; ekran.hidden = false;
   try {
-    if (tur === 'liste')     ekran.innerHTML = await listeHtml(a);
-    else if (tur === 'kart') ekran.innerHTML = await kartHtml(a, b);
-    else ekran.innerHTML = `${ANA_SAYFA}<h1>${esc(YAKINDA[a] || 'Bölüm')}</h1><p class="bos">Bu bölüm sonraki aşamalarda gelecek.</p>`;
+    if (tur === 'kart') return await kartGoster(a, b, parseInt(n, 10) || 0);
+    acik = null;
+    if (tur === 'liste') ekran.innerHTML = await listeHtml(a);
+    else ekran.innerHTML = `<div>${ANA_SAYFA}</div><h1>${esc(YAKINDA[a] || 'Bölüm')}</h1><p class="bos">Bu bölüm sonraki aşamalarda gelecek.</p>`;
   } catch (e) {
-    ekran.innerHTML = `${ANA_SAYFA}<p class="bos">Sunucuya ulaşılamadı. Biraz sonra yeniden dene.</p>`;
+    acik = null;
+    ekran.innerHTML = `<div>${ANA_SAYFA}</div><p class="bos">Sunucuya ulaşılamadı. Biraz sonra yeniden dene.</p>`;
   }
   scrollTo(0, 0);
   ekran.querySelector('a.geri')?.focus({ preventScroll: true });
 }
 
 async function listeHtml(kat) {
-  if (!AD[kat]) return `${ANA_SAYFA}<p class="bos">Böyle bir bölüm yok.</p>`;
+  if (!AD[kat]) return `<div>${ANA_SAYFA}</div><p class="bos">Böyle bir bölüm yok.</p>`;
   const kartlar = await (await fetch(`/api/kartlar?kategori=${encodeURIComponent(kat)}`)).json();
   const satirlar = kartlar.map(k =>
     `<a class="satir" href="#kart/${esc(k.kategori)}/${esc(k.ad)}">${esc(k.baslik)}` +
     (k.durum !== 'onayli' ? `<small>Kontrol edilmedi</small>` : '') + `</a>`).join('');
-  return `${ANA_SAYFA}<h1>${AD[kat]}</h1>` + (satirlar || `<p class="bos">Bu bölümde henüz kart yok.</p>`);
+  return `<div>${ANA_SAYFA}</div><h1>${AD[kat]}</h1>` + (satirlar || `<p class="bos">Bu bölümde henüz kart yok.</p>`);
 }
 
-/* Kart gövdesi (Markdown) → uyarı + bölümler. Yalnızca kart formatındaki
-   öğeler desteklenir: "> " uyarı, "## " başlık, "1. " ve "- " listeler.
+/* ---------------------------------------------------------------- Kart gövdesi
+   Kart formatındaki öğeler: "> " uyarı, "## " bölüm, "1. " ve "- " listeler.
    Kütüphane yok: cihaz internetsiz çalışır. */
 function govdeyiBol(govde) {
   govde = govde.replace(/<!--[\s\S]*?-->/g, '');
@@ -130,64 +168,136 @@ function govdeyiBol(govde) {
                  .filter(s => !s.startsWith('[!')).join(' ');
   const bolumler = govde.split(/^## /m).slice(1).map(b => {
     const [baslik, ...geri] = b.split('\n');
-    return { baslik: baslik.trim(), icerik: geri.join('\n').trim() };
-  }).filter(b => b.icerik);
+    return { baslik: baslik.trim(), ...ogeler(geri.join('\n')) };
+  }).filter(b => b.ogeler.length);
   return { uyari, bolumler };
 }
 
-function icerikHtml(metin) {
-  let html = '', acik = null;
-  const kapat = () => { if (acik) { html += `</${acik}>`; acik = null; } };
+function ogeler(metin) {
+  const sirali = [], madde = [];
   for (const satir of metin.split('\n')) {
     const s = satir.trim(); let m;
-    if ((m = s.match(/^\d+\.\s+(.*)/))) { if (acik !== 'ol') { kapat(); html += '<ol>'; acik = 'ol'; } html += `<li>${esc(m[1])}</li>`; }
-    else if ((m = s.match(/^-\s+(.*)/))) { if (acik !== 'ul') { kapat(); html += '<ul>'; acik = 'ul'; } html += `<li>${esc(m[1])}</li>`; }
-    else if (s) { kapat(); html += `<p>${esc(s)}</p>`; }
-    else kapat();
+    if ((m = s.match(/^\d+\.\s+(.*)/))) sirali.push(m[1]);
+    else if ((m = s.match(/^-\s+(.*)/))) madde.push(m[1]);
+    else if (s) madde.push(s);
   }
-  kapat();
-  return html;
+  return sirali.length ? { tur: 'sirali', ogeler: sirali } : { tur: 'madde', ogeler: madde };
 }
 
-async function kartHtml(kat, ad) {
-  const geri = AD[kat] ? `<a class="geri" href="#liste/${kat}">‹ ${AD[kat]}</a>` : ANA_SAYFA;
-  const r = await fetch(`/api/kartlar/${encodeURIComponent(kat)}/${encodeURIComponent(ad)}`);
-  if (!r.ok) return `${geri}<p class="bos">Kart bulunamadı.</p>`;
-  const k = await r.json();
+// tools/gorsel_uret.py'deki dosya adı kuralıyla aynı
+function slug(s) {
+  return s.toLocaleLowerCase('tr').replace(/[çğıöşüâî]/g, c => ({ç:'c',ğ:'g',ı:'i',ö:'o',ş:'s',ü:'u',â:'a',î:'i'}[c]))
+          .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+/* Kartı ekranlara böl: uyarı → her adım ayrı → liste bölümleri (Yapma, Ne zaman yardım çağır…) */
+function ekranlariKur(k) {
   const { uyari, bolumler } = govdeyiBol(k.govde);
+  const var_ = new Set(k.gorseller || []);
+  const resim = anahtar => var_.has(anahtar) ? `/api/kartlar/${k.kategori}/${k.id.split('/')[1]}/gorsel/${anahtar}.svg` : null;
+  const E = [];
+  if (uyari) E.push({ tur: 'uyari', metin: uyari, resim: resim('uyari') });
   const sekmeli = bolumler.filter(b => b.baslik === 'Kendine' || b.baslik === 'Başkasına');
-
-  let html = geri;
-  if (k.durum !== 'onayli') html += `<div class="taslak">TASLAK — kontrol edilmedi</div>`;
-  html += `<h1>${esc(k.baslik)}</h1>`;
-  if (uyari) html += `<div class="uyari-kutu" role="alert">${esc(uyari)}</div>`;
-
-  let sekmeCizildi = false;
+  let sekmeEklendi = false;
   for (const b of bolumler) {
     if (sekmeli.includes(b)) {
-      if (sekmeCizildi) continue;
-      sekmeCizildi = true;
-      html += `<div class="sekmeler">` + sekmeli.map((s, i) =>
-        `<button type="button" data-sekme="${i}" aria-pressed="${i === 0}">${esc(s.baslik)}</button>`).join('') + `</div>`;
-      html += sekmeli.map((s, i) =>
-        `<div class="sekme" data-sekme="${i}"${i ? ' hidden' : ''}>${icerikHtml(s.icerik)}</div>`).join('');
+      if (!sekmeEklendi) { sekmeEklendi = true; E.push({ tur: 'sekme', sekmeler: sekmeli }); }
+      continue;
+    }
+    if (b.tur === 'sirali') {
+      const anaBolum = b.baslik === 'Hemen yap';
+      b.ogeler.forEach((o, i) => E.push({
+        tur: 'adim', metin: o,
+        etiket: anaBolum ? `Adım ${i + 1} / ${b.ogeler.length}` : `${b.baslik} · ${i + 1} / ${b.ogeler.length}`,
+        resim: resim(anaBolum ? `adim-${i + 1}` : `${slug(b.baslik)}-${i + 1}`),
+      }));
     } else {
-      html += `<h2>${esc(b.baslik)}</h2>${icerikHtml(b.icerik)}`;
+      E.push({ tur: 'liste', baslik: b.baslik, ogeler: b.ogeler, resim: resim(slug(b.baslik)),
+               sinif: b.baslik === 'Yapma' ? 'yapma' : b.baslik === 'Ne zaman yardım çağır' ? 'yardim' : '' });
     }
   }
+  return E;
+}
 
-  const kaynak = (k.kaynaklar || []).map(x => esc(x.ad)).join(' · ') || '—';
-  const kontrol = k.kontrol_eden ? `${esc(k.kontrol_eden)} (${esc(k.kontrol_tarihi)})` : 'TASLAK — kontrol edilmedi';
-  html += `<div class="alt"><p>Bu cihaz tıbbi teşhis koymaz. 112'ye ulaşabiliyorsan önce ara.</p>` +
-          `<p>Kaynak: ${kaynak}</p><p>Kontrol eden: ${kontrol}</p></div>`;
-  return html;
+function cizimHtml(e) {
+  return e.resim ? `<div class="cizim"><img src="${e.resim}" alt=""></div>` : '';
+}
+
+function ekranHtml(e) {
+  if (e.tur === 'uyari')
+    return `<article class="kart uyari">${cizimHtml(e)}<div class="yazi"><span class="etiket">Önce bunu oku</span>
+      <span class="cumle" role="alert">${esc(e.metin)}</span></div></article>`;
+  if (e.tur === 'adim') {
+    const iki = e.metin.indexOf(':');
+    const fiil = iki > 0 && iki < 30 ? e.metin.slice(0, iki) : '';
+    const cumle = fiil ? e.metin.slice(iki + 1).trim() : e.metin;
+    return `<article class="kart">${cizimHtml(e)}<div class="yazi"><span class="etiket">${esc(e.etiket)}</span>
+      ${fiil ? `<span class="fiil">${esc(fiil)}</span>` : ''}<span class="cumle">${esc(cumle)}</span></div></article>`;
+  }
+  if (e.tur === 'sekme')
+    return `<article class="kart"><div class="yazi"><div class="sekmeler">` +
+      e.sekmeler.map((s, i) => `<button type="button" data-sekme="${i}" aria-pressed="${i === 0}">${esc(s.baslik)}</button>`).join('') +
+      `</div>` + e.sekmeler.map((s, i) => `<ul class="liste" data-sekme="${i}"${i ? ' hidden' : ''}>` +
+      s.ogeler.map((o, j) => `<li><b>${s.tur === 'sirali' ? j + 1 : '•'}</b><span>${esc(o)}</span></li>`).join('') + `</ul>`).join('') +
+      `</div></article>`;
+  const isaret = e.sinif === 'yapma' ? '✕' : e.sinif === 'yardim' ? '!' : '•';
+  return `<article class="kart">${cizimHtml(e)}<div class="yazi"><span class="etiket">${esc(e.baslik)}</span>
+    <ul class="liste ${e.sinif}">${e.ogeler.map(o => `<li><b>${isaret}</b><span>${esc(o)}</span></li>`).join('')}</ul>
+    ${e.sinif === 'yardim' && e.ogeler.some(o => o.includes('112')) ? `<a class="ara" href="tel:112">112</a>` : ''}</div></article>`;
+}
+
+async function kartGoster(kat, ad, i) {
+  const ekran = document.getElementById('ekran');
+  if (!acik || acik.kat !== kat || acik.ad !== ad) {
+    const geri = AD[kat] ? `<a class="geri" href="#liste/${kat}">‹ ${AD[kat]}</a>` : ANA_SAYFA;
+    const r = await fetch(`/api/kartlar/${encodeURIComponent(kat)}/${encodeURIComponent(ad)}`);
+    if (!r.ok) { acik = null; ekran.innerHTML = `<div>${geri}</div><p class="bos">Kart bulunamadı.</p>`; return; }
+    const k = await r.json();
+    acik = { kat, ad, kart: k, ekranlar: ekranlariKur(k) };
+    const kaynak = (k.kaynaklar || []).map(x => esc(x.ad)).join(' · ') || '—';
+    const kontrol = k.kontrol_eden ? `${esc(k.kontrol_eden)} (${esc(k.kontrol_tarihi)})` : 'TASLAK — kontrol edilmedi';
+    ekran.innerHTML = `<div class="kust">${geri}<h1>${esc(k.baslik)}</h1></div>` +
+      (k.durum !== 'onayli' ? `<div class="taslak">TASLAK — kontrol edilmedi</div>` : '') +
+      `<div class="ilerleme"></div><div class="sahne"></div>
+       <div class="gezin"><button class="onceki" type="button">‹ Önceki</button><button class="sonraki" type="button">Sonraki ›</button></div>
+       <p class="kaynak">Bu cihaz tıbbi teşhis koymaz. 112'ye ulaşabiliyorsan önce ara.<br>Kaynak: ${kaynak} · Kontrol eden: ${kontrol}</p>`;
+    ekran.querySelector('.onceki').onclick = () => kartGit(-1);
+    ekran.querySelector('.sonraki').onclick = () => kartGit(1);
+    kaydirmaBagla(ekran.querySelector('.sahne'));
+    scrollTo(0, 0);
+  }
+  const E = acik.ekranlar;
+  acik.i = Math.max(0, Math.min(E.length - 1, i));
+  ekran.querySelector('.sahne').innerHTML = E.length ? ekranHtml(E[acik.i]) : `<p class="bos">Bu kartta içerik yok.</p>`;
+  ekran.querySelector('.ilerleme').innerHTML = E.map((_, k) =>
+    `<i class="${k < acik.i ? 'tamam' : k === acik.i ? 'simdi' : ''}"></i>`).join('');
+  ekran.querySelector('.onceki').disabled = acik.i === 0;
+  const s = ekran.querySelector('.sonraki');
+  s.disabled = acik.i >= E.length - 1;
+  s.textContent = E[acik.i]?.tur === 'uyari' ? 'Adımlara geç ›' : 'Sonraki ›';
+}
+
+function kartGit(d) {
+  if (!acik) return;
+  const y = Math.max(0, Math.min(acik.ekranlar.length - 1, acik.i + d));
+  if (y !== acik.i) history.replaceState(null, '', `#kart/${acik.kat}/${acik.ad}/${y}`), kartGoster(acik.kat, acik.ad, y);
+}
+
+function kaydirmaBagla(el) {
+  let x0 = null;
+  el.addEventListener('pointerdown', e => { x0 = e.clientX; });
+  el.addEventListener('pointerup', e => {
+    if (x0 === null) return;
+    const dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 60) kartGit(dx < 0 ? 1 : -1);
+  });
 }
 
 document.getElementById('ekran').addEventListener('click', e => {
   const d = e.target.closest('button[data-sekme]');
   if (!d) return;
   document.querySelectorAll('.sekmeler button').forEach(x => x.setAttribute('aria-pressed', x === d));
-  document.querySelectorAll('.sekme').forEach(x => x.hidden = x.dataset.sekme !== d.dataset.sekme);
+  document.querySelectorAll('ul[data-sekme]').forEach(x => x.hidden = x.dataset.sekme !== d.dataset.sekme);
 });
 
 addEventListener('hashchange', goster);

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Kaynatamıyorsan çamaşır suyuyla klorla"><title>Kaynatamıyorsan çamaşır suyuyla klorla</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><rect class="l f" x="76.0" y="167.0" width="108.0" height="63.0" rx="8"/><line class="l" x1="59.8" y1="176.0" x2="76.0" y2="176.0"/><line class="l" x1="184.0" y1="176.0" x2="200.2" y2="176.0"/><rect class="suf" x="77.8" y="183.2" width="104.4" height="45.0"/><circle class="y" cx="130" cy="190" r="80"/><line class="y" x1="73.432" y1="133.43200000000002" x2="186.56799999999998" y2="246.56799999999998"/><text x="130" y="300" class="ts" text-anchor="middle">kaynatamıyorsan</text><line class="l" x1="240" y1="190" x2="330" y2="190" marker-end="url(#ok)"/><rect class="l f" x="390" y="110" width="100" height="160" rx="14"/><rect class="l f" x="420" y="86" width="40" height="26" rx="4"/><text x="440" y="190" class="ts" text-anchor="middle">ÇAMAŞIR</text><text x="440" y="212" class="ts" text-anchor="middle">SUYU</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="418.0" y="348" width="168.0" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="430.0" y="369" class="ts">ADIM 6 · KLORLA</text></svg>

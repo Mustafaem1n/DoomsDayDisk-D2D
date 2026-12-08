@@ -1,7 +1,10 @@
 """Kart servisi: content/kartlar/<kategori>/<ad>.md dosyalarını API olarak sunar.
 
   GET /api/kartlar?kategori=hayatta_kalma  -> kart listesi
-  GET /api/kartlar/{kategori}/{ad}         -> tek kart (başlık alanları + Markdown gövde)
+  GET /api/kartlar/{kategori}/{ad}         -> tek kart (başlık alanları + Markdown gövde + çizim listesi)
+  GET /api/kartlar/{kategori}/{ad}/gorsel/{anahtar}.svg -> kartın çizimi
+
+Çizimler: content/kartlar/<kategori>/gorseller/<ad>/<anahtar>.svg (tools/gorsel_uret.py üretir)
 
 Format: content/KART_FORMATI.md
 """
@@ -14,6 +17,7 @@ from typing import Optional
 
 import yaml
 from fastapi import APIRouter, HTTPException
+from fastapi.responses import FileResponse
 
 router = APIRouter(tags=["kartlar"])
 
@@ -71,4 +75,18 @@ def getir(kategori: str, ad: str):
     yol = _kok() / kategori / f"{ad}.md"
     if not yol.is_file():
         raise HTTPException(404, "Kart bulunamadı")
-    return kart_oku(yol)
+    kart = kart_oku(yol)
+    klasor = _kok() / kategori / "gorseller" / ad
+    kart["gorseller"] = sorted(p.stem for p in klasor.glob("*.svg")) if klasor.is_dir() else []
+    return kart
+
+
+@router.get("/{kategori}/{ad}/gorsel/{dosya}")
+def gorsel(kategori: str, ad: str, dosya: str):
+    anahtar = dosya[:-4] if dosya.endswith(".svg") else ""
+    if kategori not in KATEGORILER or not AD_KURALI.match(ad) or not AD_KURALI.match(anahtar):
+        raise HTTPException(404, "Çizim bulunamadı")
+    yol = _kok() / kategori / "gorseller" / ad / dosya
+    if not yol.is_file():
+        raise HTTPException(404, "Çizim bulunamadı")
+    return FileResponse(yol, media_type="image/svg+xml")
