@@ -6,8 +6,10 @@
 <title>Basit mod — cihaz ekranı</title>
 <style>
   /* Cihaz ekranı: 720×1280 dikey. Simde tarayıcı penceresini bu boyuta getirin. */
-  :root { --zemin:#111; --kutu:#1f2a36; --yazi:#fff; --vurgu:#e53935; }
+  :root { --zemin:#111; --kutu:#1f2a36; --kutu2:#2b3a4a; --yazi:#fff; --soluk:#b8c0c8;
+          --vurgu:#e53935; --sari:#ffb300; }
   * { box-sizing: border-box; }
+  [hidden] { display:none !important; }
   body { margin:0; background:var(--zemin); color:var(--yazi); font:20px/1.3 system-ui, sans-serif;
          max-width:720px; min-height:100vh; margin-inline:auto; display:flex; flex-direction:column; }
   header { display:flex; justify-content:space-between; padding:16px 20px; font-size:18px; opacity:.85; }
@@ -17,22 +19,48 @@
            font-size:30px; font-weight:700; min-height:220px; gap:12px; }
   a.kutu span { font-size:64px; }
   a.kutu.acil { background:var(--vurgu); }
-  #uyari { display:none; background:#ffb300; color:#000; padding:16px; font-weight:700; text-align:center; }
+  #uyari { display:none; background:var(--sari); color:#000; padding:16px; font-weight:700; text-align:center; }
   footer { padding:12px 20px; font-size:14px; opacity:.6; }
+
+  /* Liste ve kart ekranı */
+  #ekran { flex:1; padding:16px 20px 32px; font-size:24px; line-height:1.4; }
+  #ekran h1 { font-size:36px; line-height:1.15; margin:18px 0 16px; }
+  #ekran h2 { font-size:26px; margin:28px 0 10px; color:var(--soluk); }
+  a.geri { display:inline-flex; align-items:center; min-height:64px; padding:0 22px; border-radius:16px;
+           background:var(--kutu2); color:inherit; text-decoration:none; font-size:24px; font-weight:700; }
+  a.satir { display:flex; flex-direction:column; justify-content:center; min-height:88px; padding:14px 22px;
+            margin:0 0 12px; border-radius:16px; background:var(--kutu); color:inherit;
+            text-decoration:none; font-size:28px; font-weight:700; }
+  a.satir small { font-size:18px; font-weight:600; color:var(--sari); margin-top:4px; }
+  a.geri:focus-visible, a.satir:focus-visible, a.kutu:focus-visible, .sekmeler button:focus-visible
+    { outline:4px solid var(--sari); outline-offset:3px; }
+  .taslak { background:var(--sari); color:#000; font-weight:800; padding:12px 16px; border-radius:12px; margin-top:16px; }
+  .uyari-kutu { background:var(--vurgu); color:#fff; font-weight:800; font-size:26px; padding:18px 20px; border-radius:16px; }
+  #ekran ol, #ekran ul { margin:0; padding-left:1.4em; }
+  #ekran li { margin:0 0 14px; }
+  #ekran ol li::marker { font-weight:800; }
+  #ekran p { margin:0 0 12px; }
+  .sekmeler { display:flex; gap:10px; margin:28px 0 14px; }
+  .sekmeler button { flex:1; min-height:64px; border-radius:14px; border:2px solid var(--kutu2);
+                     background:transparent; color:inherit; font:inherit; font-weight:700; cursor:pointer; }
+  .sekmeler button[aria-pressed=true] { background:var(--kutu2); border-color:var(--yazi); }
+  .alt { margin-top:36px; padding-top:16px; border-top:1px solid var(--kutu2); font-size:17px; color:var(--soluk); }
+  .bos { color:var(--soluk); margin-top:24px; }
 </style>
 </head>
 <body>
   <div id="uyari"></div>
   <header><span id="guc">Güç: …</span><span id="konum">Konum: …</span></header>
-  <!-- 6 büyük kutucuk. Kural: her karta en fazla 3 dokunuş. -->
+  <!-- 6 büyük kutucuk. Kural: her karta en fazla 3 dokunuş (kutucuk → liste → kart). -->
   <main>
-    <a class="kutu acil" href="#ilk-yardim"><span>✚</span>İlk yardım</a>
-    <a class="kutu" href="#harita"><span>🗺</span>Harita</a>
-    <a class="kutu" href="#asistan"><span>💬</span>Asistan</a>
-    <a class="kutu" href="#hayatta-kalma"><span>🔥</span>Hayatta kalma</a>
-    <a class="kutu" href="#ilaclar"><span>💊</span>İlaçlar</a>
-    <a class="kutu" href="#tamir"><span>🔧</span>Tamir</a>
+    <a class="kutu acil" href="#liste/ilk_yardim"><span>✚</span>İlk yardım</a>
+    <a class="kutu" href="#yakinda/harita"><span>🗺</span>Harita</a>
+    <a class="kutu" href="#yakinda/asistan"><span>💬</span>Asistan</a>
+    <a class="kutu" href="#liste/hayatta_kalma"><span>🔥</span>Hayatta kalma</a>
+    <a class="kutu" href="#yakinda/ilaclar"><span>💊</span>İlaçlar</a>
+    <a class="kutu" href="#liste/tamir"><span>🔧</span>Tamir</a>
   </main>
+  <section id="ekran" hidden></section>
   <footer>Kısayollar (sim): G güç · W Wi-Fi · K konum · H ana sayfa · Shift = 3 sn basılı tut</footer>
 <script>
 async function yenile() {
@@ -57,6 +85,113 @@ addEventListener('keydown', e => {
   fetch(`/api/sim/tus/${tus}?uzun=${e.shiftKey}`, { method:'POST' });
   if (tus === 'ana_sayfa') location.hash = '';
 });
+
+/* ---------------------------------------------------------------- Ekranlar
+   #                              → ana sayfa (kutucuklar)
+   #liste/<kategori>              → kart listesi
+   #kart/<kategori>/<ad>          → kart
+   #yakinda/<bolum>               → henüz yapılmamış bölüm                */
+const AD = { ilk_yardim:'İlk yardım', hayatta_kalma:'Hayatta kalma', tamir:'Tamir' };
+const YAKINDA = { harita:'Harita', asistan:'Asistan', ilaclar:'İlaçlar' };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ANA_SAYFA = `<a class="geri" href="#">‹ Ana sayfa</a>`;
+
+async function goster() {
+  const [tur, a, b] = decodeURIComponent(location.hash.slice(1)).split('/');
+  const ana = document.querySelector('main'), ekran = document.getElementById('ekran');
+  if (!tur) { ana.hidden = false; ekran.hidden = true; ekran.innerHTML = ''; return; }
+  ana.hidden = true; ekran.hidden = false;
+  try {
+    if (tur === 'liste')     ekran.innerHTML = await listeHtml(a);
+    else if (tur === 'kart') ekran.innerHTML = await kartHtml(a, b);
+    else ekran.innerHTML = `${ANA_SAYFA}<h1>${esc(YAKINDA[a] || 'Bölüm')}</h1><p class="bos">Bu bölüm sonraki aşamalarda gelecek.</p>`;
+  } catch (e) {
+    ekran.innerHTML = `${ANA_SAYFA}<p class="bos">Sunucuya ulaşılamadı. Biraz sonra yeniden dene.</p>`;
+  }
+  scrollTo(0, 0);
+  ekran.querySelector('a.geri')?.focus({ preventScroll: true });
+}
+
+async function listeHtml(kat) {
+  if (!AD[kat]) return `${ANA_SAYFA}<p class="bos">Böyle bir bölüm yok.</p>`;
+  const kartlar = await (await fetch(`/api/kartlar?kategori=${encodeURIComponent(kat)}`)).json();
+  const satirlar = kartlar.map(k =>
+    `<a class="satir" href="#kart/${esc(k.kategori)}/${esc(k.ad)}">${esc(k.baslik)}` +
+    (k.durum !== 'onayli' ? `<small>Kontrol edilmedi</small>` : '') + `</a>`).join('');
+  return `${ANA_SAYFA}<h1>${AD[kat]}</h1>` + (satirlar || `<p class="bos">Bu bölümde henüz kart yok.</p>`);
+}
+
+/* Kart gövdesi (Markdown) → uyarı + bölümler. Yalnızca kart formatındaki
+   öğeler desteklenir: "> " uyarı, "## " başlık, "1. " ve "- " listeler.
+   Kütüphane yok: cihaz internetsiz çalışır. */
+function govdeyiBol(govde) {
+  govde = govde.replace(/<!--[\s\S]*?-->/g, '');
+  const uyari = (govde.match(/^> .*$/gm) || []).map(s => s.slice(2))
+                 .filter(s => !s.startsWith('[!')).join(' ');
+  const bolumler = govde.split(/^## /m).slice(1).map(b => {
+    const [baslik, ...geri] = b.split('\n');
+    return { baslik: baslik.trim(), icerik: geri.join('\n').trim() };
+  }).filter(b => b.icerik);
+  return { uyari, bolumler };
+}
+
+function icerikHtml(metin) {
+  let html = '', acik = null;
+  const kapat = () => { if (acik) { html += `</${acik}>`; acik = null; } };
+  for (const satir of metin.split('\n')) {
+    const s = satir.trim(); let m;
+    if ((m = s.match(/^\d+\.\s+(.*)/))) { if (acik !== 'ol') { kapat(); html += '<ol>'; acik = 'ol'; } html += `<li>${esc(m[1])}</li>`; }
+    else if ((m = s.match(/^-\s+(.*)/))) { if (acik !== 'ul') { kapat(); html += '<ul>'; acik = 'ul'; } html += `<li>${esc(m[1])}</li>`; }
+    else if (s) { kapat(); html += `<p>${esc(s)}</p>`; }
+    else kapat();
+  }
+  kapat();
+  return html;
+}
+
+async function kartHtml(kat, ad) {
+  const geri = AD[kat] ? `<a class="geri" href="#liste/${kat}">‹ ${AD[kat]}</a>` : ANA_SAYFA;
+  const r = await fetch(`/api/kartlar/${encodeURIComponent(kat)}/${encodeURIComponent(ad)}`);
+  if (!r.ok) return `${geri}<p class="bos">Kart bulunamadı.</p>`;
+  const k = await r.json();
+  const { uyari, bolumler } = govdeyiBol(k.govde);
+  const sekmeli = bolumler.filter(b => b.baslik === 'Kendine' || b.baslik === 'Başkasına');
+
+  let html = geri;
+  if (k.durum !== 'onayli') html += `<div class="taslak">TASLAK — kontrol edilmedi</div>`;
+  html += `<h1>${esc(k.baslik)}</h1>`;
+  if (uyari) html += `<div class="uyari-kutu" role="alert">${esc(uyari)}</div>`;
+
+  let sekmeCizildi = false;
+  for (const b of bolumler) {
+    if (sekmeli.includes(b)) {
+      if (sekmeCizildi) continue;
+      sekmeCizildi = true;
+      html += `<div class="sekmeler">` + sekmeli.map((s, i) =>
+        `<button type="button" data-sekme="${i}" aria-pressed="${i === 0}">${esc(s.baslik)}</button>`).join('') + `</div>`;
+      html += sekmeli.map((s, i) =>
+        `<div class="sekme" data-sekme="${i}"${i ? ' hidden' : ''}>${icerikHtml(s.icerik)}</div>`).join('');
+    } else {
+      html += `<h2>${esc(b.baslik)}</h2>${icerikHtml(b.icerik)}`;
+    }
+  }
+
+  const kaynak = (k.kaynaklar || []).map(x => esc(x.ad)).join(' · ') || '—';
+  const kontrol = k.kontrol_eden ? `${esc(k.kontrol_eden)} (${esc(k.kontrol_tarihi)})` : 'TASLAK — kontrol edilmedi';
+  html += `<div class="alt"><p>Bu cihaz tıbbi teşhis koymaz. 112'ye ulaşabiliyorsan önce ara.</p>` +
+          `<p>Kaynak: ${kaynak}</p><p>Kontrol eden: ${kontrol}</p></div>`;
+  return html;
+}
+
+document.getElementById('ekran').addEventListener('click', e => {
+  const d = e.target.closest('button[data-sekme]');
+  if (!d) return;
+  document.querySelectorAll('.sekmeler button').forEach(x => x.setAttribute('aria-pressed', x === d));
+  document.querySelectorAll('.sekme').forEach(x => x.hidden = x.dataset.sekme !== d.dataset.sekme);
+});
+
+addEventListener('hashchange', goster);
+goster();
 </script>
 </body>
 </html>
