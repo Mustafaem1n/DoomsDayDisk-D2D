@@ -58,7 +58,24 @@ Arayüz her kartın altına otomatik ekler (dosyaya yazmayın):
 - Cümle en fazla ~15 kelime. Halk dili; tıbbi terim gerekiyorsa parantezde açıkla.
 - Her adım bir fiille başlar: "Bastır", "Kaldır", "Ara".
 - Basit modda ekrana sığmalı: "Hemen yap" en fazla 7 adım.
-- Çizim varsa `content/kartlar/<kategori>/gorseller/` altına; lisansı kaynaklara yaz (Risk R9).
+- Çizim varsa `content/kartlar/<kategori>/gorseller/` altına; dışarıdan alınan görselin lisansını kaynaklara yaz (Risk R9).
+
+## 3a. Çizimler
+
+Basit mod kartı ekran ekran gösterir: önce uyarı, sonra her adım ayrı bir kart, en sonda liste bölümleri.
+Her ekranın üstünde blueprint tarzı bir SVG çizim olabilir:
+
+```
+content/kartlar/<kategori>/gorseller/<kart-adı>/
+  uyari.svg            uyarı kutusu
+  adim-1.svg …         "Hemen yap" bölümünün adımları
+  <bolum>-1.svg …      başka numaralı bölümün adımları (ör. kaynatamiyorsan-camasir-suyuyla-2.svg)
+  <bolum>.svg          madde işaretli bölümün tek çizimi (ör. disaridaysan.svg)
+```
+`<bolum>` = bölüm başlığının küçük harfli, Türkçe karaktersiz, tireli hali. Çizimi olmayan ekran yalnızca yazıyla görünür.
+
+- Ekip çizimleri `tools/gorsel_uret.py` ile üretilir: `python3 tools/gorsel_uret.py`. SVG'leri elle değil, bu dosyadan düzeltin.
+- **Çizim yalnızca kartta yazanı gösterir.** Kart metni değişirse çizimi de gözden geçirin; çizimler de metin gibi kontrol edilir.
 - **Hayati kartlarda (ilk yardım) kaynak ve kontrol eden olmadan `durum: onayli` yapılmaz.**
 
 ## 4. Durum akışı

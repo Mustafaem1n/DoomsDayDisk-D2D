@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Bulanık bardak su yanlış; ambalajlı su şişeleri doğru"><title>Bulanık bardak su yanlış; ambalajlı su şişeleri doğru</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><line class="k" x1="300.0" y1="30" x2="300.0" y2="280"/><path class="l f" d="M113.6 146.0 L124.0 250 H176.0 L186.4 146.0"/><path class="suf" d="M117.5 177.2 L124.0 250 H176.0 L182.5 177.2 Z"/><circle cx="137.0" cy="237.0" r="2.5" fill="#c9a86a"/><circle cx="157.8" cy="226.6" r="2.5" fill="#c9a86a"/><circle cx="144.8" cy="211.0" r="2.5" fill="#c9a86a"/><circle cx="165.6" cy="239.6" r="2.5" fill="#c9a86a"/><circle cx="131.8" cy="198.0" r="2.5" fill="#c9a86a"/><circle cx="160.4" cy="192.8" r="2.5" fill="#c9a86a"/><circle cx="150.0" cy="224.0" r="2.5" fill="#c9a86a"/><text x="150" y="290" class="ts" text-anchor="middle">emin olmadığın su</text><path class="l f" d="M395.8 250 V151.0 Q395.8 129.0 411.2 120.19999999999999 V104.79999999999998 H428.8 V120.19999999999999 Q444.2 129.0 444.2 151.0 V250 Z"/><rect class="suf" x="398.0" y="162.0" width="44.0" height="85.80000000000001"/><path class="l f" d="M455.8 250 V151.0 Q455.8 129.0 471.2 120.19999999999999 V104.79999999999998 H488.8 V120.19999999999999 Q504.2 129.0 504.2 151.0 V250 Z"/><rect class="suf" x="458.0" y="162.0" width="44.0" height="85.80000000000001"/><text x="450" y="290" class="ts" text-anchor="middle">ambalajlı su</text><line class="y" x1="130" y1="30" x2="170" y2="70"/><line class="y" x1="130" y1="70" x2="170" y2="30"/><path class="ok" d="M430.0 50 L444.0 66.0 L472.0 32.0"/><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="466.0" y="348" width="120.0" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="478.0" y="369" class="ts">UYARI · SU</text></svg>

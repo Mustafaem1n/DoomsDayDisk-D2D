@@ -38,3 +38,27 @@ def test_yanit_utf8_olarak_isaretli():
 def test_olmayan_kart_404():
     assert istemci.get("/api/kartlar/hayatta_kalma/yok-boyle-kart").status_code == 404
     assert istemci.get("/api/kartlar/baska/ates-yakma").status_code == 404
+
+
+def test_kart_cizimlerini_listeliyor():
+    j = istemci.get("/api/kartlar/hayatta_kalma/ates-yakma").json()
+    assert "uyari" in j["gorseller"]
+    assert "adim-1" in j["gorseller"]
+
+
+def test_cizim_sunuluyor():
+    r = istemci.get("/api/kartlar/hayatta_kalma/ates-yakma/gorsel/adim-1.svg")
+    assert r.status_code == 200
+    assert r.headers["content-type"].startswith("image/svg+xml")
+    assert r.text.startswith("<svg")
+
+
+def test_olmayan_ya_da_gecersiz_cizim_404():
+    assert istemci.get("/api/kartlar/hayatta_kalma/ates-yakma/gorsel/yok.svg").status_code == 404
+    assert istemci.get("/api/kartlar/hayatta_kalma/ates-yakma/gorsel/..%2F..%2Fates-yakma.md").status_code == 404
+    assert istemci.get("/api/kartlar/hayatta_kalma/ates-yakma/gorsel/adim-1.png").status_code == 404
+
+
+def test_cizimi_olmayan_kartta_bos_liste():
+    j = istemci.get("/api/kartlar/ilk_yardim/ciddi-kanama").json()
+    assert j["gorseller"] == []
