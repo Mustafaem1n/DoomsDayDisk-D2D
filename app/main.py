@@ -9,6 +9,7 @@ from dataclasses import asdict
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 
 from drivers import hw_mode, surucu_al
@@ -16,7 +17,12 @@ from drivers import hw_mode, surucu_al
 SURUM = "0.0.1"
 WEB = Path(__file__).parent / "web"
 
-app = FastAPI(title="Prepper Disk TR", version=SURUM)
+class UTF8JSONResponse(JSONResponse):
+    """charset belirtilmezse Safari Türkçe karakterleri bozuk gösteriyor."""
+    media_type = "application/json; charset=utf-8"
+
+
+app = FastAPI(title="Prepper Disk TR", version=SURUM, default_response_class=UTF8JSONResponse)
 
 
 # ------------------------------------------------------------------ Genel
@@ -68,9 +74,9 @@ def sim_tus(tus: str, uzun: bool = False):
 
 
 # ------------------------------------------------------------------ Servisler
-# Aşama 1+: app/services/ altındaki modüller burada router olarak eklenecek, örn:
-#   from app.services import arama
-#   app.include_router(arama.router, prefix="/api/arama")
+from app.services import kartlar  # noqa: E402
+
+app.include_router(kartlar.router, prefix="/api/kartlar")
 
 
 # ------------------------------------------------------------------ Arayüz
