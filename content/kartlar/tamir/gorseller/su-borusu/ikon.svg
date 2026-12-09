@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Patlayan su borusu"><title>Patlayan su borusu</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><style>.l{stroke-width:7}.ls{stroke-width:4.5}</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="420" fill="#0f3d6e"/><rect width="600" height="420" fill="url(#iz)"/><rect width="600" height="420" fill="url(#iz5)"/><rect class="l f" x="20" y="240" width="264" height="40" rx="0"/><rect class="l f" x="316" y="240" width="264" height="40" rx="0"/><path class="ls" d="M284 240 l6 6 l-6 6 l6 8 M316 240 l-6 6 l6 6 l-6 8"/><path class="su" d="M300 240 q-80 -100 -160 -40"/><path class="su" d="M300 240 q-32 -100 -64 -40"/><path class="su" d="M300 240 q32 -100 64 -40"/><path class="su" d="M300 240 q80 -100 160 -40"/><path class="su" d="M300 280 q-40 60 -56.0 120"/><path class="su" d="M300 280 q40 60 56.0 120"/></svg>

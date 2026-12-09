@@ -59,8 +59,19 @@ def test_olmayan_ya_da_gecersiz_cizim_404():
     assert istemci.get("/api/kartlar/hayatta_kalma/ates-yakma/gorsel/adim-1.png").status_code == 404
 
 
-def test_cizimi_olmayan_kartta_bos_liste():
-    j = istemci.get("/api/kartlar/ilk_yardim/ciddi-kanama").json()
+def _cizimsiz_kart(tmp_path, monkeypatch):
+    """Geçici içerik klasöründe çizimi ve ikonu olmayan tek bir kart."""
+    klasor = tmp_path / "kartlar" / "ilk_yardim"
+    klasor.mkdir(parents=True)
+    (klasor / "cizimsiz.md").write_text(
+        "---\nid: ilk_yardim/cizimsiz\nbaslik: Çizimsiz\nkategori: ilk_yardim\n---\n\n## Hemen yap\n1. Dene.\n",
+        encoding="utf-8")
+    monkeypatch.setenv("CONTENT_DIR", str(tmp_path))
+
+
+def test_cizimi_olmayan_kartta_bos_liste(tmp_path, monkeypatch):
+    _cizimsiz_kart(tmp_path, monkeypatch)
+    j = istemci.get("/api/kartlar/ilk_yardim/cizimsiz").json()
     assert j["gorseller"] == []
 
 
@@ -75,4 +86,11 @@ def test_listede_ikon_bilgisi():
     assert all(k["ikon"] for k in kartlar)
     r = istemci.get("/api/kartlar/hayatta_kalma/ates-yakma/gorsel/ikon.svg")
     assert r.status_code == 200
-    assert istemci.get("/api/kartlar", params={"kategori": "ilk_yardim"}).json()[0]["ikon"] is False
+    ilk = {k["ad"]: k for k in istemci.get("/api/kartlar", params={"kategori": "ilk_yardim"}).json()}
+    assert ilk["ciddi-kanama"]["ikon"] is True
+
+
+def test_ikonu_olmayan_kart_listede_false(tmp_path, monkeypatch):
+    _cizimsiz_kart(tmp_path, monkeypatch)
+    kartlar = istemci.get("/api/kartlar", params={"kategori": "ilk_yardim"}).json()
+    assert [k["ikon"] for k in kartlar] == [False]

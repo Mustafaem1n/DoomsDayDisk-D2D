@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Kalın tabanlı ayakkabı, eldiven, toz maskesi; fener dışarıda yakılır, mum ve çakmak kullanılmaz"><title>Kalın tabanlı ayakkabı, eldiven, toz maskesi; fener dışarıda yakılır, mum ve çakmak kullanılmaz</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M40 290 L40 240 L80 240 L100 280 L170 290 L170 310 L40 310 Z"/><text x="105" y="334" class="ts" text-anchor="middle">kalın taban</text><path class="l f" d="M220.2 300.0 L215.8 256.0 L211.4 207.6 Q218.0 198.8 224.6 207.6 L229.0 238.4 L231.2 194.4 Q238.9 185.6 246.6 194.4 L246.6 236.2 L253.2 198.8 Q260.9 192.2 266.4 201.0 L262.0 240.6 L273.0 212.0 Q280.7 207.6 284.0 216.4 L275.2 256.0 L290.6 260.4 Q299.4 271.4 288.4 278.0 L266.4 280.2 L259.8 300.0"/><text x="240" y="334" class="ts" text-anchor="middle">eldiven</text><path class="l f" d="M324.0 245.6 Q360 229.4 396.0 245.6 L390.6 276.2 Q360 290.6 329.4 276.2 Z"/><line class="ls" x1="324.0" y1="245.6" x2="297.0" y2="233.0"/><line class="ls" x1="396.0" y1="245.6" x2="423.0" y2="233.0"/><line class="ls" x1="338.4" y1="260" x2="381.6" y2="260"/><line class="ls" x1="342.0" y1="270.8" x2="378.0" y2="270.8"/><text x="360" y="334" class="ts" text-anchor="middle">toz maskesi</text><rect class="l f" x="414.0" y="97.2" width="72.0" height="25.6" rx="6"/><path class="l f" d="M486.0 97.2 L506.8 87.6 V132.4 L486.0 122.8"/><rect class="ls" x="438.0" y="90.8" width="12.8" height="6.4" rx="2"/><path d="M508 96 L578 64 L578 156 L508 124 Z" fill="#ffd27a" fill-opacity=".18"/><text x="500" y="60" class="ts" text-anchor="middle">dışarıda yak</text><rect class="l f" x="490.4" y="214.0" width="19.200000000000003" height="56.0" rx="3"/><line class="ls" x1="500" y1="214.0" x2="500" y2="206.0"/><path class="a" d="M500 206.0 C492.96 203.44 492.32 193.84 498.08 186.16 C498.72 191.92 501.92 193.2 501.28 183.6 C508.32 191.28 507.68 202.8 500 206.0Z"/><circle class="y" cx="500" cy="240" r="40"/><line class="y" x1="471.716" y1="211.716" x2="528.284" y2="268.284"/><text x="500" y="310" class="ts" text-anchor="middle">mum, çakmak yok</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="427.6" y="348" width="158.4" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="439.6" y="369" class="ts">EŞYA 2 · KORUN</text></svg>

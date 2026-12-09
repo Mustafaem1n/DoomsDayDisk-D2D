@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Uyanık ve yutabilen şeker hastasına şeker ya da şekerli içecek verilir; 15 dakikada düzelmezse tekrarlanır"><title>Uyanık ve yutabilen şeker hastasına şeker ya da şekerli içecek verilir; 15 dakikada düzelmezse tekrarlanır</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><rect class="ls f" x="80.0" y="160.0" width="42.0" height="42.0" rx="4"/><rect class="ls f" x="127.6" y="160.0" width="42.0" height="42.0" rx="4"/><rect class="ls f" x="103.8" y="115.2" width="42.0" height="42.0" rx="4"/><path class="l f" d="M219.2 162.0 L228.0 250 H272.0 L280.8 162.0"/><path class="suf" d="M222.5 188.39999999999998 L228.0 250 H272.0 L277.5 188.39999999999998 Z"/><circle class="l f" cx="440" cy="130" r="40"/><line class="ls" x1="440.0" y1="97.2" x2="440" y2="90"/><line class="ls" x1="472.8" y1="130.0" x2="480" y2="130"/><line class="ls" x1="440.0" y1="162.8" x2="440" y2="170"/><line class="ls" x1="407.2" y1="130.0" x2="400" y2="130"/><line class="l" x1="440" y1="130" x2="440" y2="110.0"/><line class="ls" x1="440" y1="130" x2="464.0" y2="130"/><circle cx="440" cy="130" r="4" fill="#e9f3ff"/><text x="440" y="200" class="tb" text-anchor="middle">15 dk</text><text x="300" y="300" class="ts" text-anchor="middle">uyanık ve yutabiliyorsa · bilinci kapalıysa ağzına hiçbir şey</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="408.4" y="348" width="177.6" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="420.4" y="369" class="ts">ŞEKER HASTASIYSA</text></svg>

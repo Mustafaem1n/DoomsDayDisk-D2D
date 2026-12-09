@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="El ve ayak doğal duruşunda bırakılır, zorla açılmaz, mümkünse yukarı kaldırılır"><title>El ve ayak doğal duruşunda bırakılır, zorla açılmaz, mümkünse yukarı kaldırılır</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M141.2 300.0 L134.8 236.0 L128.4 165.6 Q138.0 152.8 147.6 165.6 L154.0 210.4 L157.2 146.4 Q168.4 133.6 179.6 146.4 L179.6 207.2 L189.2 152.8 Q200.4 143.2 208.4 156.0 L202.0 213.6 L218.0 172.0 Q229.2 165.6 234.0 178.4 L221.2 236.0 L243.6 242.4 Q256.4 258.4 240.4 268.0 L208.4 271.2 L198.8 300.0"/><ellipse cx="138.0" cy="165.6" rx="11.2" ry="17.6" fill="#9cc9ff" fill-opacity=".75"/><ellipse cx="168.4" cy="149.6" rx="11.2" ry="17.6" fill="#9cc9ff" fill-opacity=".75"/><ellipse cx="198.8" cy="159.2" rx="11.2" ry="17.6" fill="#9cc9ff" fill-opacity=".75"/><ellipse cx="226.0" cy="178.4" rx="11.2" ry="17.6" fill="#9cc9ff" fill-opacity=".75"/><line class="l" x1="300" y1="230" x2="300" y2="120" marker-end="url(#ok)"/><text x="310" y="110" class="ts" text-anchor="start">yukarı kaldır</text><text x="450" y="230" class="ts" text-anchor="middle">doğal duruşunda</text><text x="450" y="260" class="t" text-anchor="middle">zorla açma</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="370.0" y="348" width="216.0" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="382.0" y="369" class="ts">DONMA 4 · ZORLA AÇMA</text></svg>

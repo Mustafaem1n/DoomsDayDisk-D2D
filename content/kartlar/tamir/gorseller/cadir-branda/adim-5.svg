@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Bant güneşte ve yağmurda bozulur, sonra yamayla değiştirilir"><title>Bant güneşte ve yağmurda bozulur, sonra yamayla değiştirilir</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><circle class="a" cx="110" cy="110" r="30"/><line class="ls" x1="148.0" y1="110.0" x2="162.0" y2="110.0"/><line class="ls" x1="136.8700576850888" y1="136.8700576850888" x2="146.76955262170048" y2="146.76955262170048"/><line class="ls" x1="110.0" y1="148.0" x2="110.0" y2="162.0"/><line class="ls" x1="83.1299423149112" y1="136.8700576850888" x2="73.23044737829953" y2="146.76955262170048"/><line class="ls" x1="72.0" y1="110.0" x2="58.0" y2="110.0"/><line class="ls" x1="83.12994231491119" y1="83.1299423149112" x2="73.23044737829952" y2="73.23044737829953"/><line class="ls" x1="110.0" y1="72.0" x2="109.99999999999999" y2="58.0"/><line class="ls" x1="136.8700576850888" y1="83.12994231491119" x2="146.76955262170046" y2="73.23044737829952"/><rect class="l f" x="220" y="60" width="200" height="160" rx="6"/><rect x="232" y="72" width="176" height="136" rx="3" fill="none" stroke="#9cc9ff" stroke-width="2" stroke-dasharray="4 5"/><rect x="250" y="120" width="140" height="40" rx="12" fill="#9cc9ff" fill-opacity=".3"/><path class="ls" d="M250 128 q10 -16 24 -4"/><line class="l" x1="440" y1="140" x2="490" y2="140" marker-end="url(#ok)"/><path class="l f" d="M500 122.0 L540.0 90.0 L580 122.0 L580 190 L500 190 Z"/><path d="M510 126.0 L540.0 102.0 L570 126.0 L570 180 L510 180 Z" style="fill:none;stroke:#e9f3ff;stroke-width:2.5;stroke-dasharray:6 5"/><text x="320" y="270" class="ts" text-anchor="middle">güneşte ve yağmurda bozulur:</text><text x="320" y="296" class="ts" text-anchor="middle">fırsat bulunca yamayla değiştir</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="341.20000000000005" y="348" width="244.79999999999998" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="353.20000000000005" y="369" class="ts">ADIM 5 · BANT GEÇİCİDİR</text></svg>

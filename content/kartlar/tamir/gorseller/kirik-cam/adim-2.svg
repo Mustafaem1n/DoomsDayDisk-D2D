@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Kalın eldiven, gözlük ve kalın tabanlı ayakkabı"><title>Kalın eldiven, gözlük ve kalın tabanlı ayakkabı</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M106.6 290.0 L101.4 238.0 L96.2 180.8 Q104.0 170.4 111.8 180.8 L117.0 217.2 L119.6 165.2 Q128.7 154.8 137.8 165.2 L137.8 214.6 L145.6 170.4 Q154.7 162.6 161.2 173.0 L156.0 219.8 L169.0 186.0 Q178.1 180.8 182.0 191.2 L171.6 238.0 L189.8 243.2 Q200.2 256.2 187.2 264.0 L161.2 266.6 L153.4 290.0"/><text x="130" y="330" class="ts" text-anchor="middle">kalın eldiven</text><circle class="l" cx="268.8" cy="160" r="24.0"/><circle class="l" cx="331.2" cy="160" r="24.0"/><line class="l" x1="292.8" y1="160" x2="307.2" y2="160"/><line class="l" x1="244.8" y1="155.2" x2="220.8" y2="143.2"/><line class="l" x1="355.2" y1="155.2" x2="379.2" y2="143.2"/><text x="300" y="230" class="ts" text-anchor="middle">gözlük</text><path class="l f" d="M410 280 L410 230 L450 230 L470 270 L540 280 L540 300 L410 300 Z"/><line class="l" x1="410" y1="300" x2="540" y2="300"/><text x="475" y="330" class="ts" text-anchor="middle">kalın taban</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="427.6" y="348" width="158.4" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="439.6" y="369" class="ts">ADIM 2 · KORUN</text></svg>
