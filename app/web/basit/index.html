@@ -20,6 +20,7 @@
            font-size:30px; font-weight:700; min-height:220px; gap:12px; }
   a.kutu span { font-size:64px; }
   a.kutu.acil { background:var(--vurgu); }
+  a.kutu span.coklu { font-size:46px; letter-spacing:4px; }
   #uyari { display:none; background:var(--sari); color:#000; padding:16px; font-weight:700; text-align:center; }
   footer { padding:12px 20px; font-size:14px; opacity:.6; }
 
@@ -33,6 +34,17 @@
             text-decoration:none; font-size:28px; font-weight:700; }
   a.satir small { font-size:18px; font-weight:600; color:var(--sari); margin-top:4px; }
   .bos { color:var(--soluk); margin-top:24px; }
+  /* Liste karoları: 3 sütun; yeni kartlar alt satırlara eklenir */
+  .izgara { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:12px; }
+  a.karo { display:flex; flex-direction:column; border-radius:18px; overflow:hidden; background:var(--kutu);
+           color:inherit; text-decoration:none; }
+  a.karo .ikon { aspect-ratio:10/7; background-color:var(--mavi);
+                 background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
+                 background-size:14px 14px; }
+  a.karo .ikon img { width:100%; height:100%; display:block; }
+  a.karo b { padding:10px 12px 12px; font-size:20px; line-height:1.2; hyphens:auto; }
+  a.karo small { display:block; font-size:14px; font-weight:600; color:var(--sari); margin-top:4px; }
 
   /* Kart ekranı: her adım ayrı bir kart */
   .kust { display:flex; align-items:center; gap:14px; }
@@ -77,7 +89,7 @@
   .gezin .sonraki { background:#fff; color:#111; }
   .gezin button:disabled { opacity:.3; cursor:default; }
   .kaynak { font-size:15px; color:#9aa3ad; margin:12px 2px 0; line-height:1.35; }
-  a.geri:focus-visible, a.satir:focus-visible, a.kutu:focus-visible, .gezin button:focus-visible,
+  a.geri:focus-visible, a.satir:focus-visible, a.karo:focus-visible, a.kutu:focus-visible, .gezin button:focus-visible,
   .sekmeler button:focus-visible, a.ara:focus-visible { outline:4px solid var(--sari); outline-offset:3px; }
 </style>
 </head>
@@ -89,7 +101,7 @@
     <a class="kutu acil" href="#liste/ilk_yardim"><span>✚</span>İlk yardım</a>
     <a class="kutu" href="#yakinda/harita"><span>🗺</span>Harita</a>
     <a class="kutu" href="#yakinda/asistan"><span>💬</span>Asistan</a>
-    <a class="kutu" href="#liste/hayatta_kalma"><span>🔥</span>Hayatta kalma</a>
+    <a class="kutu" href="#liste/hayatta_kalma"><span class="coklu" aria-hidden="true">⛺💧🔥🧭</span>Hayatta kalma</a>
     <a class="kutu" href="#yakinda/ilaclar"><span>💊</span>İlaçlar</a>
     <a class="kutu" href="#liste/tamir"><span>🔧</span>Tamir</a>
   </main>
@@ -153,10 +165,12 @@ async function goster() {
 async function listeHtml(kat) {
   if (!AD[kat]) return `<div>${ANA_SAYFA}</div><p class="bos">Böyle bir bölüm yok.</p>`;
   const kartlar = await (await fetch(`/api/kartlar?kategori=${encodeURIComponent(kat)}`)).json();
-  const satirlar = kartlar.map(k =>
-    `<a class="satir" href="#kart/${esc(k.kategori)}/${esc(k.ad)}">${esc(k.baslik)}` +
-    (k.durum !== 'onayli' ? `<small>Kontrol edilmedi</small>` : '') + `</a>`).join('');
-  return `<div>${ANA_SAYFA}</div><h1>${AD[kat]}</h1>` + (satirlar || `<p class="bos">Bu bölümde henüz kart yok.</p>`);
+  const karolar = kartlar.map(k =>
+    `<a class="karo" href="#kart/${esc(k.kategori)}/${esc(k.ad)}"><div class="ikon">` +
+    (k.ikon ? `<img src="/api/kartlar/${esc(k.kategori)}/${esc(k.ad)}/gorsel/ikon.svg" alt="">` : '') +
+    `</div><b>${esc(k.baslik)}` + (k.durum !== 'onayli' ? `<small>Kontrol edilmedi</small>` : '') + `</b></a>`).join('');
+  return `<div>${ANA_SAYFA}</div><h1>${AD[kat]}</h1>` +
+    (karolar ? `<div class="izgara">${karolar}</div>` : `<p class="bos">Bu bölümde henüz kart yok.</p>`);
 }
 
 /* ---------------------------------------------------------------- Kart gövdesi

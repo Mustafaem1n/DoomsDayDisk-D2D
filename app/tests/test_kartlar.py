@@ -11,7 +11,7 @@ def test_liste_hayatta_kalma_kartlarini_iceriyor():
     kartlar = r.json()
     adlar = {k["ad"] for k in kartlar}
     assert "ates-yakma" in adlar
-    assert len(adlar) == 10
+    assert len(adlar) == 15
     assert all(k["kategori"] == "hayatta_kalma" for k in kartlar)
 
 
@@ -62,3 +62,17 @@ def test_olmayan_ya_da_gecersiz_cizim_404():
 def test_cizimi_olmayan_kartta_bos_liste():
     j = istemci.get("/api/kartlar/ilk_yardim/ciddi-kanama").json()
     assert j["gorseller"] == []
+
+
+def test_yiyecek_karti_bolum_cizimleri():
+    j = istemci.get("/api/kartlar/hayatta_kalma/yiyecek-saklama").json()
+    assert "## Kuru yiyeceği sakla" in j["govde"]
+    assert {"uyari", "adim-7", "kuru-yiyecegi-sakla-1", "kuru-yiyecegi-sakla-5", "bunlari-at", "evde-elektrik-kesildiyse"} <= set(j["gorseller"])
+
+
+def test_listede_ikon_bilgisi():
+    kartlar = istemci.get("/api/kartlar", params={"kategori": "hayatta_kalma"}).json()
+    assert all(k["ikon"] for k in kartlar)
+    r = istemci.get("/api/kartlar/hayatta_kalma/ates-yakma/gorsel/ikon.svg")
+    assert r.status_code == 200
+    assert istemci.get("/api/kartlar", params={"kategori": "ilk_yardim"}).json()[0]["ikon"] is False

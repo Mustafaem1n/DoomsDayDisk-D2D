@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Sabun yoksa en az yüzde 60 alkollü el dezenfektanı"><title>Sabun yoksa en az yüzde 60 alkollü el dezenfektanı</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M189.2 290 V164.0 Q189.2 136.0 208.8 124.80000000000001 V105.20000000000002 H231.2 V124.80000000000001 Q250.8 136.0 250.8 164.0 V290 Z"/><rect class="ls" x="196" y="160" width="48" height="36" rx="4"/><text x="220" y="186" class="ts" text-anchor="middle">%60</text><path class="l f" d="M360.2 290.0 L355.8 246.0 L351.4 197.6 Q358.0 188.8 364.6 197.6 L369.0 228.4 L371.2 184.4 Q378.9 175.6 386.6 184.4 L386.6 226.2 L393.2 188.8 Q400.9 182.2 406.4 191.0 L402.0 230.6 L413.0 202.0 Q420.7 197.6 424.0 206.4 L415.2 246.0 L430.6 250.4 Q439.4 261.4 428.4 268.0 L406.4 270.2 L399.8 290.0"/><text x="220" y="325" class="ts" text-anchor="middle">en az %60 alkollü</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="370.0" y="348" width="216.0" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="382.0" y="369" class="ts">ADIM 5 · SABUN YOKSA</text></svg>

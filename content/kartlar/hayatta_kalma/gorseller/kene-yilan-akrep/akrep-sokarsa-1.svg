@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Akrep sokmasında sakinleştir, sokulan yeri hareket ettirme"><title>Akrep sokmasında sakinleştir, sokulan yeri hareket ettirme</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="ls" d="M125.6 168.0 l-31.2 -11.200000000000001 l-9.6 16.8"/><path class="ls" d="M125.6 180.0 l-31.2 -7.199999999999999 l-9.6 16.8"/><path class="ls" d="M125.6 192.0 l-31.2 -3.1999999999999997 l-9.6 16.8"/><path class="ls" d="M125.6 204.0 l-31.2 0.8000000000000004 l-9.6 16.8"/><path class="ls" d="M154.4 168.0 l31.2 -11.200000000000001 l9.6 16.8"/><path class="ls" d="M154.4 180.0 l31.2 -7.199999999999999 l9.6 16.8"/><path class="ls" d="M154.4 192.0 l31.2 -3.1999999999999997 l9.6 16.8"/><path class="ls" d="M154.4 204.0 l31.2 0.8000000000000004 l9.6 16.8"/><ellipse class="l f" cx="140" cy="184.8" rx="19.2" ry="36.0"/><path class="l" d="M130.4 151.2 L104.0 120.0 L113.6 96.0"/><ellipse class="l f" cx="111.2" cy="81.60000000000001" rx="12.0" ry="16.8"/><path class="l" d="M149.6 151.2 L176.0 120.0 L166.4 96.0"/><ellipse class="l f" cx="168.8" cy="81.60000000000001" rx="12.0" ry="16.8"/><path class="l" d="M140.0 220.8 q0 36.0 24.0 60.0 q28.799999999999997 24.0 48.0 -7.199999999999999 q14.399999999999999 -28.799999999999997 -7.199999999999999 -36.0"/><path class="y" style="stroke-width:4" d="M204.8 237.6 l-12.0 -9.6"/><path class="l f" d="M260.0 250.0 L500.0 245.2 Q524.0 250.0 540.0 242.0 L557.6 238.8 Q565.6 229.2 554.4 221.2 L524.0 218.0 L500.0 213.2 L260.0 210.0 Z"/><text x="420" y="100" class="t" text-anchor="middle">sokulan yeri</text><text x="420" y="128" class="t" text-anchor="middle">hareket ettirme</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="360.4" y="348" width="225.6" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="372.4" y="369" class="ts">AKREP 1 · SAKİNLEŞTİR</text></svg>

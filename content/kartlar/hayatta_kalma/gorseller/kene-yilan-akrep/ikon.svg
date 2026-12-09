@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Kene, akrep ve yılan"><title>Kene, akrep ve yılan</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><style>.l{stroke-width:7}.ls{stroke-width:4.5}</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="420" fill="#0f3d6e"/><rect width="600" height="420" fill="url(#iz)"/><rect width="600" height="420" fill="url(#iz5)"/><path class="ls" d="M92.0 179.2 q-32.4 -46.800000000000004 -54.0 -50.4"/><path class="ls" d="M92.0 186.4 q-32.4 -32.4 -54.0 -21.6"/><path class="ls" d="M92.0 193.6 q-32.4 -18.0 -54.0 7.2"/><path class="ls" d="M92.0 200.8 q-32.4 -3.6 -54.0 36.0"/><path class="ls" d="M128.0 179.2 q32.4 -46.800000000000004 54.0 -50.4"/><path class="ls" d="M128.0 186.4 q32.4 -32.4 54.0 -21.6"/><path class="ls" d="M128.0 193.6 q32.4 -18.0 54.0 7.2"/><path class="ls" d="M128.0 200.8 q32.4 -3.6 54.0 36.0"/><ellipse class="l f" cx="110" cy="200.8" rx="32.4" ry="43.2"/><ellipse class="l f" cx="110" cy="146.8" rx="14.4" ry="14.4"/><line class="ls" x1="110" y1="132.4" x2="110" y2="118.0"/><path class="ls" d="M453.2 196.0 l-36.4 -13.066666666666666 l-11.2 19.599999999999998"/><path class="ls" d="M453.2 210.0 l-36.4 -8.399999999999999 l-11.2 19.599999999999998"/><path class="ls" d="M453.2 224.0 l-36.4 -3.733333333333333 l-11.2 19.599999999999998"/><path class="ls" d="M453.2 238.0 l-36.4 0.9333333333333337 l-11.2 19.599999999999998"/><path class="ls" d="M486.8 196.0 l36.4 -13.066666666666666 l11.2 19.599999999999998"/><path class="ls" d="M486.8 210.0 l36.4 -8.399999999999999 l11.2 19.599999999999998"/><path class="ls" d="M486.8 224.0 l36.4 -3.733333333333333 l11.2 19.599999999999998"/><path class="ls" d="M486.8 238.0 l36.4 0.9333333333333337 l11.2 19.599999999999998"/><ellipse class="l f" cx="470" cy="215.6" rx="22.4" ry="42.0"/><path class="l" d="M458.8 176.4 L428.0 140.0 L439.2 112.0"/><ellipse class="l f" cx="436.4" cy="95.2" rx="14.0" ry="19.599999999999998"/><path class="l" d="M481.2 176.4 L512.0 140.0 L500.8 112.0"/><ellipse class="l f" cx="503.6" cy="95.2" rx="14.0" ry="19.599999999999998"/><path class="l" d="M470.0 257.6 q0 42.0 28.0 70.0 q33.599999999999994 28.0 56.0 -8.399999999999999 q16.799999999999997 -33.599999999999994 -8.399999999999999 -42.0"/><path class="y" style="stroke-width:4" d="M545.6 277.2 l-14.0 -11.2"/><path class="l" style="stroke-width:16;stroke:#e9f3ff" d="M60.0 380.0 C116.0 338.0 172.0 408.0 228.0 366.0 S326.0 324.0 382.0 338.0"/><path class="l" style="stroke-width:9;stroke:#0f3d6e" d="M60.0 380.0 C116.0 338.0 172.0 408.0 228.0 366.0 S326.0 324.0 382.0 338.0"/><ellipse class="l f" cx="407.2" cy="332.4" rx="30.799999999999997" ry="18.2"/><circle class="ls" cx="418.4" cy="326.8" r="3.5"/><path class="y" style="stroke-width:3" d="M438.0 332.4 l14.0 -5.6 m-14.0 5.6 l14.0 5.6"/></svg>

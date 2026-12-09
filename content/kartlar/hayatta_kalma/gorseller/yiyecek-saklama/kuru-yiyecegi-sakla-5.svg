@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Kavanozda nem ya da haşere izi var mı, ara ara kontrol edilir"><title>Kavanozda nem ya da haşere izi var mı, ara ara kontrol edilir</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M172.2 120.0 Q162.0 143.8 162.0 164.2 V276.4 Q162.0 290 179.0 290 H281.0 Q298.0 290 298.0 276.4 V164.2 Q298.0 143.8 287.8 120.0 Z"/><rect x="168.8" y="184.6" width="122.4" height="98.60000000000001" fill="#e9f3ff" fill-opacity=".22"/><rect class="l f" x="165.4" y="89.4" width="129.2" height="34.0" rx="4"/><line class="ls" x1="189.2" y1="96.2" x2="189.2" y2="116.6"/><line class="ls" x1="209.6" y1="96.2" x2="209.6" y2="116.6"/><line class="ls" x1="230.0" y1="96.2" x2="230.0" y2="116.6"/><line class="ls" x1="250.4" y1="96.2" x2="250.4" y2="116.6"/><line class="ls" x1="270.8" y1="96.2" x2="270.8" y2="116.6"/><path class="suf" stroke="#7fd3ff" stroke-width="2" d="M200 197.4 Q207.2 208.2 200 211.8 Q192.8 208.2 200 197.4Z"/><path class="suf" stroke="#7fd3ff" stroke-width="2" d="M260 177.4 Q267.2 188.2 260 191.8 Q252.8 188.2 260 177.4Z"/><ellipse class="ls f" cx="224.2" cy="250" rx="5.4" ry="4.5"/><ellipse class="ls f" cx="235.0" cy="250" rx="4.5" ry="3.6"/><ellipse class="ls f" cx="246.7" cy="250" rx="7.2" ry="5.4"/><line class="ls" x1="233.2" y1="250" x2="227.8" y2="259.0"/><line class="ls" x1="233.2" y1="250" x2="227.8" y2="241.0"/><line class="ls" x1="236.8" y1="250" x2="231.4" y2="259.0"/><line class="ls" x1="236.8" y1="250" x2="231.4" y2="241.0"/><line class="ls" x1="240.4" y1="250" x2="235.0" y2="259.0"/><line class="ls" x1="240.4" y1="250" x2="235.0" y2="241.0"/><circle class="l" cx="245" cy="215" r="85"/><circle cx="245" cy="215" r="81" fill="#e9f3ff" fill-opacity=".06"/><line class="y" x1="306.2" y1="276.2" x2="372.5" y2="342.5"/><line class="ls" x1="260" y1="190" x2="420" y2="130"/><circle cx="260" cy="190" r="4" fill="#e9f3ff"/><text x="428" y="136" class="t" text-anchor="start">nem</text><line class="ls" x1="250" y1="252" x2="420" y2="240"/><circle cx="250" cy="252" r="4" fill="#e9f3ff"/><text x="428" y="246" class="t" text-anchor="start">haşere izi</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="293.2" y="348" width="292.8" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="305.2" y="369" class="ts">KURU YİYECEK 5 · ARA ARA BAK</text></svg>
