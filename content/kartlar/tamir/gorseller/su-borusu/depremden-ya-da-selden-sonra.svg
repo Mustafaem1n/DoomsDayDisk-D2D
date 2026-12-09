@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Depremden sonra su vanası da kapatılır; şebeke suyu arıtılmadan içilmez"><title>Depremden sonra su vanası da kapatılır; şebeke suyu arıtılmadan içilmez</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><rect class="l f" x="77.0" y="113.7" width="125.99999999999999" height="12.6" rx="0"/><rect class="l f" x="126.0" y="108.8" width="28.0" height="22.4" rx="5"/><circle cx="140" cy="108.8" r="3.5" fill="#ffd27a"/><line x1="140" y1="108.8" x2="140" y2="65.4" style="stroke:#ffd27a;stroke-width:7.0;fill:none;stroke-linecap:round"/><text x="140" y="170" class="ts" text-anchor="middle">su vanası da kapalı</text><path class="l f" d="M386.4 74.0 L396.0 170 H444.0 L453.6 74.0"/><path class="suf" d="M390.0 102.8 L396.0 170 H444.0 L450.0 102.8 Z"/><circle cx="408.0" cy="158.0" r="2.5" fill="#c9a86a"/><circle cx="427.2" cy="148.4" r="2.5" fill="#c9a86a"/><circle cx="415.2" cy="134.0" r="2.5" fill="#c9a86a"/><circle cx="434.4" cy="160.4" r="2.5" fill="#c9a86a"/><circle cx="403.2" cy="122.0" r="2.5" fill="#c9a86a"/><circle cx="429.6" cy="117.2" r="2.5" fill="#c9a86a"/><circle cx="420.0" cy="146.0" r="2.5" fill="#c9a86a"/><text x="420" y="230" class="ts" text-anchor="middle">şebeke suyu kirli olabilir</text><text x="420" y="254" class="ts" text-anchor="middle">içmeden önce arıt</text><path d="M104.8 252.0 L111.2 300 H168.8 L175.2 252.0 Z" class="suf"/><path class="l" d="M100.0 236.0 L111.2 300 H168.8 L180.0 236.0"/><path class="ls" d="M100.0 236.0 Q140 188.0 180.0 236.0"/><line class="y" x1="122" y1="212" x2="158" y2="248"/><line class="y" x1="122" y1="248" x2="158" y2="212"/><text x="140" y="330" class="ts" text-anchor="middle">kova suyunu içme</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="379.6" y="348" width="206.4" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="391.6" y="369" class="ts">DEPREM, SEL SONRASI</text></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Cam hâlâ düşüyorsa ya da sallanıyorsa yaklaşılmaz"><title>Cam hâlâ düşüyorsa ya da sallanıyorsa yaklaşılmaz</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><rect class="l f" x="50" y="40" width="220" height="240" rx="2"/><rect x="60" y="50" width="200" height="220" fill="#06223f" stroke="#e9f3ff" stroke-width="2"/><line class="ls" x1="170.0" y1="149.0" x2="60" y2="94.0"/><line class="ls" x1="170.0" y1="149.0" x2="120.0" y2="50"/><line class="ls" x1="170.0" y1="149.0" x2="260" y2="72.0"/><line class="ls" x1="170.0" y1="149.0" x2="260" y2="204.0"/><line class="ls" x1="170.0" y1="149.0" x2="200.0" y2="270"/><line class="ls" x1="170.0" y1="149.0" x2="80.0" y2="270"/><line class="ls" x1="170.0" y1="149.0" x2="60" y2="182.0"/><path d="M140.0 139.0 L164.0 115.0 L196.0 135.0 L190.0 175.0 L156.0 179.0 Z" fill="#0f3d6e" stroke="#e9f3ff" stroke-width="2"/><line class="ls" x1="160" y1="270" x2="160" y2="320" marker-end="url(#ok)"/><path d="M150 322 l10.799999999999999 -18.0 l8.4 16.8 Z" fill="#9cc9ff" fill-opacity=".4" stroke="#e9f3ff" stroke-width="2"/><circle class="y" cx="450" cy="170" r="90"/><line class="y" x1="386.361" y1="106.361" x2="513.639" y2="233.639"/><circle class="l f" cx="450" cy="148.6" r="12.6"/><line class="l" x1="450" y1="161.2" x2="450" y2="218.8"/><path class="l" d="M426.6 208.0 L450 173.8 L473.4 208.0"/><path class="l" d="M432.0 280 L450 218.8 L468.0 280"/><text x="450" y="325" class="ts" text-anchor="middle">düşüyorsa yaklaşma</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="398.8" y="348" width="187.2" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="410.8" y="369" class="ts">ADIM 1 · ÖNCE BAK</text></svg>

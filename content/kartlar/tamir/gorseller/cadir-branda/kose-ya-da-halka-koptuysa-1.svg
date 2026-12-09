@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Branda köşesi yuvarlak bir taşa sarılıp ip arkasından bağlanıyor"><title>Branda köşesi yuvarlak bir taşa sarılıp ip arkasından bağlanıyor</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l" d="M95.0 82.0 L227.0 132.6 M95.0 258.0 L227.0 207.4"/><path d="M95.0 82.0 L227.0 132.6 L227.0 207.4 L95.0 258.0 Z" fill="#e9f3ff" fill-opacity=".08"/><ellipse class="l f" cx="255.6" cy="170" rx="44.0" ry="39.6"/><circle class="k" cx="255.6" cy="170" r="24.200000000000003"/><path class="l f" d="M297.4 156.8 L317.2 163.4 L317.2 176.6 L297.4 183.2"/><path d="M310.6 154.6 q10 14 0 28 q-10 -14 0 -28 M315.0 170 L447.0 170" style="stroke:#0f3d6e;stroke-width:15;fill:none;stroke-linecap:round;stroke-linejoin:round"/><path d="M310.6 154.6 q10 14 0 28 q-10 -14 0 -28 M315.0 170 L447.0 170" style="stroke:#e9f3ff;stroke-width:7;fill:none;stroke-linecap:round;stroke-linejoin:round"/><line class="ls" x1="256" y1="170" x2="300" y2="290"/><circle cx="256" cy="170" r="4" fill="#e9f3ff"/><text x="308" y="296" class="t" text-anchor="start">pürüzsüz taş, en az 3 cm</text><text x="500" y="100" class="ts" text-anchor="middle">ipi taşın arkasından</text><text x="500" y="124" class="ts" text-anchor="middle">boğarak bağla</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="398.8" y="348" width="187.2" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="410.8" y="369" class="ts">KÖŞE 1 · TAŞ BAĞI</text></svg>

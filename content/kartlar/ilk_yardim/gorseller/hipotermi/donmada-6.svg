@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Isınan bölge kullanılmaz, yeniden donmasın diye sarılı ve sıcak tutulur"><title>Isınan bölge kullanılmaz, yeniden donmasın diye sarılı ve sıcak tutulur</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M151.2 300.0 L144.8 236.0 L138.4 165.6 Q148.0 152.8 157.6 165.6 L164.0 210.4 L167.2 146.4 Q178.4 133.6 189.6 146.4 L189.6 207.2 L199.2 152.8 Q210.4 143.2 218.4 156.0 L212.0 213.6 L228.0 172.0 Q239.2 165.6 244.0 178.4 L231.2 236.0 L253.6 242.4 Q266.4 258.4 250.4 268.0 L218.4 271.2 L208.8 300.0"/><rect x="130" y="150" width="120" height="160" rx="6" fill="#e9f3ff" fill-opacity=".2" stroke="#e9f3ff" stroke-width="2" stroke-dasharray="6 5"/><line class="l" x1="386.0" y1="150.0" x2="454.0" y2="150.0"/><line class="l" x1="398.92" y1="150.0" x2="391.8135915646589" y2="142.68296787282486"/><line class="l" x1="398.92" y1="150.0" x2="391.8135915646589" y2="157.31703212717514"/><line class="l" x1="441.08" y1="150.0" x2="448.1864084353411" y2="157.31703212717514"/><line class="l" x1="441.08" y1="150.0" x2="448.1864084353411" y2="142.68296787282486"/><line class="l" x1="403.0" y1="120.55513627132909" x2="437.0" y2="179.44486372867092"/><line class="l" x1="409.46" y1="131.74418448822402" x2="412.24353148476996" y2="121.93133818996304"/><line class="l" x1="409.46" y1="131.74418448822402" x2="399.5700600798889" y2="129.24837031713818"/><line class="l" x1="430.54" y1="168.25581551177598" x2="427.75646851523" y2="178.06866181003696"/><line class="l" x1="430.54" y1="168.25581551177598" x2="440.4299399201111" y2="170.75162968286182"/><line class="l" x1="437.0" y1="120.55513627132908" x2="403.0" y2="179.44486372867092"/><line class="l" x1="430.54" y1="131.74418448822402" x2="440.4299399201111" y2="129.24837031713818"/><line class="l" x1="430.54" y1="131.74418448822402" x2="427.75646851523" y2="121.93133818996306"/><line class="l" x1="409.46" y1="168.25581551177598" x2="399.5700600798889" y2="170.75162968286182"/><line class="l" x1="409.46" y1="168.25581551177598" x2="412.24353148477" y2="178.06866181003696"/><line class="y" x1="376" y1="106" x2="464" y2="194"/><line class="y" x1="376" y1="194" x2="464" y2="106"/><text x="420" y="250" class="ts" text-anchor="middle">sarılı ve sıcak tut</text><text x="420" y="280" class="t" text-anchor="middle">kullanma</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="312.4" y="348" width="273.6" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="324.4" y="369" class="ts">DONMA 6 · YENİDEN DONMASIN</text></svg>

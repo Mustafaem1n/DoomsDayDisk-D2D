@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Elektrik yanığı temiz bezle örtülür ve 112 aranır; içeride derin olabilir"><title>Elektrik yanığı temiz bezle örtülür ve 112 aranır; içeride derin olabilir</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M20.0 250.0 L290.0 244.6 Q317.0 250.0 335.0 241.0 L354.8 237.4 Q363.8 226.6 351.2 217.6 L317.0 214.0 L290.0 208.6 L20.0 205.0 Z"/><ellipse cx="330" cy="230" rx="18.0" ry="7.199999999999999" fill="#ff8a5c" fill-opacity=".55" stroke="#ff8a5c" stroke-width="2"/><rect x="290" y="200" width="90" height="60" rx="6" fill="#e9f3ff" fill-opacity=".2" stroke="#e9f3ff" stroke-width="2" stroke-dasharray="6 5"/><rect class="l f" x="466.0" y="150.0" width="68.0" height="120.0" rx="10"/><line class="ls" x1="490.0" y1="260.0" x2="510.0" y2="260.0"/><text x="500" y="218.0" class="tb" text-anchor="middle">112</text><text x="220" y="120" class="ts" text-anchor="middle">küçük görünür,</text><text x="220" y="144" class="ts" text-anchor="middle">içeride derin olabilir</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="360.4" y="348" width="225.6" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="372.4" y="369" class="ts">ELEKTRİK 4 · ÖRT, 112</text></svg>

@@ -1460,6 +1460,2460 @@ def afet_cantasi():
     return c
 
 
+# ================================================================== TAMİR · gaz parçaları
+SARI = 'style="stroke:#ffd27a;stroke-width:{w};fill:none;stroke-linecap:round"'
+
+
+def kol_ciz(x1, y1, x2, y2, w=9):
+    """sarı vana kolu"""
+    return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" {SARI.format(w=w)}/>'
+
+
+def koku(x, y, n=3, ara=22, boy=60):
+    """gaz kokusu: yukarı kıvrılan sarı kesikli dalgalar"""
+    return "".join(f'<path d="M{x + i * ara} {y} q-10 -{boy / 4} 0 -{boy / 2} t0 -{boy / 2}" '
+                   f'style="stroke:#ffd27a;stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:6 6"/>'
+                   for i in range(n))
+
+
+def boru_vana(x, y, s=1.0, kapali=True, uzun=110):
+    """yatay boru üstünde küresel vana; kapalı: kol boruya dik, açık: kol boruyla aynı yönde"""
+    r = 9 * s
+    g = kutu(x - uzun * s, y - r, 2 * uzun * s, 2 * r, 0)
+    g += kutu(x - 20 * s, y - 16 * s, 40 * s, 32 * s, 5)
+    g += f'<circle cx="{x}" cy="{y - 16 * s}" r="{5 * s}" fill="#ffd27a"/>'
+    if kapali:
+        g += kol_ciz(x, y - 16 * s, x, y - 78 * s, 10 * s)
+    else:
+        g += kol_ciz(x, y - 18 * s, x + 66 * s, y - 22 * s, 10 * s)
+    return g
+
+
+def sayac(x, y, s=1.0):
+    """gaz sayacı; (x,y) alt orta, alttan iki boru çıkar"""
+    g = kutu(x - 55 * s, y - 130 * s, 110 * s, 130 * s, 8)
+    g += kutu(x - 36 * s, y - 112 * s, 72 * s, 28 * s, 3, "ls")
+    g += "".join(cizgi(x - 26 * s + i * 17 * s, y - 104 * s, x - 26 * s + i * 17 * s, y - 92 * s, "ls") for i in range(4))
+    g += daire(x, y - 48 * s, 18 * s, "ls")
+    g += cizgi(x - 30 * s, y, x - 30 * s, y + 30 * s) + cizgi(x + 30 * s, y, x + 30 * s, y + 30 * s)
+    return g
+
+
+def dugme(x, y, s=1.0):
+    """duvardaki ışık düğmesi; (x,y) orta"""
+    return (kutu(x - 34 * s, y - 50 * s, 68 * s, 100 * s, 10) + kutu(x - 14 * s, y - 28 * s, 28 * s, 56 * s, 6, "ls")
+            + cizgi(x - 14 * s, y, x + 14 * s, y, "ls"))
+
+
+def fis(x, y, s=1.0):
+    """fiş; (x,y) gövde alt orta, kablo aşağı"""
+    return (kutu(x - 26 * s, y - 50 * s, 52 * s, 50 * s, 10) + cizgi(x - 12 * s, y - 50 * s, x - 12 * s, y - 78 * s)
+            + cizgi(x + 12 * s, y - 50 * s, x + 12 * s, y - 78 * s) + yol(f"M{x} {y} q0 30 30 40", "ls"))
+
+
+def cakmak(x, y, s=1.0):
+    """çakmak, alevli; (x,y) alt orta"""
+    return (kutu(x - 18 * s, y - 80 * s, 36 * s, 80 * s, 6) + kutu(x - 18 * s, y - 100 * s, 36 * s, 20 * s, 2, "ls")
+            + alev(x, y - 104 * s, .5 * s))
+
+
+def mum(x, y, s=1.0):
+    return kutu(x - 12 * s, y - 70 * s, 24 * s, 70 * s, 3) + cizgi(x, y - 70 * s, x, y - 80 * s, "ls") + alev(x, y - 80 * s, .4 * s)
+
+
+def pencere(x, y, w=150, h=170, acik=True):
+    """pencere; (x,y) sol üst. acik=True: sağ kanat dışarı açılmış"""
+    g = kutu(x, y, w, h, 0) + cizgi(x + w / 2, y, x + w / 2, y + h, "ls")
+    if acik:
+        g += yol(f"M{x + w / 2} {y} L{x + w * 0.86} {y + h * 0.12} V{y + h * 0.88} L{x + w / 2} {y + h}", "l f")
+    return g
+
+
+def kapi(x, y, w=110, h=200, acik=True):
+    """kapı; (x,y) sol alt. açıkken kanat sağa açılır"""
+    g = yol(f"M{x} {y} V{y - h} H{x + w} V{y}", "l")
+    if acik:
+        g += f'<rect x="{x}" y="{y - h}" width="{w}" height="{h}" fill="#06223f" fill-opacity=".85"/>'
+        g += yol(f"M{x + w} {y} L{x + w * 1.45} {y + 6} V{y - h - 14} L{x + w} {y - h} Z", "l f")
+    else:
+        g += kutu(x, y - h, w, h, 0) + daire(x + w - 16, y - h / 2, 5, "ls")
+    return g
+
+
+def asansor(x, y, s=1.0):
+    """asansör kapısı; (x,y) alt orta"""
+    return (kutu(x - 50 * s, y - 150 * s, 100 * s, 150 * s, 0) + cizgi(x, y - 150 * s, x, y)
+            + yol(f"M{x - 10 * s} {y - 170 * s} l10 -14 l10 14 Z M{x - 10 * s} {y - 186 * s}", "ls"))
+
+
+def tup(x, y, s=1.0, regulator=True):
+    """LPG tüpü; (x,y) taban ortası. regulator=True: üstte regülatör ve hortum"""
+    g = kutu(x - 48 * s, y - 150 * s, 96 * s, 150 * s, 30 * s)
+    g += cizgi(x - 48 * s, y - 50 * s, x + 48 * s, y - 50 * s, "ls")
+    g += kutu(x - 9 * s, y - 172 * s, 18 * s, 22 * s, 2)                         # tüp vanası
+    g += yol(f"M{x - 38 * s} {y - 150 * s} V{y - 196 * s} M{x + 38 * s} {y - 150 * s} V{y - 196 * s}", "l")   # yaka
+    if regulator:
+        g += kutu(x - 26 * s, y - 196 * s, 52 * s, 24 * s, 7)
+        g += kol_ciz(x - 22 * s, y - 202 * s, x + 18 * s, y - 214 * s, 8 * s)
+        g += yol(f"M{x + 26 * s} {y - 184 * s} q60 0 64 70 t40 90", "l")
+    return g
+
+
+def regulator(x, y, s=1.0):
+    """tüpten ayrılmış regülatör ve hortum ucu"""
+    return (kutu(x - 26 * s, y - 12 * s, 52 * s, 24 * s, 7) + kol_ciz(x - 22 * s, y - 18 * s, x + 18 * s, y - 30 * s, 8 * s)
+            + yol(f"M{x + 26 * s} {y} q50 0 54 50", "l"))
+
+
+def supurge(x, y, s=1.0):
+    """süpürge, sapı sola yatık; (x,y) fırçanın yere değdiği orta"""
+    g = cizgi(x - 90 * s, y - 200 * s, x, y - 40 * s)
+    g += yol(f"M{x - 18 * s} {y - 46 * s} L{x + 16 * s} {y - 34 * s} L{x + 40 * s} {y} L{x - 40 * s} {y} Z", "l f")
+    g += "".join(cizgi(x + d * s, y - 6 * s, x + d * s * 1.1, y, "ls") for d in (-28, -14, 0, 14, 28))
+    return g
+
+
+def gaz_tabakasi(x1, x2, y, h=34):
+    """yere çökmüş ağır gaz"""
+    return (f'<path d="M{x1} {y} V{y - h} q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 H{x2} V{y} Z" '
+            f'fill="#ffd27a" fill-opacity=".18"/>')
+
+
+def kirik_boru(x, y, s=1.0):
+    """yerden çıkan, kırılmış gaz borusu; (x,y) zemin"""
+    g = yol(f"M{x - 140 * s} {y - 10 * s} H{x - 14 * s} L{x - 6 * s} {y - 24 * s} L{x - 16 * s} {y - 30 * s} H{x - 140 * s}", "l f")
+    g += yol(f"M{x + 140 * s} {y - 10 * s} H{x + 16 * s} L{x + 8 * s} {y - 18 * s} L{x + 18 * s} {y - 30 * s} H{x + 140 * s}", "l f")
+    return g
+
+
+def gaz_kokusu():
+    c = {}
+    c["uyari"] = svg("UYARI · GAZ KOKUSU",
+                     zemin(300) + sayac(130, 230, 1.1) + koku(60, 180, 3) + koku(180, 150, 2)
+                     + cakmak(330, 290, 1.1) + yasak(330, 205, 85)
+                     + t(440, 110, "kıvılcım", "start", "tb") + t(440, 145, "patlatabilir", "start")
+                     + t(440, 200, "tamir etme:", "start", "ts") + t(440, 226, "kapat, havalandır,", "start", "ts")
+                     + t(440, 252, "uzaklaş", "start", "ts"),
+                     "Gaz kokusu varken küçük bir kıvılcım bile patlamaya yol açabilir")
+    c["adim-1"] = svg("ADIM 1 · ATEŞ YAKMA",
+                      zemin(300) + cakmak(180, 296, 1.3) + mum(300, 296, 1.3) + yasak(240, 190, 105)
+                      + koku(450, 270, 3, 26, 120)
+                      + t(240, 330, "kibrit, çakmak, sigara, mum yok", "middle", "ts"),
+                      "Gaz kokarken kibrit, çakmak, sigara ve mum yakılmaz")
+    c["adim-2"] = svg("ADIM 2 · DÜĞMEYE DOKUNMA",
+                      dugme(110, 160, 1.3) + carpi(110, 270, 18)
+                      + fis(300, 200, 1.3) + carpi(300, 290, 18)
+                      + buzdolabi(440, 260, 100, 190) + carpi(490, 290, 18)
+                      + t(110, 330, "açma, kapatma", "middle", "ts") + t(300, 330, "fişe dokunma", "middle", "ts")
+                      + t(490, 330, "kapağı açma", "middle", "ts"),
+                      "Işık düğmesine, fişe ve buzdolabı kapağına dokunulmaz")
+    c["adim-3"] = svg("ADIM 3 · VANAYI KAPAT",
+                      cizgi(W / 2, 30, W / 2, 280, "k")
+                      + boru_vana(150, 200, 1.1, kapali=False, uzun=115) + t(150, 270, "açık", "middle")
+                      + t(150, 296, "kol boruyla aynı yönde", "middle", "ts")
+                      + boru_vana(450, 200, 1.1, kapali=True, uzun=115) + t(450, 270, "kapalı", "middle")
+                      + t(450, 296, "kol boruya dik", "middle", "ts") + tik(540, 90)
+                      + egri_ok("M210 90 Q300 40 380 90")
+                      + t(300, 330, "sayaçtaki ve cihazlardaki vanalar", "middle", "ts"),
+                      "Gaz vanası: kol boruya dik durunca kapalıdır")
+    c["adim-4"] = svg("ADIM 4 · AÇ",
+                      zemin(300) + pencere(60, 70, 160, 170) + kapi(330, 300, 110, 210)
+                      + koku(110, 200, 2) + koku(370, 230, 2)
+                      + ok(200, 120, 280, 70) + ok(480, 160, 570, 120)
+                      + t(140, 280, "pencereler", "middle", "ts") + t(385, 330, "kapılar", "middle", "ts"),
+                      "Kapılar ve pencereler açılıyor, gaz dışarı çıkıyor")
+    c["adim-5"] = svg("ADIM 5 · ÇIK",
+                      zemin(300) + bina(40, 300, 170, 220) + koku(90, 180, 3)
+                      + kisi(300, 300, 1.1, "yan") + ok(340, 200, 410, 200)
+                      + asansor(510, 300, .9) + yasak(510, 230, 62)
+                      + t(300, 60, "komşuları uyar", "middle", "ts") + t(510, 330, "asansöre binme", "middle", "ts"),
+                      "Herkes binadan çıkıyor, asansör kullanılmıyor")
+    c["adim-6"] = svg("ADIM 6 · ARA",
+                      zemin(300) + bina(30, 300, 130, 200) + koku(60, 190, 3)
+                      + ok(180, 250, 330, 250, "ls", True) + t(255, 235, "uzakta", "middle", "ts")
+                      + telefon(420, 290, 1.7, "187") + dalga(480, 180, 3, 22)
+                      + t(300, 330, "gaz kokan yerde telefonla konuşma", "middle", "ts"),
+                      "Gaz kokmayan güvenli bir yerden 187 aranıyor")
+    c["tup-gaz-kokuyorsa-1"] = svg("TÜP 1 · KAPAT",
+                                   zemin(300) + tup(220, 300, 1.2) + koku(330, 200, 2)
+                                   + etiket(234, 56, 360, 60, "regülatör kolu") + etiket(231, 98, 360, 110, "tüp vanası")
+                                   + t(470, 200, "ikisinden biri", "middle", "ts") + t(470, 224, "kapalı olsun", "middle", "ts"),
+                                   "Tüpün vanası ya da regülatörün kolu kapatılıyor")
+    c["tup-gaz-kokuyorsa-2"] = svg("TÜP 2 · ÇIKAR",
+                                   zemin(300) + kapi(30, 300, 100, 220) + regulator(270, 100, 1)
+                                   + tup(450, 298, .95, regulator=False) + ok(220, 240, 370, 240)
+                                   + gunes(560, 60, 20) + t(440, 330, "açık havaya", "middle", "ts")
+                                   + t(280, 180, "regülatörü ayır", "middle", "ts"),
+                                   "Regülatör tüpten ayrılıyor, tüp açık havaya çıkarılıyor")
+    c["tup-gaz-kokuyorsa-3"] = svg("TÜP 3 · SÜPÜR",
+                                   gaz_tabakasi(20, 470, 300, 40) + zemin(300) + kapi(470, 300, 90, 210)
+                                   + supurge(320, 300, 1.1) + ok(370, 270, 460, 270)
+                                   + t(150, 140, "tüp gazı havadan ağır:", "middle", "ts") + t(150, 166, "yere ve çukurlara çöker", "middle", "ts")
+                                   + ok(150, 190, 150, 245, "ls"),
+                                   "Yere çöken tüp gazı süpürgeyle açık kapıdan dışarı süpürülüyor")
+    c["tup-gaz-kokuyorsa-4"] = svg("TÜP 4 · HABER VER",
+                                   zemin(300) + telefon(170, 290, 1.6, "BAYİ") + dalga(225, 190, 3, 22)
+                                   + cizgi(W / 2, 40, W / 2, 280, "k")
+                                   + kisi(450, 300, 1, "asagi") + t(450, 70, "başı ağrıyan,", "middle", "ts")
+                                   + t(450, 94, "midesi bulanan?", "middle", "ts") + agac(560, 300, .7)
+                                   + t(450, 330, "dışarı çıkar", "middle", "ts"),
+                                   "Tüp bayisine haber veriliyor, fenalaşan kişi dışarı çıkarılıyor")
+    c["sokakta-kokuyorsa-ya-da-boru-hasarliysa"] = svg("SOKAKTA · BORU HASARI",
+                                   zemin(300) + kirik_boru(270, 300, .8) + koku(248, 262, 3, 20, 90)
+                                   + kisi(470, 300, 1.1, "yan") + araba(20, 300, .5) + carpi(75, 235, 16)
+                                   + t(270, 330, "dokunma, uzak tut", "middle", "ts")
+                                   + t(470, 60, "uyar", "middle") + t(470, 90, "187", "middle", "tb"),
+                                   "Hasarlı gaz borusuna dokunulmuyor, insanlar ve araçlar uzak tutuluyor, 187 aranıyor")
+    return c
+
+
+# ================================================================== TAMİR · elektrik parçaları
+def pano(x, y, s=1.0, kapali=True):
+    """sigorta kutusu; (x,y) alt orta. Solda büyük ana şalter, sağda dört sigorta. kapali: kollar aşağıda"""
+    w, h = 250 * s, 150 * s
+    g = kutu(x - w / 2, y - h, w, h, 6)
+    g += cizgi(x - w / 2 + 14 * s, y - h + 30 * s, x + w / 2 - 14 * s, y - h + 30 * s, "ls")
+    def anahtar(cx, gen):
+        top, boy = y - h + 46 * s, 80 * s
+        k = kutu(cx - gen / 2, top, gen, boy, 4, "ls")
+        ky = top + boy * (0.56 if kapali else 0.08)
+        return k + f'<rect x="{cx - gen * 0.3}" y="{ky}" width="{gen * 0.6}" height="{boy * 0.36}" rx="3" fill="#ffd27a"/>'
+    g += anahtar(x - w / 2 + 44 * s, 50 * s)
+    g += "".join(anahtar(x - 30 * s + i * 42 * s, 28 * s) for i in range(4))
+    return g
+
+
+def priz(x, y, s=1.0):
+    """duvar prizi; (x,y) orta"""
+    return (kutu(x - 40 * s, y - 40 * s, 80 * s, 80 * s, 12) + daire(x, y, 26 * s, "ls")
+            + f'<circle cx="{x - 10 * s}" cy="{y}" r="{4 * s}" fill="#e9f3ff"/><circle cx="{x + 10 * s}" cy="{y}" r="{4 * s}" fill="#e9f3ff"/>')
+
+
+def kivilcim(x, y, s=1.0):
+    """sarı kıvılcım yıldızı"""
+    import math
+    pts = " ".join(f"{x + (22 if i % 2 == 0 else 8) * s * math.cos(i * math.pi / 5 - math.pi / 2):.1f},"
+                   f"{y + (22 if i % 2 == 0 else 8) * s * math.sin(i * math.pi / 5 - math.pi / 2):.1f}" for i in range(10))
+    return f'<polygon points="{pts}" fill="#ffd27a"/>'
+
+
+def simsek(x, y, s=1.0):
+    """şimşek / elektrik işareti; (x,y) üst"""
+    return (f'<path d="M{x + 10 * s} {y} L{x - 30 * s} {y + 80 * s} H{x} L{x - 14 * s} {y + 150 * s} L{x + 36 * s} {y + 56 * s} '
+            f'H{x + 6 * s} L{x + 24 * s} {y} Z" fill="#ffd27a" stroke="#ffd27a" stroke-width="3" stroke-linejoin="round"/>')
+
+
+def birikinti(x, y, w=160, h=22):
+    return f'<ellipse cx="{x}" cy="{y}" rx="{w / 2}" ry="{h / 2}" class="suf"/>' + \
+        f'<ellipse cx="{x}" cy="{y}" rx="{w / 2}" ry="{h / 2}" class="su" style="stroke-width:2"/>'
+
+
+def kopuk_kablo(x, y, h=200, ux=None, uy=None):
+    """direk ve ondan sarkıp yere düşen kablo; (x,y) direk dibi, (ux,uy) kablonun ucu"""
+    ux = x + 140 if ux is None else ux
+    uy = y - 4 if uy is None else uy
+    return (cizgi(x, y, x, y - h) + cizgi(x - 24, y - h + 16, x + 24, y - h + 16)
+            + yol(f"M{x + 24} {y - h + 16} Q{x + 70} {y - h + 40} {(x + ux) / 2 + 20} {y - h / 2} T{ux} {uy}", "l")
+            + kivilcim(ux, uy - 6, .9))
+
+
+def ampul(x, y, s=1.0):
+    """ampul; (x,y) duy alt orta"""
+    return (yol(f"M{x - 14 * s} {y - 30 * s} C{x - 14 * s} {y - 50 * s} {x - 40 * s} {y - 60 * s} {x - 40 * s} {y - 90 * s} "
+                f"A40 40 0 1 1 {x + 40 * s} {y - 90 * s} C{x + 40 * s} {y - 60 * s} {x + 14 * s} {y - 50 * s} {x + 14 * s} {y - 30 * s} Z", "l f")
+            + kutu(x - 14 * s, y - 30 * s, 28 * s, 30 * s, 3, "ls"))
+
+
+def damlalar(x, y, n=3, ara=26):
+    return "".join(f'<path d="M{x + i * ara} {y + (i % 2) * 14} q-8 12 0 18 q8 -6 0 -18z" class="suf" style="stroke:#7fd3ff;stroke-width:2"/>'
+                   for i in range(n))
+
+
+def elektrik_salter():
+    c = {}
+    c["uyari"] = svg("UYARI · ELEKTRİK",
+                     zemin(300) + birikinti(270, 300, 200) + kopuk_kablo(110, 300, 210, 270, 296)
+                     + t(420, 110, "görünmez", "start", "tb") + t(420, 150, "su + kablo", "start") + t(420, 178, "öldürebilir", "start")
+                     + t(420, 230, "tamir etme:", "start", "ts") + t(420, 256, "şalteri kapat,", "start", "ts") + t(420, 282, "uzak dur", "start", "ts"),
+                     "Direkten kopup su birikintisine düşen kablo: elektrik görünmez, öldürebilir")
+    c["adim-1"] = svg("ADIM 1 · KURU MU BAK",
+                      zemin(300) + birikinti(150, 300, 180) + kisi(150, 298, 1.2, "asagi") + damlalar(90, 120) + damlalar(190, 130)
+                      + pano(440, 220, .8) + yasak(440, 160, 115)
+                      + t(150, 330, "ıslaksan, sudaysan", "middle", "ts") + t(440, 330, "şaltere dokunma", "middle", "ts"),
+                      "Islaksan ya da suyun içindeysen şaltere ve elektrikli hiçbir şeye dokunma")
+    c["adim-2"] = svg("ADIM 2 · FİŞLERİ ÇEK",
+                      priz(170, 170, 1.4) + ok(260, 170, 360, 170) + fis(450, 210, 1.4).replace("", "")
+                      + t(300, 310, "elektrikli aletleri fişten çek", "middle", "ts"),
+                      "Elektrikli aletler fişten çekiliyor")
+    c["adim-3"] = svg("ADIM 3 · ŞALTERİ KAPAT",
+                      pano(330, 270, 1.2) + ok(90, 130, 90, 220) + t(90, 110, "kolu indir", "middle")
+                      + etiket(233, 150, 250, 50, "ana şalter") + etiket(445, 150, 470, 50, "sigortalar")
+                      + t(330, 315, "sigorta kutusu", "middle", "ts"),
+                      "Sigorta kutusunda ana şalterin ve sigortaların kolu aşağı indirilmiş")
+    c["adim-4"] = svg("ADIM 4 · FENERLE BAK",
+                      ampul(130, 260, 1.1) + carpi(130, 150, 30)
+                      + fener(320, 190, 1.4) + '<path d="M384 150 L580 90 L580 290 L384 230 Z" fill="#ffd27a" fill-opacity=".18"/>'
+                      + t(130, 310, "lamba yakma", "middle", "ts") + t(400, 310, "pilli fener kullan", "middle", "ts")
+                      + t(480, 60, "gaz da olabilir", "middle", "ts"),
+                      "Elektrikli lamba yerine pilli fener kullanılıyor")
+    c["adim-5"] = svg("ADIM 5 · UZAK DUR",
+                      zemin(300) + birikinti(230, 300, 170) + kopuk_kablo(80, 300, 200, 230, 296)
+                      + ok(340, 240, 440, 240, "l", True) + t(390, 225, "uzak", "middle")
+                      + kisi(510, 300, 1.1, "yan"),
+                      "Kopmuş kablodan ve ona değen su birikintisinden uzak durulur")
+    c["adim-6"] = svg("ADIM 6 · BİLDİR",
+                      zemin(300) + kopuk_kablo(80, 300, 200, 220, 296) + telefon(420, 290, 1.7, "186") + dalga(480, 180, 3, 22)
+                      + t(300, 330, "kopmuş kablo, devrilmiş direk, yanan pano", "middle", "ts"),
+                      "Kopmuş kablo için 186 aranıyor")
+    c["elektrik-carptiysa-1"] = svg("ÇARPTIYSA 1 · DOKUNMA",
+                                    zemin(300) + priz(70, 200, .9) + yol("M70 240 Q90 300 150 292 L170 290", "l") + kivilcim(170, 284, .8)
+                                    + yatan(190, 298, 1.3) + el(450, 150, 1.2, ayna=True) + yasak(420, 100, 70)
+                                    + t(420, 210, "çıplak elle", "middle", "ts") + t(420, 234, "dokunma", "middle", "ts"),
+                                    "Akıma bağlı kişiye çıplak elle dokunulmaz")
+    c["elektrik-carptiysa-2"] = svg("ÇARPTIYSA 2 · KES",
+                                    pano(170, 260, .95) + ok(110, 80, 110, 140) + t(170, 300, "şalteri indir", "middle", "ts")
+                                    + cizgi(330, 60, 330, 280, "k") + t(330, 40, "ya da", "middle", "ts")
+                                    + priz(430, 170, 1) + ok(480, 170, 550, 170) + t(470, 300, "fişi çek", "middle", "ts"),
+                                    "Şalter indiriliyor ya da fiş çekiliyor")
+    c["elektrik-carptiysa-3"] = svg("ÇARPTIYSA 3 · KESEMİYORSAN",
+                                    zemin(300) + yatan(40, 298, 1) + yol("M30 250 Q100 250 120 292", "l") + kivilcim(122, 286, .7)
+                                    + kisi(250, 300, 1.1, "yan") + cizgi(210, 180, 130, 270, "l") + t(150, 140, "kuru tahta", "middle", "ts")
+                                    + cizgi(W / 2 + 40, 40, W / 2 + 40, 300, "k")
+                                    + kopuk_kablo(400, 300, 200, 540, 296) + yasak(480, 170, 80)
+                                    + t(480, 330, "direk kablosunda asla", "middle", "ts"),
+                                    "Ev elektriğinde kablo kuru tahtayla uzaklaştırılır; direk kablosunda asla")
+    c["elektrik-carptiysa-4"] = svg("ÇARPTIYSA 4 · ARA",
+                                    telefon(220, 280, 1.8, "112") + dalga(290, 170, 3, 26)
+                                    + t(450, 160, "nefes almıyorsa", "middle") + t(450, 190, "hemen söyle", "middle"),
+                                    "112 aranıyor; kişi nefes almıyorsa hemen söylenir")
+    c["sel-ya-da-depremden-sonra-eve-donunce"] = svg("SEL SONRASI · EVE DÖNÜNCE",
+                                    sel_suyu(270, 20, 400, 30) + zemin(300) + priz(110, 240, .8) + carpi(110, 240, 30)
+                                    + kapi(200, 300, 90, 210) + kisi(470, 300, 1.1, "yan") + fener(470, 190, .55)
+                                    + yasak(250, 190, 60)
+                                    + t(430, 330, "su geçirmez ayakkabı, fener", "middle", "ts") + t(130, 60, "dönebilirsiniz", "middle", "ts")
+                                    + t(130, 84, "denmeden girme", "middle", "ts"),
+                                    "Su basmış eve girilmez, suyun altındaki prize dokunulmaz")
+    return c
+
+
+# ================================================================== TAMİR · su borusu parçaları
+def patlak_boru(x, y, s=1.0, fiskir=True, uzun=150):
+    """yatay boru, ortası çatlak; fiskir=True: çatlaktan su fışkırır"""
+    r = 10 * s
+    g = kutu(x - uzun * s, y - r, uzun * s - 8 * s, 2 * r, 0) + kutu(x + 8 * s, y - r, uzun * s - 8 * s, 2 * r, 0)
+    g += yol(f"M{x - 8 * s} {y - r} l6 6 l-6 6 l6 8 M{x + 8 * s} {y - r} l-6 6 l6 6 l-6 8", "ls")
+    if fiskir:
+        g += "".join(yol(f"M{x} {y - r} q{dx * s} {-50 * s} {dx * 2 * s} {-20 * s}", "su") for dx in (-40, -16, 16, 40))
+        g += "".join(yol(f"M{x} {y + r} q{dx * s} {30 * s} {dx * 1.4 * s} {60 * s}", "su") for dx in (-20, 20))
+    return g
+
+
+def musluk(x, y, s=1.0, akiyor=True):
+    """duvardan çıkan musluk; (x,y) duvar bağlantısı, ağız sağda aşağı"""
+    g = kutu(x, y - 10 * s, 70 * s, 20 * s, 4) + yol(f"M{x + 70 * s} {y - 10 * s} q24 0 24 24 v14 h-20 v-10 q0 -8 -6 -8", "l f")
+    g += kutu(x + 26 * s, y - 34 * s, 20 * s, 24 * s, 2, "ls") + cizgi(x + 14 * s, y - 38 * s, x + 58 * s, y - 38 * s)
+    if akiyor:
+        g += "".join(cizgi(x + 78 * s + i * 6 * s, y + 32 * s, x + 78 * s + i * 6 * s, y + 110 * s, "su") for i in range(3))
+    return g
+
+
+def kova(x, y, s=1.0, dolu=True):
+    """kova; (x,y) taban ortası"""
+    g = ""
+    if dolu:
+        g += f'<path d="M{x - 44 * s} {y - 60 * s} L{x - 36 * s} {y} H{x + 36 * s} L{x + 44 * s} {y - 60 * s} Z" class="suf"/>'
+    g += yol(f"M{x - 50 * s} {y - 80 * s} L{x - 36 * s} {y} H{x + 36 * s} L{x + 50 * s} {y - 80 * s}", "l")
+    g += yol(f"M{x - 50 * s} {y - 80 * s} Q{x} {y - 140 * s} {x + 50 * s} {y - 80 * s}", "ls")
+    return g
+
+
+def kombi(x, y, s=1.0):
+    """duvar kombisi; (x,y) alt orta"""
+    g = kutu(x - 60 * s, y - 160 * s, 120 * s, 160 * s, 10) + kutu(x - 40 * s, y - 50 * s, 80 * s, 26 * s, 4, "ls")
+    g += alev(x, y - 70 * s, .5 * s)
+    g += "".join(cizgi(x + d * s, y, x + d * s, y + 30 * s) for d in (-36, -12, 12, 36))
+    return g
+
+
+def havlu(x, y, w=150, h=24):
+    """yerde katlanmış havlu; (x,y) sol alt"""
+    return (kutu(x, y - h, w, h, 6) + "".join(cizgi(x + i, y - h, x + i, y, "ls") for i in range(20, int(w), 30)))
+
+
+def musluk_vana(x, y, s=1.0):
+    """musluk tipi (çark) vana, yatay boruda; üstte saat yönünde ok"""
+    g = kutu(x - 110 * s, y - 9 * s, 220 * s, 18 * s, 0) + kutu(x - 20 * s, y - 16 * s, 40 * s, 32 * s, 5)
+    g += cizgi(x, y - 16 * s, x, y - 44 * s) + f'<ellipse cx="{x}" cy="{y - 50 * s}" rx="{40 * s}" ry="{10 * s}" style="stroke:#ffd27a;stroke-width:6;fill:none"/>'
+    g += egri_ok(f"M{x - 50 * s} {y - 80 * s} A{60 * s} {26 * s} 0 0 1 {x + 52 * s} {y - 78 * s}", "l")
+    return g
+
+
+def sicak_torba(x, y, s=1.0):
+    """sıcak su torbası, boruya sarılmış; (x,y) orta"""
+    return (kutu(x - 50 * s, y - 34 * s, 100 * s, 68 * s, 18) + kutu(x - 12 * s, y - 50 * s, 24 * s, 16 * s, 3, "ls")
+            + sicak(x - 26 * s, y - 70 * s, 3))
+
+
+def buz(x, y, s=1.0):
+    """boru üstündeki buz parçaları"""
+    return "".join(f'<path d="M{x + dx * s} {y} l{6 * s} {-14 * s} l{6 * s} {14 * s}z" fill="#e9f3ff" fill-opacity=".7"/>' for dx in (-60, -30, 0, 30, 60))
+
+
+def su_borusu():
+    c = {}
+    c["uyari"] = svg("UYARI · SU BORUSU",
+                     zemin(300) + patlak_boru(170, 120, 1, uzun=150) + sel_suyu(280, 20, 380, 20)
+                     + priz(330, 240, .7) + yasak(330, 240, 46)
+                     + t(440, 110, "önce elektrik", "start") + t(440, 140, "sonra vana", "start")
+                     + t(440, 190, "boruyla", "start", "ts") + t(440, 214, "en son uğraş", "start", "ts"),
+                     "Patlayan borudan yere su yayılıyor: önce elektrik, sonra ana vana")
+    c["adim-1"] = svg("ADIM 1 · ELEKTRİĞE BAK",
+                      zemin(300) + sel_suyu(275, 20, 260, 25) + priz(140, 200, .9) + carpi(140, 200, 34)
+                      + cizgi(W / 2, 40, W / 2, 290, "k")
+                      + pano(460, 240, .75) + ok(338, 140, 338, 200) + t(450, 290, "kuruysan şalteri indir", "middle", "ts")
+                      + t(140, 330, "suya değen prize dokunma", "middle", "ts"),
+                      "Suya değen prize dokunulmaz; kuru yerden şalter indirilir")
+    c["adim-2"] = svg("ADIM 2 · ANA VANAYI KAPAT",
+                      sayac(110, 200, .8) + cizgi(86, 224, 86, 260) + boru_vana(150, 280, .75, kapali=True, uzun=70)
+                      + t(110, 70, "su sayacının yanında", "middle", "ts")
+                      + cizgi(W / 2 + 10, 40, W / 2 + 10, 300, "k")
+                      + musluk_vana(450, 250, 1) + t(450, 300, "saat yönünde sonuna kadar", "middle", "ts")
+                      + t(150, 330, "kollu: kol boruya dik", "middle", "ts"),
+                      "Ana su vanası kapatılıyor: kollu vanada kol boruya dik, çark vanada saat yönünde")
+    c["adim-3"] = svg("ADIM 3 · KOMBİYİ KAPAT",
+                      kombi(220, 240, 1.2) + carpi(220, 120, 26) + t(420, 150, "ısıtma", "start") + t(420, 180, "ve kombi", "start")
+                      + t(420, 210, "kapalı", "start", "ts"),
+                      "Kombi ve ısıtma kapatılıyor")
+    c["adim-4"] = svg("ADIM 4 · MUSLUKLARI AÇ",
+                      zemin(300) + musluk(100, 120, 1.3) + kova(215, 298, 1.1)
+                      + t(440, 120, "borudaki su boşalsın", "middle", "ts") + t(440, 170, "kovaya biriktir:", "middle")
+                      + t(440, 200, "tuvalet, el yıkama", "middle", "ts") + t(440, 250, "bitince kapat", "middle", "ts"),
+                      "Musluk açık, akan su kovada biriktiriliyor")
+    c["adim-5"] = svg("ADIM 5 · SİL",
+                      zemin(300) + sel_suyu(285, 20, 320, 14) + havlu(340, 298, 180) + el(430, 262, .9, ayna=True)
+                      + t(300, 120, "havlu ve bezle topla", "middle"),
+                      "Yerdeki su havlu ve bezle toplanıyor")
+    c["adim-6"] = svg("ADIM 6 · HABER VER",
+                      telefon(180, 290, 1.7, "185") + dalga(240, 180, 3, 22)
+                      + t(420, 130, "vana çalışmıyor,", "middle", "ts") + t(420, 156, "sokakta boru patladı", "middle", "ts")
+                      + t(420, 220, "ya da tesisatçı", "middle"),
+                      "Vana çalışmıyorsa ya da sokaktaki boru patladıysa 185 aranıyor")
+    c["boru-donduysa-1"] = svg("DONDUYSA 1 · KAPAT",
+                               boru_vana(300, 220, 1.4, kapali=True, uzun=150) + buz(410, 208, 1) + _kar_tanesi(520, 90, 34)
+                               + t(220, 300, "ana vana kapalı", "middle", "ts"),
+                               "Boru donduysa önce ana vana kapatılıyor")
+    c["boru-donduysa-2"] = svg("DONDUYSA 2 · AÇ",
+                               zemin(300) + musluk(120, 130, 1.3) + t(420, 140, "yakındaki soğuk", "middle") + t(420, 170, "musluğu aç", "middle")
+                               + t(420, 220, "basınç azalsın", "middle", "ts"),
+                               "Yakındaki soğuk su musluğu açılıyor")
+    c["boru-donduysa-3"] = svg("DONDUYSA 3 · YAVAŞ ISIT",
+                               kutu(40, 211, 520, 18, 0) + buz(120, 209, 1) + sicak_torba(330, 220, 1.3)
+                               + t(300, 300, "sıcak su torbası ya da sıcak havlu", "middle", "ts")
+                               + alev(520, 110, .5) + yasak(520, 90, 34),
+                               "Donmuş boru sıcak su torbasıyla yavaş ısıtılıyor; alev yok")
+    c["boru-donduysa-4"] = svg("DONDUYSA 4 · YOKLA",
+                               kutu(40, 181, 520, 18, 0) + el(300, 260, 1) + kutu(255, 200, 90, 26, 6, "ls")
+                               + tik(470, 90) + t(300, 310, "kuru bezle yokla, sızıntı yoksa vanayı aç", "middle", "ts"),
+                               "Çözülen boru kuru bezle yoklanıyor")
+    c["depremden-ya-da-selden-sonra"] = svg("DEPREM, SEL SONRASI",
+                                    boru_vana(140, 120, .7, kapali=True, uzun=90) + t(140, 170, "su vanası da kapalı", "middle", "ts")
+                                    + bardak(420, 170, 1.2, bulanik=True) + t(420, 230, "şebeke suyu kirli olabilir", "middle", "ts")
+                                    + t(420, 254, "içmeden önce arıt", "middle", "ts")
+                                    + kova(140, 300, .8) + carpi(140, 230, 18) + t(140, 330, "kova suyunu içme", "middle", "ts"),
+                                    "Depremden sonra su vanası da kapatılır; şebeke suyu arıtılmadan içilmez")
+    return c
+
+
+# ================================================================== TAMİR · ip ve düğüm parçaları
+IP1, IP2 = "#e9f3ff", "#ffd27a"
+
+
+def ip(d, renk=IP1, kalin=9):
+    """ip: arkasında zemin renginde hale var, böylece sonra çizilen ip üstten geçiyor görünür"""
+    return (f'<path d="{d}" style="stroke:#0f3d6e;stroke-width:{kalin + 8};fill:none;stroke-linecap:round;stroke-linejoin:round"/>'
+            f'<path d="{d}" style="stroke:{renk};stroke-width:{kalin};fill:none;stroke-linecap:round;stroke-linejoin:round"/>')
+
+
+def govde(x, y1=30, y2=300, w=60):
+    """ağaç gövdesi / direk, dikey"""
+    return (kutu(x - w / 2, y1, w, y2 - y1, 6) + yol(f"M{x - 10} {y1 + 40} v30 M{x + 12} {y1 + 120} v40 M{x - 6} {y1 + 200} v30", "ls"))
+
+
+def camadan_bitmis(cx, cy, s=1.0):
+    """iki ilmeği birbirine geçmiş camadan bağı; beyaz ip solda açılır, sarı ip sağda"""
+    P = lambda dx, dy: f"{cx + dx * s:.1f} {cy + dy * s:.1f}"
+    a = f"M{P(-250, -30)} H{P(30, -30)[:0]}{cx + 30 * s:.1f} A{26 * s} {26 * s} 0 0 1 {P(30, 22)} H{P(-160, 22)}"
+    b = f"M{P(250, -4)} H{cx - 30 * s:.1f} A{26 * s} {26 * s} 0 0 0 {P(-30, 48)} H{P(160, 48)}"
+    ust = f"M{P(-60, 22)} H{P(-10, 22)}"          # beyaz alt kol, sarının dönüşünün üstünden geçer
+    return ip(a) + ip(b, IP2) + ip(ust)
+
+
+def emniyet(x, y, r=9):
+    """ip ucundaki tek düğüm (emniyet)"""
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="#0f3d6e" stroke="#e9f3ff" stroke-width="3"/>'
+
+
+def ip_dugum():
+    c = {}
+    c["uyari"] = svg("UYARI · DÜĞÜM",
+                     govde(120) + ip("M150 150 C260 150 300 170 560 170") + ip("M90 150 H150", IP1)
+                     + saat(430, 90, 34) + t(330, 250, "düğüm zamanla gevşer", "start")
+                     + t(330, 280, "sık sık kontrol et", "start", "ts") + t(330, 310, "insan asma, tırmanma", "start", "ts"),
+                     "Düğüm zamanla gevşer, sık sık kontrol edilir; insan taşımak için kullanılmaz")
+    c["adim-1"] = svg("ADIM 1 · SEÇ",
+                      ip("M40 80 H120") + ip("M200 80 H120", IP2) + t(230, 88, "iki ipi birleştir: camadan", "start")
+                      + kutu(60, 130, 40, 90, 4) + ip("M140 175 C100 150 60 150 60 175 C60 200 100 200 140 175 H200")
+                      + t(230, 183, "ağaca halka: izbarço", "start")
+                      + kutu(60, 240, 40, 80, 4) + ip("M100 270 H200") + t(230, 278, "gergin bağla: volta ve", "start")
+                      + t(230, 304, "iki yarım kroze", "start"),
+                      "İşe göre düğüm seç: birleştirmek, halka, gergin bağlamak")
+    c["adim-2"] = svg("ADIM 2 · SIK VE UÇ BIRAK",
+                      ip("M40 170 H220") + ip("M380 170 H560") + f'<ellipse cx="300" cy="170" rx="80" ry="40" fill="#0f3d6e" stroke="#e9f3ff" stroke-width="4"/>'
+                      + ip("M330 196 Q400 240 470 236") + emniyet(470, 236)
+                      + ok(120, 110, 40, 110) + ok(480, 110, 560, 110) + t(300, 100, "iki ucundan çek", "middle")
+                      + ok(340, 290, 470, 290, "ls", True) + t(405, 325, "en az 10 cm", "middle", "ts"),
+                      "Düğüm iki ucundan çekilerek sıkılıyor, en az 10 cm uç bırakılıyor")
+    c["adim-3"] = svg("ADIM 3 · KONTROL ET",
+                      zemin(300) + cadir(170, 298, 240, 150) + ip("M290 298 L170 148") + govde(470, 100, 300, 50)
+                      + ip("M170 148 L446 150") + el(380, 250, .9) + saat(80, 80, 30)
+                      + t(330, 60, "gün içinde yokla", "start") + t(330, 88, "gevşediyse yeniden bağla", "start", "ts"),
+                      "Branda ya da çadır ipi gün içinde yoklanıyor")
+    c["adim-4"] = svg("ADIM 4 · KORU",
+                      kaya(240, 300, 260, 150) + ip("M60 80 L240 150 L380 300") + kutu(200, 134, 70, 30, 4, "ls")
+                      + t(130, 200, "bez, karton", "middle", "ts") + etiket(235, 150, 150, 180, "", sol=True)
+                      + t(470, 120, "gergin ip", "middle") + t(470, 150, "kolay kesilir", "middle", "ts"),
+                      "Gergin ip keskin kenara değiyorsa araya bez konuyor")
+    c["camadan-bagi-1"] = svg("CAMADAN 1 · DOLA",
+                              ip("M40 210 H230 C290 210 300 160 330 120", IP2) + ip("M560 210 H370 C310 210 300 160 270 120")
+                              + egri_ok("M250 100 Q300 60 350 100") + t(150, 180, "sağdaki uç üstten", "middle", "ts")
+                              + t(450, 260, "bir kez dola", "middle", "ts"),
+                              "İki uç birbirinin üstünden geçirilip bir kez dolanıyor")
+    c["camadan-bagi-2"] = svg("CAMADAN 2 · TERS DOLA",
+                              ip("M40 250 H230 C290 250 300 210 300 190 C300 160 240 140 240 110", IP2)
+                              + ip("M560 250 H370 C310 250 300 210 300 190 C300 160 360 140 360 110")
+                              + egri_ok("M360 80 Q300 40 240 80") + t(300, 30, "bu kez ters yönde", "middle", "ts")
+                              + t(450, 300, "soldaki uç üstten", "middle", "ts"),
+                              "Uçlar ters yönde ikinci kez dolanıyor")
+    c["camadan-bagi-3"] = svg("CAMADAN 3 · SIK VE YOKLA",
+                              camadan_bitmis(300, 150, 1) + emniyet(140, 172) + emniyet(460, 198)
+                              + tik(520, 70) + t(300, 280, "iki ilmek birbirine geçmiş,", "middle", "ts")
+                              + t(300, 306, "uçlara tek düğüm", "middle", "ts"),
+                              "Bitmiş camadan bağı: iki ilmek birbirine geçmiş, uçlarda tek düğüm")
+    c["izbarco-bagi-1"] = svg("İZBARÇO 1 · DOLAŞTIR",
+                              govde(120) + ip("M560 170 H150 M90 170 H60") + ip("M60 170 C40 170 40 220 60 220 H260")
+                              + egri_ok("M300 260 Q200 290 120 250") + t(420, 100, "ucu ağacın", "middle", "ts") + t(420, 124, "çevresinden dolaştır", "middle", "ts"),
+                              "İpin ucu ağacın çevresinden dolaştırılıyor")
+    c["izbarco-bagi-2"] = svg("İZBARÇO 2 · HALKA YAP",
+                              govde(80) + ip("M560 120 H380 C330 120 320 170 350 190 C380 210 410 170 380 150 C360 140 340 145 330 150 L110 150")
+                              + ip("M50 150 C30 150 30 230 60 230 H250")
+                              + daire(365, 165, 48, "k") + t(470, 230, "küçük halka", "middle")
+                              + t(470, 260, "uç tarafı üstte", "middle", "ts"),
+                              "Ana ipin üstünde küçük bir halka yapılıyor")
+    c["izbarco-bagi-3"] = svg("İZBARÇO 3 · GEÇİR",
+                              govde(60) + ip("M580 110 H400 C360 110 350 160 375 180 C405 200 430 160 400 140 C385 132 370 136 360 142 L90 142")
+                              + ip("M30 142 C10 142 10 230 40 230 H330 C370 230 390 200 385 170 C380 120 440 80 470 110 C490 130 440 150 410 150", IP2)
+                              + t(470, 270, "halkadan çık, arkadan dolan,", "middle", "ts") + t(470, 294, "aynı halkadan geri gir", "middle", "ts"),
+                              "Uç halkadan çıkıyor, ana ipin arkasından dolanıp halkaya geri giriyor")
+    c["izbarco-bagi-4"] = svg("İZBARÇO 4 · SIK VE YOKLA",
+                              govde(90) + ip("M580 150 H380") + ip("M60 150 C30 150 30 250 70 250 H340 C380 250 400 200 380 160 C365 130 350 140 340 150 H120")
+                              + f'<circle cx="375" cy="165" r="22" fill="#0f3d6e" stroke="#e9f3ff" stroke-width="4"/>'
+                              + ip("M365 182 L330 215") + emniyet(330, 215) + tik(520, 80)
+                              + t(470, 230, "halka daralmaz", "middle") + t(470, 260, "uç halkanın içinde", "middle", "ts"),
+                              "Bitmiş izbarço: ağacın çevresinde daralmayan halka, uç içeride")
+    c["volta-ve-iki-yarim-kroze-1"] = svg("KROZE 1 · SAR",
+                                          govde(150) + ip("M560 160 H180") + ip("M120 160 H100") + ip("M100 160 C80 160 80 200 100 200 H200")
+                                          + ip("M200 200 C220 200 220 240 200 240 H120")
+                                          + t(420, 230, "bir buçuk tur", "middle") + t(420, 260, "sarımlar binmesin", "middle", "ts"),
+                                          "İp ağaca bir buçuk tur sarılıyor")
+    c["volta-ve-iki-yarim-kroze-2"] = svg("KROZE 2 · İLK KROZE",
+                                          govde(110) + ip("M560 150 H140") + ip("M80 150 C60 150 60 210 80 210 H260 C300 210 310 170 290 150 C270 130 250 160 260 200 L280 240")
+                                          + t(430, 230, "ana ipin üstünden,", "middle", "ts") + t(430, 254, "altından, halkadan", "middle", "ts"),
+                                          "Uç ana ipin çevresinden dolanıp ilk yarım kroze yapılıyor")
+    c["volta-ve-iki-yarim-kroze-3"] = svg("KROZE 3 · İKİNCİ KROZE",
+                                          govde(110) + ip("M560 150 H140") + ip("M80 150 C60 150 60 210 80 210 H200 C240 210 250 170 230 150 C210 130 190 160 200 190")
+                                          + ip("M215 205 H300 C340 205 350 170 330 150 C310 130 290 160 300 200 L330 250") + emniyet(330, 250)
+                                          + ok(400, 110, 250, 110, "ls") + t(470, 90, "ağaca doğru it", "middle", "ts")
+                                          + ok(340, 290, 400, 290, "ls", True) + t(470, 296, "10 cm uç", "start", "ts") + tik(520, 180),
+                                          "İkinci yarım kroze yapılıp ağaca doğru itilerek sıkılıyor")
+    return c
+
+
+# ================================================================== TAMİR · araçtan şarj parçaları
+def garaj(x, y, w=260, h=170, kapi=True):
+    """garaj; (x,y) sol alt"""
+    g = yol(f"M{x} {y} V{y - h} L{x + w / 2} {y - h - 50} L{x + w} {y - h} V{y}", "l")
+    if kapi:
+        g += "".join(cizgi(x + 20, y - h + 20 + i * 22, x + w - 20, y - h + 20 + i * 22, "ls") for i in range(2))
+    return g
+
+
+def egzoz(x, y, s=1.0):
+    """arka egzozdan çıkan gaz; (x,y) egzoz ucu, gaz sola gider"""
+    return "".join(yol(f"M{x} {y + i * 6} q{-15 * s} {-10 * s} {-30 * s} 0 t{-30 * s} 0", "ls") for i in range(2))
+
+
+def kucuk_tel(x, y, s=1.0, pil=0.2):
+    """küçük cep telefonu, pil göstergeli; (x,y) alt orta"""
+    w, h = 70 * s, 124 * s
+    g = kutu(x - w / 2, y - h, w, h, 10) + cizgi(x - 10 * s, y - 10 * s, x + 10 * s, y - 10 * s, "ls")
+    bx, by, bw, bh = x - 20 * s, y - h + 36 * s, 40 * s, 20 * s
+    g += kutu(bx, by, bw, bh, 3, "ls") + kutu(bx + bw, by + 6 * s, 4 * s, 8 * s, 0, "ls")
+    renk = "#ff5a52" if pil < 0.3 else "#5fe08a"
+    g += f'<rect x="{bx + 3 * s}" y="{by + 3 * s}" width="{(bw - 6 * s) * pil}" height="{bh - 6 * s}" fill="{renk}"/>'
+    return g
+
+
+def adaptor(x, y, s=1.0):
+    """çakmaklık şarj aleti, yatay; (x,y) uç (prize giren taraf) solda"""
+    return (kutu(x, y - 14 * s, 60 * s, 28 * s, 6) + kutu(x + 60 * s, y - 20 * s, 34 * s, 40 * s, 6)
+            + cizgi(x - 10 * s, y, x, y) + kutu(x + 68 * s, y - 6 * s, 18 * s, 12 * s, 2, "ls"))
+
+
+def aku(x, y, s=1.0):
+    """araç aküsü; (x,y) alt orta"""
+    w, h = 130 * s, 80 * s
+    return (kutu(x - w / 2, y - h, w, h, 4) + kutu(x - 46 * s, y - h - 12 * s, 18 * s, 12 * s, 2) + kutu(x + 28 * s, y - h - 12 * s, 18 * s, 12 * s, 2)
+            + t(x - 37 * s, y - h + 30 * s, "−", "middle") + t(x + 37 * s, y - h + 30 * s, "+", "middle"))
+
+
+def telefon_arac_sarj():
+    c = {}
+    c["uyari"] = svg("UYARI · ARAÇTAN ŞARJ",
+                     zemin(300) + garaj(40, 300, 300, 180, kapi=False) + araba(80, 300, 1) + co_bulut(140, 150, .6) + yasak(190, 210, 125)
+                     + t(380, 120, "motor çalışırken", "start") + t(380, 150, "garajda kalma", "start")
+                     + t(380, 200, "karbonmonoksit", "start", "ts") + t(380, 224, "görünmez, kokusuz", "start", "ts"),
+                     "Garajda motoru çalışan araba: karbonmonoksit")
+    c["adim-1"] = svg("ADIM 1 · İDARELİ KULLAN",
+                      kucuk_tel(140, 260, 1.6, pil=.25)
+                      + t(290, 110, "ekran ışığını kıs", "start") + t(290, 160, "uçak modu", "start")
+                      + t(290, 210, "uygulamaları kapat", "start") + t(290, 260, "görüşmeler kısa", "start"),
+                      "Telefonun pili idareli kullanılıyor")
+    c["adim-2"] = svg("ADIM 2 · AÇIĞA ÇIKAR",
+                      zemin(300) + garaj(20, 300, 200, 150) + ok(230, 240, 300, 240)
+                      + araba(320, 300, .95) + egzoz(320, 282) + gunes(560, 50, 20)
+                      + t(440, 330, "açık, havadar yer", "middle", "ts"),
+                      "Araba garajdan açık ve havadar bir yere çıkarılıyor")
+    c["adim-3"] = svg("ADIM 3 · TAK",
+                      kutu(40, 140, 140, 120, 14) + daire(110, 200, 30, "ls") + adaptor(110, 200, 1.2)
+                      + yol("M223 200 Q300 200 330 250 T420 270", "l") + kucuk_tel(470, 300, 1.2, pil=.4)
+                      + t(110, 300, "12 V priz ya da USB", "middle", "ts"),
+                      "Telefon araç şarj aletiyle çakmaklığa takılıyor")
+    c["adim-4"] = svg("ADIM 4 · MOTORU ÇALIŞTIR",
+                      zemin(300) + araba(80, 300, 1.1) + egzoz(80, 280) + ok(330, 230, 400, 230, "ls")
+                      + aku(470, 290, 1) + tik(470, 150)
+                      + t(300, 70, "uzun şarj: motor çalışırken", "middle") + t(300, 330, "motor kapalıysa akü biter", "middle", "ts"),
+                      "Uzun şarj motor çalışırken yapılıyor, akü boşalmıyor")
+    c["adim-5"] = svg("ADIM 5 · ÇIKAR",
+                      kutu(40, 140, 140, 120, 14) + daire(110, 200, 30, "ls") + adaptor(240, 200, 1.2)
+                      + ok(220, 140, 300, 140) + kucuk_tel(470, 280, 1.2, pil=1)
+                      + t(300, 310, "şarj bitince prizden çek", "middle", "ts"),
+                      "Şarj bitince şarj aleti prizden çekiliyor")
+    c["adim-6"] = svg("ADIM 6 · HABER DİNLE",
+                      kutu(130, 130, 220, 110, 10) + kutu(150, 150, 110, 40, 4, "ls") + daire(300, 185, 26, "ls")
+                      + dalga(360, 185, 3, 26) + t(240, 280, "araba radyosu", "middle", "ts")
+                      + t(470, 120, "haberler,", "middle") + t(470, 150, "duyurular", "middle"),
+                      "Araba radyosundan haberler dinleniyor")
+    return c
+
+
+# ================================================================== TAMİR · lastik parçaları
+def teker_on(x, y, r=110, sira=False, bijon=True):
+    """tekerlek önden; (x,y) merkez. sira=True: bijonlarda çapraz sıkma sırası"""
+    import math
+    g = daire(x, y, r, "l f") + daire(x, y, r * .62, "l") + daire(x, y, r * .14, "ls")
+    if bijon:
+        sira_no = {0: 1, 2: 2, 4: 3, 1: 4, 3: 5}
+        for k in range(5):
+            a = -math.pi / 2 + k * 2 * math.pi / 5
+            bx, by = x + r * .34 * math.cos(a), y + r * .34 * math.sin(a)
+            g += daire(bx, by, r * .07, "ls")
+            if sira:
+                g += t(x + r * .5 * math.cos(a), y + r * .5 * math.sin(a) + 6, str(sira_no[k]), "middle", "nt")
+    return g
+
+
+def bijon_anahtari(x, y, s=1.0, aci=-30):
+    """L biçimli bijon anahtarı; (x,y) lokma ucu"""
+    return (f'<g transform="rotate({aci} {x} {y})">' + kutu(x - 12 * s, y - 12 * s, 24 * s, 24 * s, 4)
+            + cizgi(x, y, x + 170 * s, y) + cizgi(x + 170 * s, y, x + 170 * s, y + 40 * s) + "</g>")
+
+
+def kriko(x, y, s=1.0, h=70):
+    """makaslı kriko; (x,y) taban ortası, h yüksekliği"""
+    h *= s
+    return (kutu(x - 40 * s, y - 8 * s, 80 * s, 8 * s, 2) + kutu(x - 26 * s, y - h - 8 * s, 52 * s, 8 * s, 2)
+            + yol(f"M{x - 30 * s} {y - 8 * s} L{x - 6 * s} {y - h / 2 - 4 * s} L{x - 30 * s} {y - h} "
+                  f"M{x + 30 * s} {y - 8 * s} L{x + 6 * s} {y - h / 2 - 4 * s} L{x + 30 * s} {y - h}", "l")
+            + cizgi(x - 50 * s, y - h / 2 - 4 * s, x + 60 * s, y - h / 2 - 4 * s, "ls"))
+
+
+def reflektor(x, y, s=1.0):
+    """reflektör üçgeni; (x,y) taban ortası"""
+    return (yol(f"M{x - 40 * s} {y - 6 * s} L{x} {y - 76 * s} L{x + 40 * s} {y - 6 * s} Z", "l f")
+            + f'<path d="M{x - 26 * s} {y - 14 * s} L{x} {y - 60 * s} L{x + 26 * s} {y - 14 * s} Z" style="stroke:#ff5a52;stroke-width:6;fill:none;stroke-linejoin:round"/>'
+            + cizgi(x - 30 * s, y, x + 30 * s, y))
+
+
+def takoz(x, y, s=1.0, yon=1):
+    """tekerleğe dayanan takoz; (x,y) zeminde tekerleğe değen köşe, yon=1 takoz sağda"""
+    return yol(f"M{x} {y} L{x + yon * 44 * s} {y} L{x} {y - 30 * s} Z", "l f")
+
+
+def dortlu(x, y):
+    """dörtlü flaşör işareti"""
+    return (f'<path d="M{x} {y - 30} L{x + 34} {y + 28} L{x - 34} {y + 28} Z" style="stroke:#ffd27a;stroke-width:5;fill:none;stroke-linejoin:round"/>'
+            + f'<path d="M{x} {y - 10} L{x + 16} {y + 18} L{x - 16} {y + 18} Z" style="stroke:#ffd27a;stroke-width:4;fill:none;stroke-linejoin:round"/>')
+
+
+def lastik_degistirme():
+    c = {}
+    c["uyari"] = svg("UYARI · KRİKO",
+                     zemin(300) + araba(60, 262, 1.3) + kriko(118, 300, 1, 44) + el(260, 300, .9) + yasak(250, 255, 60)
+                     + t(420, 120, "kriko kayabilir", "start") + t(420, 160, "altına hiçbir", "start", "ts")
+                     + t(420, 184, "yerini sokma", "start", "ts"),
+                     "Krikoyla kaldırılmış arabanın altına el sokulmuyor")
+    c["adim-1"] = svg("ADIM 1 · GÜVENLİ YER",
+                      cizgi(20, 230, 580, 230, "k") + zemin(300) + araba(200, 300, 1) + dortlu(480, 120)
+                      + t(300, 120, "düz, sert zemin", "middle") + t(300, 150, "trafikten uzak", "middle", "ts")
+                      + t(480, 190, "dörtlüler", "middle", "ts"),
+                      "Araba trafikten uzak, düz ve sert zeminde; dörtlüler yanıyor")
+    c["adim-2"] = svg("ADIM 2 · SABİTLE",
+                      kutu(60, 90, 90, 90, 10) + t(105, 158, "P", "middle", "tb").replace('class="tb"', 'class="tb" style="font-size:56px"')
+                      + t(105, 215, "ya da geri vites", "middle", "ts")
+                      + yol("M230 200 L300 110", "l") + kutu(215, 196, 40, 30, 6) + t(265, 250, "el freni", "middle", "ts")
+                      + zemin(300, 360, 580) + kisi(480, 298, 1, "asagi") + t(470, 80, "yolcular insin,", "middle", "ts")
+                      + t(470, 104, "yoldan uzakta", "middle", "ts"),
+                      "Vites P'de, el freni çekili, yolcular yoldan uzakta")
+    c["adim-3"] = svg("ADIM 3 · UYAR VE TAKOZLA",
+                      zemin(300) + reflektor(70, 300, .9) + ok(130, 240, 250, 240, "ls", True) + t(190, 225, "~30 m", "middle")
+                      + araba(280, 300, 1.1) + takoz(491, 300, .8) + takoz(453, 300, .8, -1)
+                      + etiket(505, 290, 470, 140, "takoz, taş") + t(390, 330, "değişen tekerleğin çaprazına", "middle", "ts"),
+                      "Reflektör yaklaşık 30 m arkada, çapraz tekerleğe takoz")
+    c["adim-4"] = svg("ADIM 4 · GEVŞET",
+                      zemin(300) + teker_on(190, 190, 110) + bijon_anahtari(190, 152, 1, -20)
+                      + egri_ok("M120 60 A90 90 0 0 0 80 140", "l") + t(470, 120, "yarım tur", "middle")
+                      + t(470, 150, "saat yönünün tersine", "middle", "ts") + t(470, 200, "araba yerdeyken,", "middle", "ts")
+                      + t(470, 224, "sökme", "middle", "ts"),
+                      "Araba yerdeyken bijonlar yarım tur gevşetiliyor")
+    c["adim-5"] = svg("ADIM 5 · KALDIR",
+                      zemin(300) + araba(80, 266, 1.3) + kutu(152, 288, 76, 12, 2, "ls") + kriko(190, 288, 1, 38)
+                      + etiket(190, 250, 210, 60, "kriko noktası, metal gövde") + etiket(220, 294, 300, 330, "yumuşak zeminde tahta")
+                      + ok(480, 200, 480, 130) + t(480, 230, "tekerlek yerden", "middle", "ts") + t(480, 254, "kalkana dek", "middle", "ts"),
+                      "Kriko kılavuzdaki noktada, altında tahta; tekerlek yerden kalkıyor")
+    c["adim-6"] = svg("ADIM 6 · DEĞİŞTİR",
+                      teker_on(170, 180, 120, sira=True) + t(170, 330, "elle, çapraz sırayla", "middle", "ts")
+                      + zemin(300, 360, 580) + f'<ellipse cx="470" cy="290" rx="100" ry="14" class="l f"/>'
+                      + t(470, 250, "patlak tekeri yatır", "middle", "ts") + t(470, 120, "göbekte çamur,", "middle", "ts")
+                      + t(470, 144, "çakıl kalmasın", "middle", "ts"),
+                      "Yedek tekerlek takılıyor, bijonlar çapraz sırayla sıkılıyor")
+    c["adim-7"] = svg("ADIM 7 · İNDİR VE SIK",
+                      zemin(300) + teker_on(190, 190, 110, sira=True) + bijon_anahtari(190, 152, 1, -20)
+                      + egri_ok("M80 140 A90 90 0 0 1 120 60", "l")
+                      + t(470, 120, "yere değince", "middle") + t(470, 150, "çapraz sırayla sık", "middle", "ts")
+                      + t(470, 200, "her bijonu", "middle", "ts") + t(470, 224, "iki kez yokla", "middle", "ts"),
+                      "Tekerlek yere değince bijonlar çapraz sırayla anahtarla sıkılıyor")
+    c["adim-8"] = svg("ADIM 8 · YAVAŞ GİT",
+                      zemin(300) + araba(60, 300, 1.2) + daire(279, 281, 15, "l f") + ok(360, 250, 450, 250)
+                      + t(470, 120, "en çok 80 km/sa", "middle") + t(470, 160, "ilk fırsatta lastikçi", "middle", "ts")
+                      + t(150, 80, "küçük yedek: kısa yol", "middle", "ts"),
+                      "Küçük yedek lastikle yavaş gidiliyor")
+    c["yedek-yoksa-ya-da-yardim-cagiracaksan"] = svg("YEDEK YOKSA",
+                      kutu(60, 140, 160, 110, 8) + t(140, 205, "tamir kiti", "middle", "ts") + t(140, 280, "talimata uy", "middle", "ts")
+                      + telefon(330, 280, 1.4, "") + t(330, 200, "?", "middle", "tb")
+                      + t(470, 120, "yer, marka,", "middle", "ts") + t(470, 144, "model, plaka", "middle", "ts")
+                      + zemin(300, 400, 580) + kisi(520, 298, .8) + t(470, 330, "yoldan uzakta bekle", "middle", "ts"),
+                      "Yedek yoksa tamir kiti; yardım çağırırken bilgiler hazır, yoldan uzakta bekleniyor")
+    return c
+
+
+# ================================================================== TAMİR · bant ve kelepçe parçaları
+def bant_rulo(x, y, r=40):
+    """bant rulosu, ucu sarkık; (x,y) merkez"""
+    return (daire(x, y, r, "l f") + daire(x, y, r * .5, "ls")
+            + yol(f"M{x + r} {y} L{x + r + 50} {y + 20} L{x + r + 44} {y + 36} L{x + r - 6} {y + 18}", "ls f"))
+
+
+def boru_yatay(x1, x2, y, r=16):
+    return kutu(x1, y - r, x2 - x1, 2 * r, 0)
+
+
+def bant_sarim(x, y, w=120, r=16):
+    """boruya sarılmış bant; (x,y) sarımın sol orta"""
+    g = f'<rect x="{x}" y="{y - r - 4}" width="{w}" height="{2 * r + 8}" rx="4" fill="#9cc9ff" fill-opacity=".35" stroke="#e9f3ff" stroke-width="2"/>'
+    g += "".join(cizgi(x + i, y - r - 4, x + i + 14, y + r + 4, "ls") for i in range(10, int(w) - 10, 18))
+    return g
+
+
+def kelepce(x, y, r=16):
+    """boru üstünde hortum kelepçesi; (x,y) boru ekseni"""
+    return (f'<rect x="{x - 7}" y="{y - r - 6}" width="14" height="{2 * r + 12}" rx="3" fill="#0f3d6e" stroke="#ffd27a" stroke-width="3"/>'
+            + kutu(x - 10, y - r - 26, 20, 20, 3) + daire(x, y - r - 16, 5, "ls"))
+
+
+def lastik_yama(x, y, w=140, r=16):
+    """boruya sarılmış iç lastik parçası"""
+    return f'<rect x="{x}" y="{y - r - 7}" width="{w}" height="{2 * r + 14}" rx="8" fill="#06223f" stroke="#e9f3ff" stroke-width="3"/>'
+
+
+def damla_sizinti(x, y):
+    return "".join(yol(f"M{x + dx} {y} q{dx / 3} 20 {dx / 2} 46", "su") for dx in (-14, 0, 14)) + damlalar(x - 20, y + 56, 2, 30)
+
+
+def direk_kirik(x1, x2, y, kirik=True):
+    """yatay çadır direği; ortası kırık"""
+    m = (x1 + x2) / 2
+    if not kirik:
+        return kutu(x1, y - 7, x2 - x1, 14, 7)
+    return (kutu(x1, y - 7, m - x1 - 6, 14, 7) + f'<rect x="{m + 6}" y="{y - 7}" width="{x2 - m - 6}" height="14" rx="7" class="l f" transform="rotate(8 {m + 6} {y})"/>'
+            + yol(f"M{m - 6} {y - 8} l4 6 l-4 4 l4 6", "ls"))
+
+
+def bant_kelepce():
+    c = {}
+    c["uyari"] = svg("UYARI · GEÇİCİ ONARIM",
+                     boru_yatay(40, 280, 120) + bant_sarim(110, 120, 100) + kelepce(105, 120) + kelepce(215, 120) + saat(330, 120, 30)
+                     + t(380, 128, "zaman kazandırır", "start")
+                     + tup(110, 310, .55, regulator=False) + yasak(110, 250, 62) + pano(270, 300, .45) + yasak(270, 266, 62)
+                     + t(380, 240, "gaz ve elektrik", "start", "ts") + t(380, 264, "bantlanmaz", "start", "ts"),
+                     "Bant ve kelepçe yalnızca zaman kazandırır; gaz ve elektrik bantlanmaz")
+    c["adim-1"] = svg("ADIM 1 · NEYE BAK",
+                      tup(90, 300, .5, regulator=False) + carpi(90, 170, 20) + pano(240, 300, .45) + carpi(240, 210, 20)
+                      + cizgi(340, 40, 340, 300, "k")
+                      + boru_vana(470, 220, .9, kapali=True, uzun=110) + t(470, 280, "su: önce vana", "middle", "ts")
+                      + t(165, 330, "gaz, elektrik: onarma", "middle", "ts"),
+                      "Gaz ve elektrik onarılmaz; su borusunda önce vana kapatılır")
+    c["adim-2"] = svg("ADIM 2 · KURULA",
+                      boru_yatay(40, 560, 200) + kutu(220, 150, 150, 40, 8, "ls") + ok(240, 130, 350, 130, "l", True)
+                      + t(300, 280, "bant kuru yüzeye tutar", "middle", "ts"),
+                      "Bant sarılacak yer bezle silinip kurulanıyor")
+    c["adim-3"] = svg("ADIM 3 · TAŞIR SAR",
+                      boru_yatay(40, 560, 180) + bant_sarim(180, 180, 240) + daire(300, 180, 6, "ls")
+                      + ok(180, 250, 290, 250, "ls", True) + ok(310, 250, 420, 250, "ls", True)
+                      + t(300, 290, "hasarın iki yanından taşsın", "middle", "ts") + t(300, 120, "delik", "middle", "ts"),
+                      "Bant hasarın iki yanından taşacak şekilde sarılıyor")
+    c["adim-4"] = svg("ADIM 4 · KALICISINI YAPTIR",
+                      saat(150, 160, 60) + t(150, 270, "bir iki gün tutsa da", "middle", "ts")
+                      + t(430, 150, "ilk fırsatta", "middle") + t(430, 180, "kalıcı onarım", "middle"),
+                      "Geçici onarım bir iki gün tutsa da kalıcı onarım yaptırılıyor")
+    c["sizdiran-boru-ya-da-hortum-1"] = svg("BORU 1 · KAPAT",
+                      boru_vana(300, 200, 1.4, kapali=True, uzun=170) + t(300, 290, "önce suyu kes", "middle"),
+                      "Sızdıran boruda önce vana kapatılıyor")
+    c["sizdiran-boru-ya-da-hortum-2"] = svg("BORU 2 · KÜÇÜK DELİK",
+                      boru_yatay(40, 560, 170) + bant_sarim(210, 170, 180) + kelepce(205, 170) + kelepce(395, 170)
+                      + bant_rulo(90, 80, 32) + t(300, 290, "birkaç kat bant, iki uca kelepçe", "middle", "ts"),
+                      "Küçük deliğe birkaç kat bant sarılıp iki ucu kelepçeyle sıkılıyor")
+    c["sizdiran-boru-ya-da-hortum-3"] = svg("BORU 3 · BÜYÜK DELİK",
+                      boru_yatay(40, 280, 150) + damla_sizinti(160, 166)
+                      + daire(450, 140, 70, "l f") + daire(450, 140, 50, "l") + cizgi(450, 70, 450, 90, "ls")
+                      + t(450, 250, "iç lastik ya da hortum", "middle", "ts") + t(450, 274, "parçası kes", "middle", "ts"),
+                      "Büyük delik için bisiklet iç lastiğinden parça kesiliyor")
+    c["sizdiran-boru-ya-da-hortum-4"] = svg("BORU 4 · KELEPÇELE",
+                      boru_yatay(40, 560, 170) + lastik_yama(190, 170, 220) + kelepce(205, 170) + kelepce(300, 170) + kelepce(395, 170)
+                      + t(300, 280, "iki uca ve araya kelepçe", "middle", "ts"),
+                      "Lastik yama üç kelepçeyle sıkılıyor")
+    c["sizdiran-boru-ya-da-hortum-5"] = svg("BORU 5 · AÇ VE BAK",
+                      boru_yatay(40, 560, 180) + lastik_yama(220, 180, 160) + kelepce(235, 180) + kelepce(365, 180)
+                      + buyutec(300, 260, 34) + tik(470, 90) + t(160, 90, "suyu yavaşça aç", "middle", "ts"),
+                      "Su yavaşça açılıp sızıntı kontrol ediliyor")
+    c["kirik-cadir-diregi-ya-da-sap-1"] = svg("DİREK 1 · HİZALA",
+                      direk_kirik(60, 540, 180) + ok(120, 120, 250, 120, "ls") + ok(480, 120, 350, 120, "ls")
+                      + t(300, 280, "iki ucu düz getir", "middle", "ts"),
+                      "Kırık direğin iki ucu hizalanıyor")
+    c["kirik-cadir-diregi-ya-da-sap-2"] = svg("DİREK 2 · KILIF GEÇİR",
+                      direk_kirik(60, 540, 150, kirik=False) + yol("M294 143 l4 6 l-4 4", "ls")
+                      + kutu(230, 136, 140, 28, 6, "ls") + ok(180, 110, 240, 110, "ls") + t(300, 100, "kılıf", "middle", "ts")
+                      + cizgi(60, 240, 540, 240, "k") + direk_kirik(60, 540, 280, kirik=False) + kutu(200, 290, 200, 10, 4)
+                      + t(300, 330, "kılıf yoksa: düz çubuk ya da kazık", "middle", "ts"),
+                      "Tamir kılıfı kırığın üstüne kaydırılıyor; yoksa yanına çubuk konuyor")
+    c["kirik-cadir-diregi-ya-da-sap-3"] = svg("DİREK 3 · SAR",
+                      direk_kirik(60, 540, 180, kirik=False) + kutu(230, 166, 140, 28, 6, "ls") + bant_sarim(210, 180, 60, 14)
+                      + bant_sarim(330, 180, 60, 14) + bant_rulo(480, 270, 30) + tik(120, 80)
+                      + t(300, 280, "oynamasın", "middle", "ts"),
+                      "Kılıfın iki ucu bantla direğe sıkıca sarılıyor")
+    return c
+
+
+# ================================================================== TAMİR · kırık cam parçaları
+def cerceve(x, y, w=200, h=220):
+    """pencere çerçevesi; (x,y) sol üst"""
+    return kutu(x - 10, y - 10, w + 20, h + 20, 2) + f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#06223f" stroke="#e9f3ff" stroke-width="2"/>'
+
+
+def kirik_cam(x, y, w=200, h=220, delik=True):
+    """kırık cam: çatlak çizgileri ve ortada delik"""
+    cx, cy = x + w * .55, y + h * .45
+    g = "".join(cizgi(cx, cy, x + px * w, y + py * h, "ls") for px, py in ((0, .2), (.3, 0), (1, .1), (1, .7), (.7, 1), (.1, 1), (0, .6)))
+    if delik:
+        g += f'<path d="M{cx - 30} {cy - 10} L{cx - 6} {cy - 34} L{cx + 26} {cy - 14} L{cx + 20} {cy + 26} L{cx - 14} {cy + 30} Z" fill="#0f3d6e" stroke="#e9f3ff" stroke-width="2"/>'
+    return g
+
+
+def cam_parca(x, y, s=1.0):
+    return f'<path d="M{x} {y} l{18 * s} {-30 * s} l{14 * s} {28 * s} Z" fill="#9cc9ff" fill-opacity=".4" stroke="#e9f3ff" stroke-width="2"/>'
+
+
+def gozluk(x, y, s=1.0):
+    return (daire(x - 26 * s, y, 20 * s, "l") + daire(x + 26 * s, y, 20 * s, "l") + cizgi(x - 6 * s, y, x + 6 * s, y)
+            + cizgi(x - 46 * s, y - 4 * s, x - 66 * s, y - 14 * s) + cizgi(x + 46 * s, y - 4 * s, x + 66 * s, y - 14 * s))
+
+
+def naylon(x, y, w, h):
+    """pencereyi örten yarı saydam naylon; kenarları taşar"""
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="#e9f3ff" fill-opacity=".22" stroke="#e9f3ff" stroke-width="2" stroke-dasharray="10 6"/>'
+
+
+def bant_seridi(x1, y1, x2, y2):
+    return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" style="stroke:#9cc9ff;stroke-width:14;stroke-opacity:.7;stroke-linecap:butt"/>'
+
+
+def merdiven(x, y, h=220):
+    return cizgi(x, y, x + 30, y - h) + cizgi(x + 60, y, x + 90, y - h) + "".join(
+        cizgi(x + 30 * k / 6, y - h * k / 6, x + 60 + 30 * k / 6, y - h * k / 6, "ls") for k in range(1, 6))
+
+
+def kirik_cam_kart():
+    c = {}
+    c["uyari"] = svg("UYARI · KIRIK CAM",
+                     cerceve(60, 50, 200, 220) + kirik_cam(60, 50, 200, 220) + cam_parca(120, 300) + cam_parca(200, 296, .8)
+                     + zemin(300, 20, 300) + t(330, 110, "kalan parçalar", "start") + t(330, 140, "düşüp kesebilir", "start")
+                     + t(330, 190, "eldiven, ayakkabı", "start", "ts") + t(330, 214, "hasarlı binaya girme", "start", "ts"),
+                     "Kırık pencere: çerçevede kalan parçalar düşüp kesebilir")
+    c["adim-1"] = svg("ADIM 1 · ÖNCE BAK",
+                      cerceve(60, 50, 200, 220) + kirik_cam(60, 50, 200, 220) + ok(160, 270, 160, 320, "ls") + cam_parca(150, 322, .6)
+                      + yasak(450, 170, 90) + kisi(450, 280, .9)
+                      + t(450, 325, "düşüyorsa yaklaşma", "middle", "ts"),
+                      "Cam hâlâ düşüyorsa ya da sallanıyorsa yaklaşılmaz")
+    c["adim-2"] = svg("ADIM 2 · KORUN",
+                      el(130, 290, 1.3) + t(130, 330, "kalın eldiven", "middle", "ts")
+                      + gozluk(300, 160, 1.2) + t(300, 230, "gözlük", "middle", "ts")
+                      + yol("M410 280 L410 230 L450 230 L470 270 L540 280 L540 300 L410 300 Z", "l f") + cizgi(410, 300, 540, 300, "l")
+                      + t(475, 330, "kalın taban", "middle", "ts"),
+                      "Kalın eldiven, gözlük ve kalın tabanlı ayakkabı")
+    c["adim-3"] = svg("ADIM 3 · GEVŞEK CAMI AL",
+                      zemin(300) + supurge(160, 300, 1) + cam_parca(220, 298, .7) + cam_parca(250, 298, .5)
+                      + kutu(380, 200, 150, 100, 4) + cam_parca(430, 230, .7) + t(455, 180, "sağlam kutu", "middle", "ts")
+                      + t(300, 330, "ince poşet değil", "middle", "ts"),
+                      "Kırık cam süpürülüp sağlam bir kutuya konuyor")
+    c["adim-4"] = svg("ADIM 4 · KAPAT",
+                      cerceve(150, 50, 200, 220) + naylon(120, 20, 260, 280) + yol("M120 300 q-20 0 -20 -20", "ls")
+                      + t(470, 120, "naylon ya da branda", "middle", "ts") + t(470, 150, "pencerenin tamamını", "middle", "ts")
+                      + t(470, 200, "ışık geçer,", "middle", "ts") + t(470, 224, "yağmur geçmez", "middle", "ts"),
+                      "Pencere kalın naylonla tamamen kapatılıyor")
+    c["adim-5"] = svg("ADIM 5 · SABİTLE",
+                      cerceve(150, 50, 200, 220) + naylon(120, 20, 260, 280)
+                      + bant_seridi(120, 30, 380, 30) + bant_seridi(120, 290, 380, 290) + bant_seridi(130, 20, 130, 300) + bant_seridi(370, 20, 370, 300)
+                      + t(480, 120, "kenarları", "middle", "ts") + t(480, 144, "sıkıca bantla", "middle", "ts")
+                      + t(480, 200, "çıta varsa çak", "middle", "ts") + ruzgar(440, [250, 280], ""),
+                      "Naylonun kenarları rüzgâra dayanacak şekilde bantlanıyor")
+    c["adim-6"] = svg("ADIM 6 · KONTRPLAK",
+                      cerceve(150, 50, 200, 220) + kutu(130, 30, 240, 260, 2) + "".join(cizgi(140, y, 360, y, "ls") for y in (90, 160, 230))
+                      + "".join(daire(px, py, 6, "ls") for px in (145, 355) for py in (45, 160, 275))
+                      + t(480, 130, "naylondan", "middle", "ts") + t(480, 154, "daha güvenli", "middle", "ts")
+                      + t(480, 210, "çerçeveye sabitle", "middle", "ts"),
+                      "Pencere kontrplakla kapatılıp çerçeveye sabitleniyor")
+    c["cam-yalnizca-catladiysa-1"] = svg("ÇATLAK 1 · BANTLA",
+                      cerceve(150, 50, 200, 220) + kirik_cam(150, 50, 200, 220, delik=False)
+                      + bant_seridi(170, 80, 330, 250) + bant_seridi(330, 80, 170, 250) + bant_seridi(160, 165, 340, 165)
+                      + t(470, 130, "şeffaf koli bandı", "middle", "ts") + t(470, 154, "iki yüze, çapraz", "middle", "ts"),
+                      "Çatlak camın iki yüzüne çapraz şeffaf bant yapıştırılıyor")
+    c["cam-yalnizca-catladiysa-2"] = svg("ÇATLAK 2 · DEĞİŞTİR",
+                      cerceve(80, 50, 180, 200) + kirik_cam(80, 50, 180, 200, delik=False) + ok(290, 150, 340, 150)
+                      + cerceve(370, 50, 180, 200) + tik(460, 150)
+                      + t(300, 310, "bant geçici: cam yine değişmeli", "middle", "ts"),
+                      "Bantlanan çatlak cam yine de değiştirilmeli")
+    return c
+
+
+def branda(x, y, w, h, halka=True):
+    """branda: kenarında takviye şeridi, köşelerde halka"""
+    g = kutu(x, y, w, h, 6) + f'<rect x="{x + 12}" y="{y + 12}" width="{w - 24}" height="{h - 24}" rx="3" fill="none" stroke="#9cc9ff" stroke-width="2" stroke-dasharray="4 5"/>'
+    if halka:
+        g += "".join(daire(px, py, 7, "ls") for px in (x + 12, x + w - 12) for py in (y + 12, y + h - 12))
+    return g
+
+
+def yirtik(x, y, l=120):
+    """yatay, tırtıklı yırtık çizgisi; (x,y) sol uç"""
+    n = 8
+    d = f"M{x} {y}" + "".join(f" L{x + l * k / n:.1f} {y + (7 if k % 2 else -7)}" for k in range(1, n + 1))
+    return yol(d, "y")
+
+
+def yama_besgen(x, y, w, h):
+    """üstü sivri (su akıtan) yama; içinde kesik çizgi dikiş"""
+    d = lambda i: (f"M{x + i} {y + h * .32 + i * .4} L{x + w / 2} {y + i * 1.2} L{x + w - i} {y + h * .32 + i * .4} "
+                   f"L{x + w - i} {y + h - i} L{x + i} {y + h - i} Z")
+    return yol(d(0), "l f") + f'<path d="{d(10)}" style="fill:none;stroke:#e9f3ff;stroke-width:2.5;stroke-dasharray:6 5"/>'
+
+
+def igne(x, y, s=1.0):
+    """iğne ve ipliği; (x,y) iğne ucu"""
+    return (cizgi(x, y, x + 70 * s, y - 70 * s) + f'<ellipse cx="{x + 64 * s}" cy="{y - 64 * s}" rx="5" ry="2.5" transform="rotate(-45 {x + 64 * s} {y - 64 * s})" fill="#0f3d6e" stroke="#e9f3ff" stroke-width="1.5"/>'
+            + yol(f"M{x + 64 * s} {y - 64 * s} q30 -10 40 20 t30 30", "ls"))
+
+
+def tas_bagi(x, y, s=1.0):
+    """taşa sarılmış branda köşesi ve arkasından bağlanan ip; (x,y) taş merkezi"""
+    g = yol(f"M{x - 150 * s} {y - 80 * s} L{x - 30 * s} {y - 34 * s} M{x - 150 * s} {y + 80 * s} L{x - 30 * s} {y + 34 * s}", "l")
+    g += f'<path d="M{x - 150 * s} {y - 80 * s} L{x - 30 * s} {y - 34 * s} L{x - 30 * s} {y + 34 * s} L{x - 150 * s} {y + 80 * s} Z" fill="#e9f3ff" fill-opacity=".08"/>'
+    g += f'<ellipse class="l f" cx="{x - 4 * s}" cy="{y}" rx="{40 * s}" ry="{36 * s}"/>' + daire(x - 4 * s, y, 22 * s, "k")
+    g += yol(f"M{x + 34 * s} {y - 12 * s} L{x + 52 * s} {y - 6 * s} L{x + 52 * s} {y + 6 * s} L{x + 34 * s} {y + 12 * s}", "l f")
+    g += ip(f"M{x + 46 * s} {y - 14 * s} q10 14 0 28 q-10 -14 0 -28 M{x + 50 * s} {y} L{x + 170 * s} {y}", IP1, 7)
+    return g
+
+
+def civi_pul(x, y, s=1.0):
+    """çivi ve altında şişe kapağı; (x,y) kapak üstü ortası"""
+    return (cizgi(x, y - 10 * s, x, y + 50 * s) + cizgi(x - 12 * s, y - 10 * s, x + 12 * s, y - 10 * s)
+            + yol(f"M{x - 22 * s} {y + 12 * s} L{x - 18 * s} {y} L{x + 18 * s} {y} L{x + 22 * s} {y + 12 * s}", "l"))
+
+
+def cadir_branda():
+    c = {}
+    c["uyari"] = svg("UYARI · ÇADIR VE BRANDA",
+                     branda(40, 50, 250, 170) + yirtik(95, 135, 140) + ruzgar(60, [260, 292], "")
+                     + alev(450, 150, .9) + yasak(450, 115, 62)
+                     + t(450, 220, "yapıştırıcı yanıcı:", "middle", "ts") + t(450, 244, "ateşten, sobadan uzak", "middle", "ts")
+                     + t(450, 310, "önce brandayı ger", "middle"),
+                     "Gevşek branda rüzgârda yırtılır; yapıştırıcı yanıcıdır, ateşten uzak tutulur")
+    c["adim-1"] = svg("ADIM 1 · BÜYÜMESİNİ DURDUR",
+                      zemin(300) + cizgi(80, 300, 80, 80) + cizgi(520, 300, 520, 80)
+                      + yol("M80 100 Q300 130 520 100 L520 200 Q300 230 80 200 Z", "l f") + yirtik(240, 160, 120)
+                      + ok(250, 60, 120, 60, "ls") + ok(350, 60, 480, 60, "ls") + t(300, 66, "ger", "middle", "ts")
+                      + t(300, 270, "gevşek kenarı bağla", "middle", "ts"),
+                      "Branda iki yana gerilip gevşek kenar bağlanıyor")
+    c["adim-2"] = svg("ADIM 2 · TEMİZLE, KURULA",
+                      branda(50, 50, 300, 210, halka=False) + yirtik(130, 155, 140) + havlu(170, 235, 120, 26) + egri_ok("M170 200 q60 -16 120 0", "ls") + damla(110, 120, .9) + damla(300, 110, .8)
+                      + t(480, 130, "ıslak ve tozlu", "middle", "ts") + t(480, 154, "yüzeye bant tutmaz", "middle", "ts"),
+                      "Yırtığın çevresi temizlenip kurulanıyor")
+    c["adim-3"] = svg("ADIM 3 · İKİ YÜZDEN BANTLA",
+                      branda(40, 60, 250, 180, halka=False) + yirtik(95, 150, 140)
+                      + f'<rect x="75" y="125" width="180" height="50" rx="14" fill="#9cc9ff" fill-opacity=".55"/>'
+                      + t(165, 280, "dış yüz", "middle", "ts")
+                      + branda(320, 60, 250, 180, halka=False) + yirtik(375, 150, 140)
+                      + f'<rect x="355" y="125" width="180" height="50" rx="14" fill="#9cc9ff" fill-opacity=".55"/>'
+                      + t(445, 280, "iç yüz", "middle", "ts") + t(300, 320, "yırtığı her yönden aşsın, köşeler yuvarlak", "middle", "ts"),
+                      "Yırtığın iç ve dış yüzüne, yırtığı aşan köşeleri yuvarlak bant yapıştırılıyor")
+    c["adim-4"] = svg("ADIM 4 · KÜÇÜK DELİK",
+                      branda(60, 60, 280, 200, halka=False) + daire(200, 160, 4, "l") + daire(200, 160, 26, "k")
+                      + yol("M260 110 L300 70 L330 82 L292 124 Z", "l f") + cizgi(262, 112, 212, 150, "ls")
+                      + t(470, 140, "bir damla", "middle", "ts") + t(470, 164, "yapıştırıcı ya da macun", "middle", "ts")
+                      + t(470, 210, "deliği bir parmak aşsın", "middle", "ts"),
+                      "İğne deliği kadar delik bir damla yapıştırıcıyla kapatılıyor")
+    c["adim-5"] = svg("ADIM 5 · BANT GEÇİCİDİR",
+                      gunes(110, 110, 30)
+                      + branda(220, 60, 200, 160, halka=False)
+                      + f'<rect x="250" y="120" width="140" height="40" rx="12" fill="#9cc9ff" fill-opacity=".3"/>'
+                      + yol("M250 128 q10 -16 24 -4", "ls") + ok(440, 140, 490, 140) + yama_besgen(500, 90, 80, 100)
+                      + t(320, 270, "güneşte ve yağmurda bozulur:", "middle", "ts") + t(320, 296, "fırsat bulunca yamayla değiştir", "middle", "ts"),
+                      "Bant güneşte ve yağmurda bozulur, sonra yamayla değiştirilir")
+    c["yama-dik-1"] = svg("YAMA 1 · KES",
+                          cadir_kesit(200, 300, 380, 260) + yama_besgen(165, 160, 70, 80)
+                          + egri_ok("M200 150 q30 0 40 20", "ls") + t(290, 110, "su üstünden akar", "start", "ts")
+                          + t(470, 170, "hasarı her yönden", "middle", "ts") + t(470, 194, "~7 cm aşsın", "middle", "ts")
+                          + t(470, 240, "üstü sivri", "middle", "ts"),
+                          "Yama hasarı 7 cm aşacak, üstü çatı gibi sivri kesiliyor")
+    c["yama-dik-2"] = svg("YAMA 2 · KENARI KIVIR",
+                          yol("M120 120 L220 60 L320 120 L320 280 L120 280 Z", "l f")
+                          + f'<path d="M145 130 L220 85 L295 130 L295 255 L145 255 Z" fill="none" stroke="#9cc9ff" stroke-width="2" stroke-dasharray="8 6"/>'
+                          + egri_ok("M320 200 q30 0 20 -30", "ls") + egri_ok("M120 200 q-30 0 -20 -30", "ls")
+                          + t(470, 170, "kenarları ~2 cm", "middle", "ts") + t(470, 194, "içe katla", "middle", "ts"),
+                          "Yamanın kenarları 2 cm içe katlanıyor")
+    c["yama-dik-3"] = svg("YAMA 3 · DİK",
+                          branda(40, 40, 360, 270, halka=False) + yama_besgen(140, 90, 150, 170) + igne(250, 240, .8)
+                          + t(500, 150, "katlı kenarın", "middle", "ts") + t(500, 174, "hemen içinden", "middle", "ts")
+                          + t(500, 220, "sonunda 2–3 cm", "middle", "ts") + t(500, 244, "üst üste dik", "middle", "ts"),
+                          "Yama katlı kenarın içinden sık dikişle dikiliyor")
+    c["yama-dik-4"] = svg("YAMA 4 · NAYLON BRANDA",
+                          f'<rect x="60" y="80" width="200" height="160" fill="#e9f3ff" fill-opacity=".14" stroke="#e9f3ff" stroke-width="2"/>'
+                          + f'<rect x="200" y="80" width="200" height="160" fill="#e9f3ff" fill-opacity=".14" stroke="#e9f3ff" stroke-width="2"/>'
+                          + f'<path d="M205 80 V240 M255 80 V240" style="fill:none;stroke:#e9f3ff;stroke-width:2.5;stroke-dasharray:6 5"/>'
+                          + ok(230, 280, 230, 248, "ls") + t(230, 306, "üst üste bindir", "middle", "ts")
+                          + t(510, 140, "dikiş sızdırır:", "middle", "ts") + t(510, 164, "katla, dik", "middle", "ts")
+                          + t(510, 210, "ya da bantla", "middle", "ts"),
+                          "Naylon branda parçaları üst üste bindirilip dikiliyor")
+    c["kose-ya-da-halka-koptuysa-1"] = svg("KÖŞE 1 · TAŞ BAĞI",
+                                           tas_bagi(260, 170, 1.1)
+                                           + etiket(256, 170, 300, 290, "pürüzsüz taş, en az 3 cm")
+                                           + t(500, 100, "ipi taşın arkasından", "middle", "ts") + t(500, 124, "boğarak bağla", "middle", "ts"),
+                                           "Branda köşesi yuvarlak bir taşa sarılıp ip arkasından bağlanıyor")
+    c["kose-ya-da-halka-koptuysa-2"] = svg("KÖŞE 2 · DELİĞİ ŞERİTTEN AÇ",
+                                           branda(40, 70, 220, 190, halka=False) + f'<rect x="40" y="70" width="26" height="190" fill="#9cc9ff" fill-opacity=".3"/>' + daire(53, 160, 7, "l") + ip("M53 160 Q30 220 24 300", IP1, 6) + tik(160, 160)
+                                           + branda(330, 70, 220, 190, halka=False) + f'<rect x="330" y="70" width="26" height="190" fill="#9cc9ff" fill-opacity=".3"/>' + daire(400, 160, 7, "l") + yasak(400, 160, 34)
+                                           + t(150, 300, "şeridin içinden", "middle", "ts") + t(440, 300, "şeridin dışından değil", "middle", "ts"),
+                                           "Delik kenardaki takviye şeridinin içinden açılıyor, dışından değil")
+    c["kose-ya-da-halka-koptuysa-3"] = svg("KÖŞE 3 · YÜKÜ YAY",
+                                           kutu(40, 110, 260, 36, 4) + f'<rect x="40" y="96" width="260" height="14" fill="#e9f3ff" fill-opacity=".14" stroke="#e9f3ff" stroke-width="2"/>'
+                                           + civi_pul(80, 82) + civi_pul(170, 82) + civi_pul(260, 82)
+                                           + ok(84, 200, 166, 200, "ls", iki=True) + t(125, 230, "en fazla 30 cm", "middle", "ts")
+                                           + t(460, 120, "çivinin altına", "middle", "ts") + t(460, 144, "pul ya da şişe kapağı", "middle", "ts")
+                                           + t(460, 200, "ya da brandayı", "middle", "ts") + t(460, 224, "çıtaya sarıp çak", "middle", "ts"),
+                                           "Çivinin altına kapak konuyor, bağlantılar en fazla 30 cm arayla")
+    return c
+
+
+def ev(x, y, w=140, h=110, aci=0, catlak=False, cati_cokuk=False):
+    """küçük ev: gövde, çatı, kapı; (x,y) taban ortası; aci: derece eğim"""
+    sol, ust = x - w / 2, y - h
+    cati = (f"M{sol - 12} {ust} Q{x} {ust + 34} {x + w / 2 + 12} {ust}" if cati_cokuk
+            else f"M{sol - 12} {ust} L{x} {ust - h * .55} L{x + w / 2 + 12} {ust}")
+    g = kutu(sol, ust, w, h) + yol(cati + (f" L{x} {ust - h * .55} Z" if not cati_cokuk else ""), "l")
+    if cati_cokuk:
+        g += yol(f"M{sol - 12} {ust} L{sol + 10} {ust - h * .4} M{x + w / 2 + 12} {ust} L{x + w / 2 - 10} {ust - h * .4}", "ls")
+    g += kutu(x - 16, y - 50, 32, 50, 0, "ls") + kutu(sol + 14, ust + 18, 26, 26, 0, "ls")
+    if catlak:
+        g += yol(f"M{x + 34} {ust + 10} l-10 22 l14 16 l-12 26", "y")
+    return f'<g transform="rotate({aci} {x} {y})">{g}</g>' if aci else g
+
+
+def kolon(x, y, w=44, h=200, catlak=True):
+    """kolon ve üstünde kiriş; (x,y) taban sol"""
+    g = kutu(x, y - h, w, h) + kutu(x - 50, y - h - 30, w + 100, 30)
+    if catlak:
+        g += yol(f"M{x} {y - h * .55} L{x + w * .4} {y - h * .48} L{x + w * .55} {y - h * .38} L{x + w} {y - h * .3}", "y")
+    return g
+
+
+def maske(x, y, s=1.0):
+    return (yol(f"M{x - 40 * s} {y - 16 * s} Q{x} {y - 34 * s} {x + 40 * s} {y - 16 * s} L{x + 34 * s} {y + 18 * s} Q{x} {y + 34 * s} {x - 34 * s} {y + 18 * s} Z", "l f")
+            + cizgi(x - 40 * s, y - 16 * s, x - 70 * s, y - 30 * s, "ls") + cizgi(x + 40 * s, y - 16 * s, x + 70 * s, y - 30 * s, "ls")
+            + cizgi(x - 24 * s, y, x + 24 * s, y, "ls") + cizgi(x - 20 * s, y + 12 * s, x + 20 * s, y + 12 * s, "ls"))
+
+
+def isik(x, y, l=110):
+    return f'<path d="M{x} {y - 14} L{x + l} {y - 46} L{x + l} {y + 46} L{x} {y + 14} Z" fill="#ffd27a" fill-opacity=".18"/>'
+
+
+def hucre(x, y, govde, yazi):
+    """işaret ızgarası hücresi: 190x150; (x,y) sol üst"""
+    return kutu(x, y, 190, 150, 8, "ls") + govde + t(x + 95, y + 138, yazi, "middle", "ts")
+
+
+def hasarli_bina():
+    c = {}
+    c["uyari"] = svg("UYARI · HASARLI BİNA",
+                     zemin(300) + f'<g transform="rotate(5 150 300)">{bina(70, 300, 160, 240, hasar=True)}</g>'
+                     + kisi(380, 300, .9) + yasak(380, 215, 62)
+                     + t(530, 120, "girme", "middle") + t(530, 150, "artçı yıkabilir", "middle", "ts")
+                     + t(530, 174, "eşya için bile", "middle", "ts"),
+                     "Hasarlı binaya girilmez; artçı deprem binayı yıkabilir")
+    c["adim-1"] = svg("ADIM 1 · BEKLE",
+                      zemin(300) + bina(60, 300, 160, 230, hasar=True) + saat(360, 150, 56)
+                      + t(360, 250, "sarsıntılar bitene kadar", "middle", "ts") + t(360, 274, "yaklaşma", "middle", "ts")
+                      + t(500, 140, "artçı", "middle") + t(500, 166, "mutlaka gelir", "middle", "ts"),
+                      "Sarsıntılar tamamen bitene kadar beklenir")
+    c["adim-2"] = svg("ADIM 2 · UZAKTAN BAK",
+                      zemin(300) + bina(40, 300, 150, 240, hasar=True)
+                      + f'<rect x="192" y="200" width="110" height="98" fill="#ff5a52" fill-opacity=".12"/>' + carpi(247, 250, 18)
+                      + "".join(f'<path class="ls" d="M{px} {py} l8 -6 l6 10 z"/>' for px, py in ((206, 150), (236, 110), (270, 170)))
+                      + kisi(470, 300, .9) + tik(540, 200) + egri_ok("M430 160 Q330 100 210 130", "ls")
+                      + t(247, 330, "duvar dibi değil", "middle", "ts") + t(470, 330, "uzaktan, dolaşarak", "middle", "ts"),
+                      "Bina duvar dibine girmeden, uzaktan dolaşılarak incelenir")
+    c["adim-3"] = svg("ADIM 3 · İŞARETLERİ ARA",
+                      zemin(300) + kolon(120, 300, 50, 230) + buyutec(160, 160, 60)
+                      + t(440, 120, "eğik bina, çöken çatı,", "middle", "ts") + t(440, 146, "kolonda çatlak,", "middle", "ts")
+                      + t(440, 172, "sıkışan kapı ...", "middle", "ts") + t(440, 230, "biri yeterli: girme", "middle"),
+                      "Kolonda çatlak gibi tehlike işaretleri aranır; biri bile varsa girilmez")
+    c["adim-4"] = svg("ADIM 4 · KOKLA, DİNLE",
+                      zemin(300) + bina(40, 300, 150, 230) + koku(110, 250, 3) + t(220, 120, "tıss", "start", "ts")
+                      + egri_ok("M300 260 H400") + kisi(440, 300, .8) + telefon(530, 300, 1, "187"),
+                      "Gaz kokusu ya da tıslama varsa uzaklaşılıp 187 aranır")
+    c["adim-5"] = svg("ADIM 5 · HASAR TESPİTİ",
+                      kutu(80, 40, 170, 280, 16) + kutu(96, 70, 138, 210, 4, "ls")
+                      + t(165, 100, "e-Devlet", "middle", "ts")
+                      + "".join(kutu(108, 116 + i * 32, 114, 22, 3, "ls") for i in range(5))
+                      + t(440, 140, "hasartespit.csb.gov.tr", "middle", "ts") + t(440, 190, "sonuç çıkana kadar", "middle", "ts")
+                      + t(440, 214, "binayı kullanma", "middle", "ts"),
+                      "Binanın hasar durumu e-Devlet'ten sorgulanır")
+    sinif = [("hasarsız, az", "kullanılabilir", "tik"), ("orta", "yalnız eşya", "canta"), ("ağır", "yetkiliye sor", "soru"), ("acil yıkılacak, yıkık", "girme", "yasak")]
+    satir = ""
+    for i, (ad, ne, isaret) in enumerate(sinif):
+        yy = 60 + i * 66
+        satir += t(60, yy + 30, ad, "start") + t(380, yy + 30, ne, "start", "ts") + cizgi(40, yy + 52, 560, yy + 52, "k")
+        satir += {"tik": tik(330, yy + 22, .8), "canta": canta(330, yy + 50, .42), "soru": t(330, yy + 36, "?", "middle", "tb"), "yasak": yasak(330, yy + 24, 20)}[isaret]
+    c["adim-6"] = svg("ADIM 6 · SONUCA UY", satir, "Hasar sınıfına göre: az hasarlı kullanılır, orta hasarlıdan yalnız eşya alınır, ağır hasarlı için yetkiliye sorulur, yıkığa girilmez")
+    c["hasar-tespit-sonucu-ne-demek"] = svg("HASAR SINIFLARI", satir, "Hasar tespit sınıfları ve ne anlama geldikleri")
+    izg = (hucre(5, 10, ev(100, 116, 80, 50, aci=8), "eğik bina")
+           + hucre(205, 10, ev(300, 116, 80, 50, cati_cokuk=True), "çöken çatı")
+           + hucre(405, 10, kolon(478, 120, 30, 64), "kolonda çatlak")
+           + hucre(5, 170, kutu(60, 190, 80, 90, 0) + kutu(80, 215, 40, 40, 0, "ls") + yol("M80 215 l-20 -18 M120 215 l18 -16 M80 255 l-18 20 M120 255 l20 18", "y"), "köşeden çatlak")
+           + hucre(205, 170, kapi(260, 290, 70, 100, acik=False) + yol("M290 230 l10 0 M298 224 l0 12", "ls") + yasak(330, 210, 16), "sıkışan kapı")
+           + hucre(405, 170, cizgi(420, 250, 580, 250) + yol("M470 250 l10 14 l-6 8 l12 16", "y") + ev(530, 248, 50, 36), "zeminde yarık"))
+    c["girme-bu-isaretlerden-biri-yeterli"] = svg("GİRME · BİRİ YETERLİ", f'<g transform="translate(0 12)">{izg}</g>',
+                                                  "Eğik bina, çöken çatı, kolonda çatlak, köşeden yayılan çatlak, sıkışan kapı, zeminde yarık: biri varsa girilmez")
+    c["esya-almak-icin-girmen-gerekiyorsa-1"] = svg("EŞYA 1 · YALNIZ GİRME",
+                      zemin(300) + bina(250, 300, 200, 230) + kapi(300, 300, 70, 120, acik=True) + kisi(140, 300, .9) + kisi(335, 300, .7)
+                      + t(140, 330, "dışarıda bekleyen", "middle", "ts"),
+                      "İçeri giren kişi için dışarıda biri bekliyor")
+    c["esya-almak-icin-girmen-gerekiyorsa-2"] = svg("EŞYA 2 · KORUN",
+                      yol("M40 290 L40 240 L80 240 L100 280 L170 290 L170 310 L40 310 Z", "l f") + t(105, 334, "kalın taban", "middle", "ts")
+                      + el(240, 300, 1.1) + t(240, 334, "eldiven", "middle", "ts")
+                      + maske(360, 260, .9) + t(360, 334, "toz maskesi", "middle", "ts")
+                      + fener(470, 110, .8) + isik(508, 110, 70) + t(500, 60, "dışarıda yak", "middle", "ts")
+                      + mum(500, 270, .8) + yasak(500, 240, 40) + t(500, 310, "mum, çakmak yok", "middle", "ts"),
+                      "Kalın tabanlı ayakkabı, eldiven, toz maskesi; fener dışarıda yakılır, mum ve çakmak kullanılmaz")
+    c["esya-almak-icin-girmen-gerekiyorsa-3"] = svg("EŞYA 3 · KAPIYI ZORLAMA",
+                      zemin(300) + kutu(60, 60, 240, 240, 0) + kapi(130, 300, 100, 190, acik=False) + yol("M240 70 l-12 30 l16 20 l-14 30", "y")
+                      + yasak(180, 200, 40) + t(450, 130, "bina kapıya", "middle", "ts") + t(450, 154, "yaslanıyor olabilir", "middle", "ts")
+                      + t(450, 210, "başka giriş bul", "middle", "ts") + t(450, 234, "ya da vazgeç", "middle", "ts"),
+                      "Sıkışmış kapı zorlanmaz; bina ona yaslanıyor olabilir")
+    c["esya-almak-icin-girmen-gerekiyorsa-4"] = svg("EŞYA 4 · SARKANDAN UZAK",
+                      zemin(300) + cizgi(40, 60, 40, 300) + cizgi(400, 60, 400, 300) + yol("M40 60 Q220 150 400 60", "l")
+                      + damla(220, 130, .8) + f'<rect x="150" y="160" width="140" height="138" fill="#ff5a52" fill-opacity=".12"/>' + carpi(220, 230, 18)
+                      + kisi(500, 300, .9) + tik(560, 180)
+                      + t(220, 330, "sarkan tavanın altına girme", "middle", "ts"),
+                      "Sarkan tavanın altına girilmez")
+    c["esya-almak-icin-girmen-gerekiyorsa-5"] = svg("EŞYA 5 · KISA TUT",
+                      kutu(60, 60, 150, 240, 4) + cizgi(135, 60, 135, 300, "ls") + yol("M135 60 L180 80 V280 L135 300", "l f")
+                      + kutu(80, 120, 40, 30, 3, "ls") + ok(120, 150, 150, 210, "ls") + t(135, 330, "dolabı yavaş aç", "middle", "ts")
+                      + canta(330, 280, .8) + ok(390, 200, 470, 200) + kapi(480, 300, 80, 170, acik=True)
+                      + t(420, 330, "gerekeni al, hemen çık", "middle", "ts"),
+                      "Dolap yavaş açılır, gerekenler alınıp hemen çıkılır")
+    return c
+
+
+# ------------------------------------------------------------------ ilk yardım
+KAN = "#ff5a52"
+
+
+def kan_yara(x, y, s=1.0):
+    """kanayan yara: kırmızı leke ve damlalar; (x,y) yara merkezi"""
+    return (f'<ellipse cx="{x}" cy="{y}" rx="{22 * s}" ry="{9 * s}" fill="{KAN}"/>'
+            + "".join(f'<path d="M{x + dx} {y + 14 * s + dy} q5 8 0 12 q-5 -4 0 -12z" fill="{KAN}"/>' for dx, dy in ((-10, 0), (8, 10), (0, 24))))
+
+
+def fiskirma(x, y, s=1.0):
+    """fışkıran kan yayları"""
+    return "".join(f'<path d="M{x} {y} q{14 * k * s} -{50 * s} {34 * k * s} -{30 * s}" style="stroke:{KAN};stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:10 8"/>'
+                   for k in (-1, .3, 1.2))
+
+
+def ped(x, y, w=90, h=26, kanli=0.0):
+    """katlanmış bez ya da gazlı bez; (x,y) sol üst; kanli: 0–1 arası ıslaklık"""
+    g = kutu(x, y, w, h, 4)
+    if kanli:
+        g += f'<rect x="{x + w * (1 - kanli) / 2}" y="{y + h * .3}" width="{w * kanli}" height="{h * .5}" rx="4" fill="{KAN}" fill-opacity=".75"/>'
+    return g + cizgi(x + 6, y + h / 2, x + w - 6, y + h / 2, "ls") if not kanli else g
+
+
+def bastiran_el(x, y, s=1.0):
+    """yukarıdan bastıran el (bilek yukarıda); (x,y) avuç altı"""
+    return f'<g transform="rotate(180 {x} {y})">{el(x, y + 104 * s, s)}</g>'
+
+
+def turnike_bant(x, y1, y2, cubuk=True):
+    """kola bağlı turnike bandı; (x) bant ortası, y1–y2 bant boyu"""
+    g = f'<rect x="{x - 13}" y="{y1}" width="26" height="{y2 - y1}" rx="4" fill="#ffd27a" fill-opacity=".85" stroke="#ffd27a" stroke-width="2"/>'
+    if cubuk:
+        g += cizgi(x, y1 - 34, x, y1 + 10, "l") + daire(x, y1 - 4, 7, "l f")
+    return g
+
+
+def kagit_saat(x, y, yazi="14:05"):
+    """saat yazılmış kâğıt; (x,y) sol üst"""
+    return (kutu(x, y, 150, 100, 4) + t(x + 75, y + 38, "TURNİKE", "middle", "ts") + t(x + 75, y + 76, yazi, "middle", "tb"))
+
+
+def ciddi_kanama():
+    c = {}
+    K = lambda: kol(60, 230, 1.2)                 # omuz x=60, el ~x=506; üst kenar ~y=170
+    c["uyari"] = svg("UYARI · CİDDİ KANAMA",
+                     kol(30, 240, 1.0) + kan_yara(260, 214) + fiskirma(260, 205)
+                     + t(510, 110, "dakikalar içinde", "middle", "ts") + t(510, 134, "öldürebilir", "middle", "ts")
+                     + t(510, 200, "112 · bastır", "middle"),
+                     "Fışkıran kanama dakikalar içinde öldürebilir; 112 aranır ve hemen bastırılır")
+    c["adim-1"] = svg("ADIM 1 · 112'Yİ ARA",
+                      telefon(200, 290, 1.4, "112") + "".join(yol(f"M{270 + i * 22} {170 - i * 6} q{16 + i * 4} {40 + i * 6} 0 {80 + i * 12}", "ls") for i in range(3))
+                      + t(450, 150, "hoparlöre al", "middle", "ts") + t(450, 190, "görevliyi dinle", "middle", "ts"),
+                      "112 aranır, telefon hoparlöre alınır")
+    c["adim-2"] = svg("ADIM 2 · BASTIR",
+                      K() + kan_yara(330, 192) + ped(285, 160, 90, 26) + bastiran_el(330, 158, 1.0)
+                      + ok(450, 40, 450, 110) + t(470, 70, "iki elle, sıkıca", "start", "ts")
+                      + t(300, 320, "bez yoksa kumaş, o da yoksa elle", "middle", "ts"),
+                      "Yaranın üstüne temiz bez konup iki elle sıkıca bastırılıyor")
+    c["adim-3"] = svg("ADIM 3 · BIRAKMA",
+                      K() + ped(285, 160, 90, 26, kanli=.8) + ped(280, 130, 100, 28) + ok(330, 60, 330, 120)
+                      + t(330, 46, "üstüne bir bez daha", "middle", "ts")
+                      + t(470, 300, "ıslanan bezi kaldırma", "middle", "ts"),
+                      "Kanla ıslanan bez kaldırılmadan üstüne ikinci bez konuyor")
+    c["adim-4"] = svg("ADIM 4 · SAR",
+                      kol(60, 230, 1.2, bandaj=True) + t(300, 320, "kanama yavaşlayınca sıkıca sar", "middle", "ts"),
+                      "Bez sargıyla sıkıca sarılıyor")
+    c["adim-5"] = svg("ADIM 5 · TURNİKE",
+                      K() + kan_yara(390, 194) + turnike_bant(300, 166, 234)
+                      + ok(312, 270, 384, 270, "ls", iki=True) + t(348, 296, "5–7 cm", "middle", "ts")
+                      + t(150, 110, "kol ya da bacak:", "middle", "ts") + t(150, 134, "kanama durana kadar sık", "middle", "ts")
+                      + t(470, 110, "eklemin üstüne", "middle", "ts") + t(470, 134, "bağlama", "middle", "ts"),
+                      "Turnike yaranın 5–7 cm üstüne, eklem dışına bağlanıyor")
+    c["adim-6"] = svg("ADIM 6 · SAATİ YAZ",
+                      kagit_saat(120, 110) + saat(420, 160, 56, (0.1, -0.6), (0.05, 0.8))
+                      + t(300, 300, "kâğıdı yaralının üstüne koy", "middle", "ts"),
+                      "Turnikenin bağlandığı saat kâğıda yazılıp yaralının üstüne konuyor")
+    c["adim-7"] = svg("ADIM 7 · ÖRT, BEKLE",
+                      zemin(290) + yatan(120, 290, 2.0)
+                      + yol("M150 262 Q260 236 330 262 L330 282 L150 282 Z", "l f")
+                      + turnike_bant(370, 262, 290, cubuk=False) + kisi(500, 290, .9)
+                      + t(300, 330, "üstünü ört, turnike açıkta kalsın", "middle", "ts"),
+                      "Yaralının üstü örtülüyor, turnike açıkta; ekip gelene kadar başında bekleniyor")
+    c["turnike-yoksa-1"] = svg("TURNİKE YOKSA 1 · MALZEME",
+                      f'<rect x="60" y="120" width="260" height="70" rx="6" fill="#e9f3ff" fill-opacity=".12" stroke="#e9f3ff" stroke-width="3"/>'
+                      + ok(340, 120, 340, 190, "ls", iki=True) + t(352, 162, "8–10 cm", "start", "ts")
+                      + t(190, 230, "eşarp, kravat, üçgen sargı", "middle", "ts")
+                      + yol("M510 120 q30 20 0 40 q-30 20 0 40 q30 20 0 40", "ls") + yasak(510, 160, 52)
+                      + t(510, 268, "ip, tel değil", "middle", "ts"),
+                      "Geniş, esnemeyen kumaş kullanılır; ip ya da tel kullanılmaz")
+    T1 = lambda: K() + kan_yara(400, 194) + turnike_bant(300, 166, 234, cubuk=False) + daire(300, 160, 10, "l f")
+    c["turnike-yoksa-2"] = svg("TURNİKE YOKSA 2 · SAR, DÜĞÜMLE",
+                      T1() + t(300, 320, "yaranın üstünden sar, düğüm at", "middle", "ts"),
+                      "Kumaş yaranın üstünden uzva sarılıp düğümleniyor")
+    c["turnike-yoksa-3"] = svg("TURNİKE YOKSA 3 · ÇUBUK",
+                      T1() + cizgi(240, 150, 360, 150, "l") + daire(300, 146, 9, "l f")
+                      + t(300, 110, "kalem, çatal, tahta", "middle", "ts") + t(300, 320, "çubuğu koy, bir düğüm daha at", "middle", "ts"),
+                      "Düğümün üstüne çubuk konup ikinci düğüm atılıyor")
+    c["turnike-yoksa-4"] = svg("TURNİKE YOKSA 4 · ÇEVİR",
+                      T1() + cizgi(240, 150, 360, 150, "l") + egri_ok("M250 110 A60 30 0 0 1 360 120", "l")
+                      + t(300, 320, "kanama durana kadar çevir, sonra durdur", "middle", "ts"),
+                      "Çubuk kanama durana kadar çevriliyor")
+    c["turnike-yoksa-5"] = svg("TURNİKE YOKSA 5 · SABİTLE",
+                      T1() + cizgi(300, 100, 300, 160, "l") + f'<rect x="286" y="96" width="28" height="12" rx="3" fill="#ffd27a"/>'
+                      + t(300, 320, "çubuğu dönmeyecek şekilde bağla", "middle", "ts"),
+                      "Çubuk dönmeyecek şekilde sabitleniyor")
+    c["kendine"] = svg("KENDİNE",
+                      K() + kan_yara(330, 192) + ped(285, 160, 90, 26) + bastiran_el(330, 158, 1.0)
+                      + telefon(520, 140, .7, "112") + t(140, 110, "tüm gücünle bastır", "middle", "ts")
+                      + t(300, 320, "başın dönerse otur ya da uzan", "middle", "ts"),
+                      "Kendi yarana tüm gücünle bastır, 112'yi ara, başın dönerse otur")
+    c["baskasina"] = svg("BAŞKASINA",
+                      zemin(290) + yatan(80, 290, 1.8) + el(450, 260, 1.0)
+                      + f'<path d="M420 262 Q450 120 490 262 Z" fill="#e9f3ff" fill-opacity=".18" stroke="#e9f3ff" stroke-width="2" stroke-dasharray="6 5"/>'
+                      + t(455, 328, "eldiven ya da poşet", "middle", "ts") + t(200, 200, "yatır, sakinleştir", "middle", "ts"),
+                      "Eldiven ya da poşetle korunup yaralı sırtüstü yatırılıyor")
+    return c
+
+
+SARI_D = "#ffd27a"
+
+
+def yatan_govde(x, y, s=1.0):
+    """sırtüstü yatan kişi, yandan, gövdeli; baş solda. (x,y) zemin, baş merkezinin altı.
+    göğüs noktası: (x + 90*s, y - 54*s)"""
+    P = lambda dx, dy: f"{x + dx * s:.1f} {y - dy * s:.1f}"
+    return (daire(x, y - 28 * s, 26 * s, "l f")
+            + yol(f"M{P(26, 12)} L{P(34, 4)} L{P(240, 4)} Q{P(250, 30)} {P(240, 50)} L{P(120, 56)} Q{P(60, 58)} {P(40, 40)} Z", "l f")
+            + yol(f"M{P(240, 8)} L{P(420, 4)} M{P(240, 40)} L{P(420, 20)}", "l"))
+
+
+def basan(hx, hy, zy, s=1.0):
+    """diz çökmüş, kolları düz bası yapan kişi, yandan (yüz sola). (hx,hy) eller, zy zemin"""
+    om = (hx, hy - 96 * s)
+    kalca = (hx + 62 * s, zy - 74 * s)
+    diz = (hx + 50 * s, zy)
+    ayak = (hx + 130 * s, zy)
+    return (daire(om[0] - 6 * s, om[1] - 30 * s, 17 * s, "l f")
+            + yol(f"M{om[0]} {om[1]} L{kalca[0]} {kalca[1]} L{diz[0]} {diz[1]} L{ayak[0]} {ayak[1]}")
+            + cizgi(om[0], om[1], hx, hy - 6, "l")
+            + kutu(hx - 16 * s, hy - 10 * s, 32 * s, 12 * s, 4, "l f"))
+
+
+def gogus_ust(cx, cy, s=1.0, el_izi=False):
+    """üstten göğüs: omuzlar, gövde, göğüs kemiği; (cx,cy) göğüs ortası"""
+    P = lambda dx, dy: f"{cx + dx * s:.1f} {cy + dy * s:.1f}"
+    g = daire(cx, cy - 150 * s, 32 * s, "l f")
+    g += yol(f"M{P(-110, -100)} Q{P(0, -125)} {P(110, -100)} L{P(85, 120)} L{P(-85, 120)} Z", "l f")
+    g += f'<path d="M{P(0, -95)} L{P(0, 25)}" style="stroke:#9cc9ff;stroke-width:3;stroke-dasharray:6 5"/>'
+    g += "".join(yol(f"M{P(-12, k)} q-40 6 -62 26 M{P(12, k)} q40 6 62 26", "ls") for k in (-70, -40, -10))
+    if el_izi:
+        g += f'<ellipse cx="{cx}" cy="{cy + 6 * s}" rx="{24 * s}" ry="{18 * s}" fill="{SARI_D}" fill-opacity=".85"/>'
+    return g
+
+
+def bas_profil(x, y, s=1.0, geri=True):
+    """yan profilde yatan kişinin başı (yüz yukarı); (x,y) ensenin zemine değdiği yer"""
+    P = lambda dx, dy: f"{x + dx * s:.1f} {y - dy * s:.1f}"
+    g = yol(f"M{P(0, 0)} Q{P(-70, 10)} {P(-60, 80)} Q{P(-40, 140)} {P(30, 130)} L{P(40, 118)} L{P(54, 112)} L{P(46, 100)} "
+            f"L{P(50, 88)} L{P(44, 80)} Q{P(50, 60)} {P(70, 40)} L{P(110, 20)}", "l")
+    g += cizgi(x + 16 * s, y - 10 * s, x + 150 * s, y - 4 * s, "l")
+    if geri:
+        g += egri_ok(f"M{P(-60, 150)} q-30 -30 -20 -70", "ls")
+    return g
+
+
+def oed(x, y, s=1.0):
+    """şok cihazı; (x,y) sol alt"""
+    P = lambda dx, dy: f"{x + dx * s:.1f} {y - dy * s:.1f}"
+    return (kutu(x, y - 110 * s, 150 * s, 110 * s, 14) + t(x + 75 * s, y - 64 * s, "OED", "middle", "t")
+            + f'<path d="M{P(78, 98)} L{P(64, 78)} L{P(78, 78)} L{P(66, 58)} " style="stroke:{SARI_D};stroke-width:4;fill:none" transform="translate(0 {48 * s})"/>'
+            + daire(x + 120 * s, y - 86 * s, 10 * s, "ls"))
+
+
+def ped_yap(x, y, w=56, h=40, aci=0):
+    return f'<rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" rx="8" fill="{SARI_D}" fill-opacity=".8" stroke="{SARI_D}" transform="rotate({aci} {x} {y})"/>'
+
+
+def cpr_yetiskin():
+    c = {}
+    Z = 300
+    sahne = lambda: zemin(Z) + basan(160, Z - 54, Z) + yatan_govde(70, Z, 1.0) + kutu(144, Z - 64, 32, 12, 4, "l f")
+    c["uyari"] = svg("UYARI · KALP DURMASI",
+                     sahne() + t(470, 100, "cevap yok", "middle", "ts") + t(470, 124, "normal nefes yok", "middle", "ts")
+                     + t(470, 170, "112 · hemen bas", "middle"),
+                     "Cevap vermeyen ve normal nefes almayan kişiye hemen 112 ve kalp masajı")
+    c["adim-1"] = svg("ADIM 1 · GÜVENLİĞE BAK",
+                      kisi(140, 300, 1.1) + buyutec(300, 150, 56)
+                      + t(470, 110, "trafik", "middle", "ts") + t(470, 140, "elektrik", "middle", "ts")
+                      + t(470, 170, "yıkılma", "middle", "ts") + t(470, 200, "gaz", "middle", "ts"),
+                      "Yaklaşmadan önce tehlike olup olmadığına bakılır")
+    c["adim-2"] = svg("ADIM 2 · SESLEN",
+                      zemin(Z) + yatan_govde(70, Z, 1.0) + el(200, 236, .7)
+                      + kutu(250, 70, 200, 60, 20) + yol("M290 130 L270 168 L320 130", "l f") + cizgi(290, 130, 320, 130, "ls")
+                      + t(350, 108, "İyi misin?", "middle"),
+                      "Omzuna dokunup yüksek sesle seslenilir")
+    c["adim-3"] = svg("ADIM 3 · 112, ŞOK CİHAZI",
+                      telefon(130, 290, 1.3, "112") + "".join(yol(f"M{200 + i * 20} {170 - i * 6} q{14 + i * 4} {40 + i * 6} 0 {80 + i * 12}", "ls") for i in range(3))
+                      + oed(380, 280, 1.0) + t(455, 316, "varsa getirt", "middle", "ts") + t(150, 330, "hoparlöre al", "middle", "ts"),
+                      "112 aranır, hoparlöre alınır, şok cihazı getirtilir")
+    c["adim-4"] = svg("ADIM 4 · NEFESE BAK",
+                      zemin(Z) + bas_profil(150, Z, 1.2) + "".join(yol(f"M{230 + i * 16} {130 - i * 4} q12 20 0 40", "ls") for i in range(3))
+                      + saat(470, 130, 44, (0, -.6), (.5, -.2)) + t(470, 210, "10 saniye", "middle")
+                      + t(470, 250, "hırıltılı, seyrek ya da yok:", "middle", "ts") + t(470, 274, "kalbi durmuş say", "middle", "ts"),
+                      "Baş geri çene yukarı, 10 saniye nefese bakılır")
+    c["adim-5"] = svg("ADIM 5 · BAS",
+                      sahne() + ok(120, Z - 120, 120, Z - 60, "ls") + t(112, Z - 130, "5–6 cm", "end", "ts")
+                      + t(470, 120, "göğsün ortası", "middle", "ts") + t(470, 170, "dakikada", "middle", "ts") + t(470, 204, "100–120", "middle", "tb"),
+                      "Göğsün ortasına 5–6 cm derinlikte, dakikada 100–120 kez basılır")
+    c["adim-6"] = svg("ADIM 6 · 30'A 2",
+                      t(180, 190, "30", "middle", "tb").replace('class="tb"', 'class="tb" style="font-size:110px"')
+                      + t(180, 250, "bası", "middle", "ts") + ok(280, 160, 340, 160)
+                      + t(420, 190, "2", "middle", "tb").replace('class="tb"', 'class="tb" style="font-size:110px"')
+                      + t(420, 250, "nefes", "middle", "ts")
+                      + t(300, 310, "nefes veremiyorsan ara vermeden bas", "middle", "ts"),
+                      "30 basıdan sonra 2 nefes; nefes verilemiyorsa ara vermeden bası")
+    c["adim-7"] = svg("ADIM 7 · DURMA",
+                      kisi(160, 290, 1.0) + kisi(340, 290, 1.0) + ok(200, 150, 300, 150, "ls", iki=True)
+                      + t(250, 130, "yorulunca değiş", "middle", "ts")
+                      + t(470, 150, "ekip gelene", "middle", "ts") + t(470, 174, "ya da kendine", "middle", "ts") + t(470, 198, "gelene kadar", "middle", "ts"),
+                      "Ekip gelene kadar durmadan sürdürülür, yorulunca yer değiştirilir")
+    c["nasil-basilir-1"] = svg("BASI 1 · YER",
+                      gogus_ust(220, 190, 1.0, el_izi=True)
+                      + etiket(244, 196, 330, 120, "göğüs kemiğinin alt yarısı")
+                      + t(470, 250, "göğsün tam ortası", "middle", "ts"),
+                      "El topuğu göğüs kemiğinin alt yarısına, göğsün ortasına konur")
+    c["nasil-basilir-2"] = svg("BASI 2 · ELLER",
+                      f'<ellipse cx="220" cy="200" rx="80" ry="48" class="l f"/>' + f'<ellipse cx="220" cy="170" rx="80" ry="48" class="l f"/>'
+                      + "".join(cizgi(160 + k * 30, 140, 170 + k * 30, 220, "ls") for k in range(5))
+                      + f'<ellipse cx="220" cy="232" rx="34" ry="14" fill="{SARI_D}" fill-opacity=".85"/>'
+                      + t(430, 150, "parmaklar kenetli", "middle", "ts") + t(430, 180, "kaburgaya değmesin", "middle", "ts")
+                      + t(220, 290, "el topuğu", "middle", "ts"),
+                      "Eller üst üste, parmaklar kenetli; yalnızca el topuğu basar")
+    c["nasil-basilir-3"] = svg("BASI 3 · DURUŞ",
+                      sahne() + f'<path d="M160 60 V250" style="stroke:{SARI_D};stroke-width:2;stroke-dasharray:6 6"/>'
+                      + t(470, 120, "omuzlar ellerin", "middle", "ts") + t(470, 144, "tam üstünde", "middle", "ts")
+                      + t(470, 190, "kollar düz", "middle", "ts"),
+                      "Omuzlar ellerin tam üstünde, kollar dirsekten bükülmeden")
+    c["nasil-basilir-4"] = svg("BASI 4 · DERİNLİK, HIZ",
+                      yol("M60 220 Q200 150 340 220", "l") + yol("M60 220 Q200 200 340 220", "k")
+                      + ok(200, 150, 200, 196) + t(220, 130, "5–6 cm", "start")
+                      + t(470, 170, "saniyede", "middle", "ts") + t(470, 210, "~2 bası", "middle", "tb"),
+                      "Göğüs 5–6 cm iner; saniyede yaklaşık 2 bası")
+    c["nasil-basilir-5"] = svg("BASI 5 · BIRAK",
+                      yol("M60 220 Q200 150 340 220", "l") + ok(200, 230, 200, 170)
+                      + t(470, 150, "göğüs tamamen", "middle", "ts") + t(470, 174, "yukarı çıksın", "middle", "ts")
+                      + t(470, 230, "yaslanma", "middle"),
+                      "Her basıdan sonra göğüs tamamen yukarı çıkar; üstüne yaslanılmaz")
+    c["nasil-nefes-verilir-1"] = svg("NEFES 1 · HAVA YOLU",
+                      zemin(Z) + bas_profil(250, Z, 1.4) + el(150, 120, .6) + ok(330, 200, 330, 150, "ls")
+                      + t(470, 120, "alından bastır,", "middle", "ts") + t(470, 144, "çeneyi kaldır", "middle", "ts"),
+                      "Bir el alında, iki parmak çenede; baş geriye")
+    c["nasil-nefes-verilir-2"] = svg("NEFES 2 · AĞZA BAK",
+                      zemin(Z) + bas_profil(250, Z, 1.4, geri=False) + buyutec(340, 120, 40)
+                      + t(470, 230, "görünen bir şey", "middle", "ts") + t(470, 254, "varsa çıkar", "middle", "ts"),
+                      "Ağza bakılır, görünen cisim çıkarılır")
+    c["nasil-nefes-verilir-3"] = svg("NEFES 3 · BURNU KAPAT",
+                      zemin(Z) + bas_profil(250, Z, 1.4, geri=False) + yol("M300 120 l20 -24 M330 128 l20 -18", "l")
+                      + daire(312, 124, 14, "k")
+                      + t(470, 210, "baş ve işaret", "middle", "ts") + t(470, 234, "parmağıyla sık", "middle", "ts"),
+                      "Burun baş ve işaret parmağıyla kapatılır")
+    c["nasil-nefes-verilir-4"] = svg("NEFES 4 · ÜFLE",
+                      zemin(Z) + bas_profil(200, Z, 1.2, geri=False) + egri_ok("M330 60 Q300 70 270 96", "l")
+                      + ok(420, 270, 420, 220, "ls") + t(430, 200, "göğüs kalksın", "start", "ts")
+                      + t(470, 110, "1 saniye", "middle") + t(470, 140, "fazla üfleme", "middle", "ts"),
+                      "Göğsü kalkacak kadar 1 saniyede üflenir")
+    c["nasil-nefes-verilir-5"] = svg("NEFES 5 · İKİNCİ NEFES",
+                      t(150, 180, "2.", "middle", "tb") + t(150, 220, "nefes", "middle", "ts") + ok(210, 170, 300, 170)
+                      + t(380, 180, "bas", "middle", "tb") + t(300, 290, "göğüs kalkmıyorsa beklemeden basmaya dön", "middle", "ts"),
+                      "İkinci nefesten sonra basmaya dönülür")
+    c["sok-cihazi-oed-gelince-1"] = svg("OED 1 · AÇ",
+                      oed(120, 250, 1.4) + "".join(yol(f"M{350 + i * 20} {130 - i * 6} q{14 + i * 4} {40 + i * 6} 0 {80 + i * 12}", "ls") for i in range(3))
+                      + t(500, 160, "sesli", "middle", "ts") + t(500, 184, "komutlara uy", "middle", "ts"),
+                      "Şok cihazı açılır, sesli komutlara uyulur")
+    c["sok-cihazi-oed-gelince-2"] = svg("OED 2 · PEDLER",
+                      gogus_ust(220, 190, 1.0) + ped_yap(170, 120, aci=-10) + ped_yap(280, 240, aci=-60)
+                      + t(450, 150, "çıplak, kuru göğüs", "middle", "ts") + t(450, 180, "resimdeki yerlere", "middle", "ts")
+                      + t(450, 230, "birbirine değmesin", "middle", "ts"),
+                      "Pedler çıplak ve kuru göğse resimdeki yerlere yapıştırılır")
+    c["sok-cihazi-oed-gelince-3"] = svg("OED 3 · DOKUNMA",
+                      zemin(Z) + yatan_govde(70, Z, 1.0) + ped_yap(160, Z - 60, 30, 20) + oed(400, Z, .8)
+                      + cizgi(160, Z - 60, 400, Z - 40, "ls") + el(330, 160, .7) + yasak(345, 120, 46)
+                      + t(300, 60, "kimse dokunmasın!", "middle"),
+                      "Cihaz incelerken ve şok verirken kimse dokunmaz")
+    c["sok-cihazi-oed-gelince-4"] = svg("OED 4 · DEVAM ET",
+                      sahne() + ped_yap(150, Z - 64, 30, 20) + t(470, 120, "şoktan sonra", "middle", "ts")
+                      + t(470, 144, "hemen bas", "middle") + t(470, 190, "cihaz ne derse", "middle", "ts") + t(470, 214, "onu yap", "middle", "ts"),
+                      "Şoktan sonra hemen basmaya dönülür")
+    c["kendine-gelirse"] = svg("KENDİNE GELİRSE",
+                      zemin(Z) + daire(140, Z - 34, 24, "l f") + yol(f"M160 {Z - 20} L330 {Z - 30} L360 {Z - 4} M250 {Z - 26} L250 {Z - 70} L290 {Z - 60}", "l")
+                      + yol(f"M330 {Z - 30} L420 {Z - 50} L430 {Z - 4}", "l") + tik(500, 140)
+                      + t(300, 120, "yan yatır, başında kal", "middle", "ts") + t(300, 150, "pedleri çıkarma", "middle", "ts"),
+                      "Kendine gelen kişi yan yatırılır, pedler çıkarılmaz")
+    return c
+
+
+def bebek(x, y, s=1.0):
+    """sırtüstü yatan bebek, yandan; baş solda, (x,y) zemin. göğüs: (x + 58*s, y - 34*s)"""
+    P = lambda dx, dy: f"{x + dx * s:.1f} {y - dy * s:.1f}"
+    return (daire(x, y - 22 * s, 21 * s, "l f")
+            + yol(f"M{P(20, 6)} Q{P(30, 40)} {P(70, 38)} Q{P(118, 36)} {P(124, 14)} Q{P(120, 0)} {P(70, 0)} L{P(26, 0)} Z", "l f")
+            + yol(f"M{P(118, 22)} q20 -10 34 6 M{P(116, 10)} q22 -2 36 14", "l"))
+
+
+def iki_parmak(x, y, s=1.0):
+    """yukarıdan inen iki parmak (orta ve yüzük); (x,y) parmak uçları"""
+    return (kutu(x - 14 * s, y - 70 * s, 12 * s, 70 * s, 6) + kutu(x + 2 * s, y - 66 * s, 12 * s, 66 * s, 6)
+            + kutu(x - 24 * s, y - 120 * s, 48 * s, 52 * s, 14))
+
+
+def tek_el_basan(hx, hy, zy, s=1.0):
+    """tek elle bası yapan diz çökmüş kişi; öbür el çocuğun alnında (çizilmez)"""
+    return basan(hx, hy, zy, s)
+
+
+def cpr_cocuk_bebek():
+    c = {}
+    Z = 300
+    cocuk_sahne = lambda: zemin(Z) + basan(150, Z - 36, Z, .85) + yatan_govde(90, Z, .66) + kutu(136, Z - 44, 28, 10, 4, "l f")
+    bebek_sahne = lambda: zemin(Z) + bebek(120, Z, 1.6) + iki_parmak(214, Z - 56, .9)
+    c["uyari"] = svg("UYARI · ÇOCUK, BEBEK",
+                     cocuk_sahne() + t(470, 100, "önce 2 nefes", "middle") + t(470, 136, "sonra 30 bası", "middle")
+                     + t(470, 190, "iri çocukta:", "middle", "ts") + t(470, 214, "yetişkin kartı", "middle", "ts"),
+                     "Cevap vermeyen çocuğa önce 2 nefes, sonra 30 bası")
+    c["adim-1"] = svg("ADIM 1 · GÜVENLİĞE BAK",
+                      kisi(140, 300, 1.1) + buyutec(300, 150, 56)
+                      + t(470, 140, "sen ve çocuk", "middle", "ts") + t(470, 164, "güvende mi?", "middle", "ts"),
+                      "Yaklaşmadan önce tehlike olup olmadığına bakılır")
+    c["adim-2"] = svg("ADIM 2 · UYANDIRMAYI DENE",
+                      zemin(Z) + yatan_govde(40, Z, .66) + el(130, Z - 50, .5) + t(130, 120, "çocuk: dokun, seslen", "middle", "ts")
+                      + bebek(360, Z, 1.2) + el(470, 190, .5) + el(510, 190, .5, ayna=True)
+                      + "".join(yol(f"M{490 + dx} 110 l{dx / 4} -16", "ls") for dx in (-20, 0, 20))
+                      + t(470, 80, "bebek: alkışla", "middle", "ts"),
+                      "Çocuğa dokunup seslenilir, bebekte alkışlanır")
+    c["adim-3"] = svg("ADIM 3 · YARDIM ÇAĞIR",
+                      kisi(120, 300, 1.0, "yukari") + t(120, 120, "yardım edin!", "middle", "ts")
+                      + telefon(320, 290, 1.1, "112") + oed(420, 280, .9) + t(487, 316, "varsa getirsin", "middle", "ts"),
+                      "Yüksek sesle yardım istenir, biri 112'yi arar ve şok cihazı getirir")
+    c["adim-4"] = svg("ADIM 4 · NEFESE BAK",
+                      zemin(Z) + bas_profil(150, Z, 1.0) + "".join(yol(f"M{215 + i * 16} {170 - i * 4} q12 20 0 40", "ls") for i in range(3))
+                      + saat(460, 130, 44, (0, -.6), (.5, -.2)) + t(460, 210, "10 saniye", "middle")
+                      + t(460, 250, "görünen cismi çıkar", "middle", "ts"),
+                      "Sert yere yatırılır, ağza bakılır, baş geri çene yukarı, 10 saniye nefese bakılır")
+    c["adim-5"] = svg("ADIM 5 · 2 NEFES",
+                      t(200, 200, "2", "middle", "tb").replace('class="tb"', 'class="tb" style="font-size:120px"')
+                      + t(200, 250, "nefes", "middle", "ts")
+                      + t(430, 150, "göğüs kalkacak kadar", "middle", "ts") + t(430, 180, "her biri 1 saniye", "middle", "ts"),
+                      "Göğsü kalkacak kadar 2 nefes verilir")
+    c["adim-6"] = svg("ADIM 6 · 30 BASI",
+                      cocuk_sahne() + ok(108, Z - 100, 108, Z - 52, "ls") + t(100, Z - 110, "göğsün 1/3'ü", "end", "ts")
+                      + t(470, 140, "dakikada", "middle", "ts") + t(470, 176, "100–120", "middle", "tb"),
+                      "Göğüs kemiğinin alt yarısına, göğsün üçte biri kadar, dakikada 100–120 bası")
+    c["adim-7"] = svg("ADIM 7 · 30'A 2 SÜRDÜR",
+                      t(150, 170, "30 + 2", "middle", "tb") + egri_ok("M240 160 q60 -60 120 0", "l")
+                      + t(450, 170, "× 5 tur", "middle", "tb")
+                      + t(300, 260, "yalnızsan 5 turdan sonra", "middle", "ts") + t(300, 286, "112'yi kendin ara", "middle", "ts"),
+                      "30 bası ve 2 nefes sürdürülür; yalnızsan 5 turdan sonra 112 aranır")
+    c["cocukta-1-8-yas-1"] = svg("ÇOCUK 1 · NEFES",
+                      zemin(Z) + bas_profil(230, Z, 1.1, geri=False) + daire(292, Z - 154, 12, "k") + egri_ok("M380 70 Q340 80 300 116", "l")
+                      + t(470, 210, "burnunu kapat,", "middle", "ts") + t(470, 234, "ağzını kapatıp üfle", "middle", "ts"),
+                      "Çocukta burun kapatılır, ağız ağızla kapatılıp üflenir")
+    c["cocukta-1-8-yas-2"] = svg("ÇOCUK 2 · TEK EL",
+                      cocuk_sahne() + t(470, 130, "tek elin topuğu", "middle", "ts") + t(470, 154, "parmaklar göğse değmesin", "middle", "ts")
+                      + t(470, 210, "iri çocukta iki el", "middle", "ts"),
+                      "Çocukta tek elin topuğuyla bası; iri çocukta iki el")
+    c["cocukta-1-8-yas-3"] = svg("ÇOCUK 3 · DERİNLİK",
+                      yol("M60 220 Q200 160 340 220", "l") + yol("M60 220 Q200 208 340 220", "k")
+                      + ok(200, 160, 200, 204) + t(220, 140, "~5 cm", "start", "tb"),
+                      "Çocukta yaklaşık 5 cm derinlik")
+    c["bebekte-1-yasindan-kucuk-1"] = svg("BEBEK 1 · BAŞ",
+                      zemin(Z) + bas_profil(230, Z, .9, geri=False) + egri_ok("M150 140 q-14 -10 -10 -30", "ls")
+                      + t(450, 140, "hafifçe geri", "middle") + t(450, 176, "çok itme", "middle", "ts"),
+                      "Bebekte baş yalnızca hafifçe geri itilir")
+    c["bebekte-1-yasindan-kucuk-2"] = svg("BEBEK 2 · AĞIZ VE BURUN",
+                      zemin(Z) + bas_profil(230, Z, .9, geri=False) + f'<ellipse cx="270" cy="{Z - 118}" rx="34" ry="26" class="k"/>'
+                      + egri_ok("M370 80 Q330 90 290 110", "l")
+                      + t(450, 200, "ağız ve burun birlikte,", "middle", "ts") + t(450, 224, "hafifçe üfle", "middle", "ts"),
+                      "Bebekte ağız ve burun birlikte kapatılıp hafifçe üflenir")
+    c["bebekte-1-yasindan-kucuk-3"] = svg("BEBEK 3 · YER",
+                      gogus_ust(220, 190, .8) + daire(180, 160, 6, "l f") + daire(260, 160, 6, "l f")
+                      + f'<path d="M170 160 H270" style="stroke:#ffd27a;stroke-width:2;stroke-dasharray:6 5"/>'
+                      + f'<ellipse cx="220" cy="176" rx="16" ry="12" fill="#ffd27a" fill-opacity=".85"/>'
+                      + t(440, 160, "meme başları hattının", "middle", "ts") + t(440, 184, "ortası", "middle", "ts"),
+                      "Bebekte bası yeri meme başlarını birleştiren çizginin ortası")
+    c["bebekte-1-yasindan-kucuk-4"] = svg("BEBEK 4 · İKİ PARMAK",
+                      bebek_sahne() + t(470, 130, "orta ve yüzük", "middle", "ts") + t(470, 154, "parmağıyla", "middle", "ts")
+                      + t(470, 210, "~4 cm", "middle", "tb"),
+                      "Bebekte orta ve yüzük parmağıyla yaklaşık 4 cm bası")
+    c["sok-cihazi-oed-gelince-1"] = svg("OED 1 · AÇ",
+                      oed(120, 250, 1.4) + "".join(yol(f"M{350 + i * 20} {130 - i * 6} q{14 + i * 4} {40 + i * 6} 0 {80 + i * 12}", "ls") for i in range(3))
+                      + t(500, 160, "sesli", "middle", "ts") + t(500, 184, "komutlara uy", "middle", "ts"),
+                      "Şok cihazı açılır, sesli komutlara uyulur")
+    c["sok-cihazi-oed-gelince-2"] = svg("OED 2 · PED SEÇ",
+                      ped_yap(120, 140, 90, 64) + t(120, 220, "8 yaş üstü:", "middle", "ts") + t(120, 244, "yetişkin pedi", "middle", "ts")
+                      + ped_yap(360, 140, 60, 44) + t(360, 220, "8 yaş altı, bebek:", "middle", "ts") + t(360, 244, "çocuk pedi", "middle", "ts")
+                      + t(300, 300, "çocuk pedi yoksa yetişkin pedi", "middle", "ts"),
+                      "8 yaş üstünde yetişkin, altında çocuk pedi; çocuk pedi yoksa yetişkin pedi")
+    c["sok-cihazi-oed-gelince-3"] = svg("OED 3 · ÖN VE ARKA",
+                      zemin(Z) + yatan_govde(120, Z, .9) + ped_yap(200, Z - 54, 40, 16) + ped_yap(200, Z - 2, 40, 10)
+                      + etiket(200, Z - 54, 300, 120, "göğsün önü") + etiket(200, Z - 2, 300, 200, "sırt, kürek kemikleri arası"),
+                      "Pedler değecekse biri göğsün önüne, öbürü sırta yapıştırılır")
+    c["sok-cihazi-oed-gelince-4"] = svg("OED 4 · DOKUNMA",
+                      zemin(Z) + yatan_govde(70, Z, .8) + oed(400, Z, .8) + el(330, 160, .7) + yasak(345, 120, 46)
+                      + t(300, 60, "kimse dokunmasın, sonra bas", "middle"),
+                      "Cihaz incelerken ve şok verirken kimse dokunmaz, sonra bası sürer")
+    c["kendine-gelirse"] = svg("KENDİNE GELİRSE",
+                      zemin(Z) + daire(140, Z - 30, 20, "l f") + yol(f"M156 {Z - 18} L290 {Z - 26} L316 {Z - 4} M220 {Z - 22} L220 {Z - 60} L254 {Z - 52}", "l")
+                      + yol(f"M290 {Z - 26} L370 {Z - 42} L380 {Z - 4}", "l") + tik(500, 140)
+                      + t(300, 120, "yan yatır, başında kal", "middle", "ts") + t(300, 150, "nefesini izle", "middle", "ts"),
+                      "Kendine gelen çocuk yan yatırılır, nefesi izlenir")
+    return c
+
+
+def ayakta_kisi(x, y, s=1.0, egim=0):
+    """ayakta kişi, yandan (yüz sağa); (x,y) ayakların ortası zeminde. egim: omuzların öne kayması (px).
+    döner: (svg, omuz, kalca, bas)"""
+    kalca = (x, y - 100 * s)
+    omuz = (x + egim * s, y - 178 * s)
+    dx, dy = omuz[0] - kalca[0], omuz[1] - kalca[1]
+    u = (dx * dx + dy * dy) ** .5
+    bas = (omuz[0] + dx / u * 26 * s, omuz[1] + dy / u * 26 * s)
+    g = (yol(f"M{x - 16 * s} {y} L{kalca[0]} {kalca[1]} L{x + 16 * s} {y}")
+         + cizgi(kalca[0], kalca[1], omuz[0], omuz[1]) + daire(bas[0], bas[1], 16 * s, "l f"))
+    return g, omuz, kalca, bas
+
+
+def bogaz_eller(omuz, bas, s=1.0):
+    """iki el boğazda (boğulma işareti)"""
+    bx, by = bas[0] + 4 * s, bas[1] + 20 * s
+    return (yol(f"M{omuz[0]} {omuz[1] + 6 * s} L{omuz[0] + 22 * s} {omuz[1] + 30 * s} L{bx} {by}")
+            + daire(bx, by, 6 * s, "l f"))
+
+
+def yumruk(x, y, r=9):
+    return daire(x, y, r, "l f") + cizgi(x - r * .6, y - 2, x + r * .4, y - 2, "ls")
+
+
+def hy_kol(*noktalar):
+    return yol("M" + " L".join(f"{a:.1f} {b:.1f}" for a, b in noktalar))
+
+
+def sirt_vurusu_sahne(Z=300):
+    """öne eğik boğulan (sağda) ve yanında, eliyle sırtına vuran kurtarıcı (solda)"""
+    v, vo, vk, vb = ayakta_kisi(340, Z, 1.0, egim=80)
+    r, ro, rk, rb = ayakta_kisi(250, Z, 1.0, egim=8)
+    sirt = (vo[0] - (vo[0] - vk[0]) * .3, vo[1] - (vo[1] - vk[1]) * .3 - 9)  # kürek kemikleri arası, sırtın üstü
+    g = r + v + bogaz_eller(vo, vb)
+    g += hy_kol(ro, (ro[0] + 50, ro[1] + 56), (vo[0] + 10, vo[1] + 34))       # göğsü destekleyen kol
+    g += hy_kol(ro, (ro[0] + 40, ro[1] - 30), (sirt[0] - 4, sirt[1] - 8))     # vuran kol
+    g += kutu(sirt[0] - 16, sirt[1] - 8, 30, 12, 5, "l f")
+    g += egri_ok(f"M{sirt[0] - 10} {sirt[1] - 70} q24 10 16 46", "ls")
+    return g, sirt
+
+
+def karin_basisi_sahne(Z=300):
+    """hafif öne eğik boğulan (sağda), arkasından kollarıyla saran kurtarıcı"""
+    v, vo, vk, vb = ayakta_kisi(330, Z, 1.0, egim=22)
+    r, ro, rk, rb = ayakta_kisi(282, Z, 1.0, egim=10)
+    yx, yy = vk[0] + 24, vk[1] - 30                                           # yumruk: göbekle göğüs kemiği arası
+    g = r + v + bogaz_eller(vo, vb)
+    g += hy_kol(ro, (ro[0] + 12, ro[1] + 52), (yx - 6, yy + 2))
+    g += yumruk(yx, yy)
+    return g, (yx, yy)
+
+
+def kol_bebek_yuzustu(Z=300):
+    """kurtarıcının kolunda yüzüstü bebek, baş sağda ve aşağıda"""
+    g = yol("M120 250 L400 274", "l")                                         # ön kol
+    g += yol("M120 262 L400 286", "ls")
+    g += yol("M396 266 q22 -6 26 -30 M404 278 q26 -4 30 -26", "ls")           # çeneyi tutan parmaklar
+    g += yol("M170 236 Q180 206 240 204 Q320 206 340 232 Q300 248 240 246 Q190 248 170 236 Z", "l f")  # gövde
+    g += yol("M180 238 q-30 0 -46 -16 M186 230 q-34 -10 -44 -30", "l")       # bacaklar
+    g += daire(372, 246, 26, "l f")
+    return g
+
+
+def kol_bebek_sirtustu(Z=300):
+    """kurtarıcının kolunda sırtüstü bebek, baş solda ve aşağıda"""
+    g = yol("M160 290 L460 262", "l") + yol("M160 302 L460 274", "ls")
+    g += f'<g transform="rotate(-6 300 270)">{bebek(170, 276, 1.5)}</g>'
+    return g
+
+
+def sandalye(x, y, s=1.0):
+    """yandan sandalye; (x,y) arka ayak zeminde, sırt sola"""
+    P = lambda dx, dy: f"{x + dx * s:.1f} {y - dy * s:.1f}"
+    return yol(f"M{P(0, 0)} L{P(0, 150)} M{P(0, 70)} L{P(80, 70)} L{P(80, 0)}", "l")
+
+
+def hava_yolu_tikanmasi():
+    c = {}
+    Z = 300
+    c["uyari"] = svg("UYARI · BOĞULMA",
+                      cizgi(W / 2, 30, W / 2, H - 50, "k")
+                      + ayakta_kisi(140, 280, .9)[0] + "".join(yol(f"M{180 + i * 14} {130 - i * 6} q10 16 0 32", "ls") for i in range(3))
+                      + tik(150, 48) + t(150, 318, "öksürüyor: dokunma", "middle", "ts")
+                      + (lambda k: k[0] + bogaz_eller(k[1], k[3], .9))(ayakta_kisi(430, 280, .9))
+                      + carpi(450, 48, 16) + t(450, 318, "nefes yok: sırt + karın", "middle", "ts"),
+                      "Öksürebilen kişiye dokunulmaz; nefes alamayana sırt vuruşu ve karın basısı yapılır")
+    c["adim-1"] = svg("ADIM 1 · SOR",
+                      zemin(Z) + (lambda k: k[0] + bogaz_eller(k[1], k[3]))(ayakta_kisi(330, Z, 1.0, egim=10))
+                      + kisi(150, Z, 1.15, "yan")
+                      + kutu(60, 34, 230, 46, 14) + t(175, 64, "Boğuluyor musun?", "middle", "ts")
+                      + t(470, 100, "öksürüyorsa", "middle", "ts") + t(470, 124, "öksürmeye devam", "middle", "ts"),
+                      "Boğuluyor musun diye sorulur; öksürebiliyorsa öksürmeye devam eder")
+    sv, sirt = sirt_vurusu_sahne(Z)
+    c["adim-2"] = svg("ADIM 2 · 5 SIRT VURUŞU",
+                      zemin(Z) + sv + t(522, 90, "5 ×", "middle", "tb")
+                      + t(522, 130, "elin topuğuyla", "middle", "ts") + t(522, 154, "kürek kemikleri", "middle", "ts")
+                      + t(522, 178, "arasına", "middle", "ts"),
+                      "Öne eğilen kişinin kürek kemikleri arasına elin topuğuyla 5 kez vurulur")
+    kb, yu = karin_basisi_sahne(Z)
+    c["adim-3"] = svg("ADIM 3 · 5 KARIN BASISI",
+                      zemin(Z) + kb + egri_ok(f"M{yu[0] + 50} {yu[1] + 18} Q{yu[0] + 30} {yu[1] + 10} {yu[0] + 16} {yu[1] - 14}", "l")
+                      + t(500, 90, "5 ×", "middle", "tb") + t(500, 130, "içeri ve yukarı", "middle", "ts")
+                      + t(130, 120, "yumruk: göbek ile", "middle", "ts") + t(130, 144, "göğüs kemiği arası", "middle", "ts"),
+                      "Arkadan sarılıp yumruk göbekle göğüs kemiği arasına konur, içeri ve yukarı 5 kez çekilir")
+    c["adim-4"] = svg("ADIM 4 · 112",
+                      telefon(200, 280, 1.4, "112") + t(420, 150, "çıkmadıysa", "middle", "ts") + t(420, 180, "112'yi ara", "middle")
+                      + t(420, 214, "ya da arat", "middle", "ts"),
+                      "Cisim çıkmadıysa 112 aranır ya da aratılır")
+    c["adim-5"] = svg("ADIM 5 · SIRAYLA SÜRDÜR",
+                      t(150, 170, "5 sırt", "middle", "tb") + t(450, 170, "5 karın", "middle", "tb")
+                      + egri_ok("M240 140 Q300 90 360 140", "l") + egri_ok("M360 196 Q300 246 240 196", "l")
+                      + t(300, 300, "çıkana ya da bayılana kadar", "middle", "ts"),
+                      "Cisim çıkana ya da kişi bayılana kadar 5 sırt vuruşu ve 5 karın basısı sırayla sürer")
+    c["adim-6"] = svg("ADIM 6 · BAYILIRSA",
+                      zemin(Z) + basan(210, Z - 50, Z, 1.0) + yatan_govde(120, Z, .9) + kutu(194, Z - 60, 32, 12, 4, "l f")
+                      + t(470, 110, "sert yere yatır", "middle", "ts") + t(470, 146, "kalp masajı", "middle")
+                      + t(470, 176, "kartına geç", "middle", "ts"),
+                      "Bayılan kişi sert yere yatırılır, kalp masajına başlanır")
+    c["adim-7"] = svg("ADIM 7 · DOKTORA GÖRÜNSÜN",
+                      zemin(Z) + kisi(150, Z, 1.2) + tik(150, 60)
+                      + kutu(340, 110, 160, 190, 8) + kutu(400, 230, 40, 70, 2) + cizgi(420, 140, 420, 196, "y") + cizgi(392, 168, 448, 168, "y")
+                      + t(300, 330, "karın basısı iç organları incitebilir", "middle", "ts"),
+                      "Cisim çıksa bile karın basısı yapılan kişi doktora görünür")
+    c["bebekte-1-yasindan-kucuk-1"] = svg("BEBEK 1 · TERS YATIR",
+                      kol_bebek_yuzustu(Z) + ok(470, 170, 470, 250, "ls") + t(470, 150, "baş aşağıda", "middle", "ts")
+                      + t(200, 120, "çeneyi parmaklarınla tut", "middle", "ts"),
+                      "Bebek ön kolun üstüne yüzüstü yatırılır, çenesi tutulur, başı gövdesinden aşağıda")
+    c["bebekte-1-yasindan-kucuk-2"] = svg("BEBEK 2 · 5 SIRT VURUŞU",
+                      kol_bebek_yuzustu(Z) + bastiran_el(270, 196, .7) + egri_ok("M200 70 q40 0 56 40", "ls")
+                      + t(500, 110, "5 ×", "middle", "tb") + t(500, 150, "avucun alt kısmıyla", "middle", "ts"),
+                      "Avucun alt kısmıyla kürek kemiklerinin arasına 5 kez vurulur")
+    c["bebekte-1-yasindan-kucuk-3"] = svg("BEBEK 3 · ÇEVİR, BAK",
+                      kol_bebek_sirtustu(Z) + egri_ok("M300 120 Q360 60 420 120", "l") + egri_ok("M420 120 Q360 180 300 120", "ls")
+                      + t(110, 100, "ağzına bak", "middle", "ts") + t(110, 124, "görüneni çıkar", "middle", "ts"),
+                      "Bebek öbür kola sırtüstü çevrilir, ağzına bakılır, görünen cisim çıkarılır")
+    c["bebekte-1-yasindan-kucuk-4"] = svg("BEBEK 4 · 5 GÖĞÜS BASISI",
+                      kol_bebek_sirtustu(Z) + iki_parmak(262, 226, .8)
+                      + t(500, 110, "5 ×", "middle", "tb") + t(500, 150, "iki parmakla", "middle", "ts")
+                      + t(500, 174, "göğüs kemiğinin", "middle", "ts") + t(500, 198, "alt kısmı", "middle", "ts"),
+                      "Başı aşağıda kalan bebeğin göğüs kemiğinin alt kısmına iki parmakla 5 kez basılır")
+    c["bebekte-1-yasindan-kucuk-5"] = svg("BEBEK 5 · SÜRDÜR",
+                      t(150, 150, "5 sırt", "middle", "tb") + t(450, 150, "5 göğüs", "middle", "tb")
+                      + egri_ok("M240 120 Q300 70 360 120", "l") + egri_ok("M360 176 Q300 226 240 176", "l")
+                      + t(300, 280, "112'yi arat", "middle", "ts") + t(300, 308, "bayılırsa: bebek kalp masajı", "middle", "ts"),
+                      "Cisim çıkana kadar 5 sırt vuruşu ve 5 göğüs basısı; 112 aratılır, bayılırsa kalp masajı")
+    ki, ko, kk, kbs = ayakta_kisi(300, Z, 1.0, egim=78)
+    c["kendine"] = svg("KENDİNE",
+                      zemin(Z) + sandalye(360, Z, 1.0) + ki + hy_kol(ko, (ko[0] + 20, ko[1] + 50), (400, Z - 150))
+                      + egri_ok("M270 100 q60 0 82 40", "ls")
+                      + t(140, 80, "yumrukla bastır ya da", "middle", "ts") + t(140, 104, "sandalye sırtına", "middle", "ts")
+                      + t(140, 128, "karnınla yüklen", "middle", "ts"),
+                      "Kendine karın basısı yapılır ya da karın sandalye sırtına bastırılır")
+    ci, co, ck, cb = ayakta_kisi(110, Z, .62, egim=10)
+    yi, yo, yk, yb = ayakta_kisi(440, Z, 1.0, egim=12)
+    c["baskasina"] = svg("BAŞKASINA",
+                      cizgi(W / 2, 30, W / 2, H - 50, "k") + zemin(Z, 20, 280) + zemin(Z, 320, 580)
+                      + ci + yol(f"M60 {Z} L80 {Z} L72 {Z - 60} L40 {Z - 70} M40 {Z - 70} L60 {Z - 140} L120 {Z - 80}") + daire(64, Z - 164, 15, "l f")
+                      + t(150, 60, "çocukta diz çök", "middle", "ts")
+                      + ayakta_kisi(392, Z, 1.0, egim=10)[0] + yi
+                      + yol(f"M{yk[0]} {yk[1]} Q{yk[0] + 80} {yk[1] - 40} {yo[0] + 6} {yo[1] + 40}", "l")
+                      + hy_kol((402, Z - 172), (430, Z - 140), (yo[0] + 22, yo[1] + 22)) + yumruk(yo[0] + 24, yo[1] + 22)
+                      + t(450, 60, "hamile: göğüs basısı", "middle", "ts"),
+                      "Çocukta arkasında diz çökülür; hamile ya da çok kilolu kişide göğüs basısı yapılır")
+    return c
+
+
+YANIK_R = "#ff8a5c"
+
+
+def yanik_iz(x, y, s=1.0, kabarcik=True):
+    """kızarık yanık alanı ve su toplamış kabarcıklar; (x,y) orta"""
+    g = f'<ellipse cx="{x}" cy="{y}" rx="{30 * s}" ry="{12 * s}" fill="{YANIK_R}" fill-opacity=".55" stroke="{YANIK_R}" stroke-width="2"/>'
+    if kabarcik:
+        g += "".join(f'<circle cx="{x + dx * s}" cy="{y + dy * s}" r="{4 * s}" fill="#e9f3ff" fill-opacity=".7"/>' for dx, dy in ((-12, -2), (4, 3), (16, -3)))
+    return g
+
+
+def krem_tup(x, y, s=1.0):
+    """krem ya da diş macunu tüpü, yatay; (x,y) sol orta"""
+    return (yol(f"M{x} {y - 22 * s} L{x + 110 * s} {y - 14 * s} L{x + 110 * s} {y + 14 * s} L{x} {y + 22 * s} Z", "l f")
+            + kutu(x + 110 * s, y - 10 * s, 24 * s, 20 * s, 3) + cizgi(x + 10 * s, y - 22 * s, x + 10 * s, y + 22 * s, "ls"))
+
+
+def buz(x, y, s=1.0):
+    """iki buz küpü"""
+    return (f'<rect x="{x}" y="{y}" width="{40 * s}" height="{40 * s}" rx="6" class="ls" fill="#7fd3ff" fill-opacity=".25" transform="rotate(-12 {x} {y})"/>'
+            + f'<rect x="{x + 36 * s}" y="{y + 10 * s}" width="{40 * s}" height="{40 * s}" rx="6" class="ls" fill="#7fd3ff" fill-opacity=".25" transform="rotate(10 {x + 36 * s} {y + 10 * s})"/>')
+
+
+def film(x, y, w, h):
+    """yanığın üstüne serilmiş şeffaf streç film ya da bez"""
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="#e9f3ff" fill-opacity=".2" stroke="#e9f3ff" stroke-width="2" stroke-dasharray="6 5"/>'
+
+
+def ortu(x, y, w, h):
+    """battaniye: dalgalı kenarlı örtü"""
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="#9cc9ff" fill-opacity=".28" stroke="#9cc9ff" stroke-width="2.5"/>'
+            + "".join(cizgi(x + i, y + 8, x + i, y + h - 8, "ls") for i in range(24, int(w) - 10, 34)))
+
+
+def tisort(x, y, s=1.0):
+    """tişört; (x,y) yaka ortası"""
+    P = lambda dx, dy: f"{x + dx * s:.1f} {y + dy * s:.1f}"
+    return yol(f"M{P(-20, 0)} L{P(-60, 14)} L{P(-86, 52)} L{P(-60, 66)} L{P(-48, 48)} L{P(-48, 140)} L{P(48, 140)} L{P(48, 48)} "
+               f"L{P(60, 66)} L{P(86, 52)} L{P(60, 14)} L{P(20, 0)} Q{P(0, 18)} {P(-20, 0)} Z", "l f")
+
+
+def yuzuklu_el(x, y, s=1.0):
+    """yüzüklü el; (x,y) bilek"""
+    return el(x, y, s) + f'<rect x="{x - 12 * s:.1f}" y="{y - 64 * s:.1f}" width="{20 * s:.1f}" height="{8 * s:.1f}" rx="3" fill="{SARI_D}"/>'
+
+
+def su_kol(Z=260, mx=250, my=100, s=1.0):
+    """musluk altında yanık kol"""
+    return kol(40, Z, s) + yanik_iz(334, Z - 26, 1.0) + musluk(mx, my, 1.0)
+
+
+def yanik():
+    c = {}
+    Z = 290
+    c["uyari"] = svg("UYARI · YANIK",
+                      cizgi(W / 2 + 60, 30, W / 2 + 60, H - 50, "k")
+                      + kol(-60, 270, .9) + yanik_iz(220, 248) + musluk(150, 110) + tik(60, 60)
+                      + t(150, 316, "20 dakika serin su", "middle", "ts")
+                      + krem_tup(400, 120, .9) + buz(430, 200, .9) + yasak(470, 180, 92)
+                      + t(480, 316, "buz, krem, macun yok", "middle", "ts"),
+                      "Yanık en az 20 dakika serin akan suyla soğutulur; buz, krem, diş macunu sürülmez")
+    c["adim-1"] = svg("ADIM 1 · ALEVİ SÖNDÜR",
+                      zemin(Z) + yatan(110, Z, 1.9) + ortu(150, Z - 64, 240, 60) + alev(470, Z, .8)
+                      + egri_ok("M200 110 Q270 60 340 110", "l") + egri_ok("M340 150 Q270 190 200 150", "ls")
+                      + t(470, 80, "koşturma", "middle", "ts") + t(470, 104, "sar, yuvarla", "middle"),
+                      "Alev alan kişi koşturulmaz; battaniyeyle sarılıp yerde yuvarlanır")
+    k, ko, kk, kb = ayakta_kisi(170, Z, 1.0)
+    c["adim-2"] = svg("ADIM 2 · NEFESİNE BAK",
+                      zemin(Z) + k + duman(kb[0] + 26, kb[1] - 4, 2, 18, 50)
+                      + t(330, 100, "ses kısık, öksürük,", "start", "ts") + t(330, 124, "zor nefes, isli balgam", "start", "ts")
+                      + ok(380, 150, 380, 196, "ls") + telefon(360, 290, .9, "112") + t(470, 250, "hemen", "start"),
+                      "Sesi kısık, öksürüyor ya da zor nefes alıyorsa solunum yolu yanmış olabilir: hemen 112")
+    c["adim-3"] = svg("ADIM 3 · 20 DAKİKA SOĞUT",
+                      su_kol() + saat(510, 110, 42, (0, -.6), (0, 1)) + t(510, 190, "20 dk", "middle", "tb")
+                      + t(300, 320, "serin, yavaş akan su · yoksa şişe ya da ıslak havlu", "middle", "ts"),
+                      "Yanık bölge en az 20 dakika serin, yavaş akan suyun altında tutulur")
+    c["adim-4"] = svg("ADIM 4 · TAKILARI ÇIKAR",
+                      yuzuklu_el(140, 290, 1.6) + ok(200, 160, 300, 120, "ls")
+                      + f'<rect x="320" y="104" width="30" height="12" rx="4" fill="{SARI_D}"/>' + saat(420, 110, 26) + yol("M396 110 h-20 M444 110 h20", "l")
+                      + t(430, 200, "şişmeden çıkar", "middle") + t(430, 236, "yapışan giysiyi çekme,", "middle", "ts")
+                      + t(430, 260, "çevresinden kes", "middle", "ts"),
+                      "Yüzük, saat ve yapışmamış giysiler şişme başlamadan çıkarılır")
+    c["adim-5"] = svg("ADIM 5 · GEVŞEK ÖRT",
+                      kol(40, 250) + yanik_iz(334, 224, 1.0) + film(270, 186, 140, 76)
+                      + t(340, 120, "temiz bez ya da streç film", "middle", "ts") + t(340, 300, "sıkı sarma, üstüne ser", "middle", "ts"),
+                      "Soğutulan yanık temiz bezle ya da streç filmle gevşekçe örtülür")
+    c["adim-6"] = svg("ADIM 6 · ÜŞÜTME",
+                      zemin(Z) + yatan(70, Z, 2.1) + ortu(118, Z - 60, 190, 56) + yanik_iz(368, Z - 20, .6) + musluk(282, 150, 1.0)
+                      + t(180, 120, "yalnız yanık yeri", "middle", "ts") + t(180, 144, "soğut", "middle", "ts")
+                      + t(500, 200, "üstünü", "middle", "ts") + t(500, 224, "ört", "middle", "ts"),
+                      "Geniş yanıkta yalnızca yanık bölge soğutulur, kişinin üstü örtülür")
+    c["adim-7"] = svg("ADIM 7 · 112",
+                      su_kol(260, 200) + telefon(500, 260, 1.0, "112")
+                      + t(500, 100, "ararken soğutmayı", "middle", "ts") + t(500, 124, "bırakma", "middle", "ts"),
+                      "Büyük ya da derin yanıkta 112 aranır, bu sırada soğutma sürer")
+    c["kimyasal-yanikta-1"] = svg("KİMYASAL 1 · ELİNİ KORU",
+                      el(200, 280, 1.4) + f'<path d="M150 282 Q200 80 260 282 Z" fill="#e9f3ff" fill-opacity=".18" stroke="#e9f3ff" stroke-width="2" stroke-dasharray="6 5"/>'
+                      + sise(430, 290, 1.2) + t(430, 120, "!", "middle", "tb")
+                      + t(200, 320, "eldiven ya da poşet", "middle", "ts"),
+                      "Kimyasala çıplak elle dokunulmaz, eldiven ya da poşet geçirilir")
+    c["kimyasal-yanikta-2"] = svg("KİMYASAL 2 · GİYSİYİ ÇIKAR",
+                      tisort(190, 90, 1.2) + f'<ellipse cx="210" cy="200" rx="34" ry="22" fill="{YANIK_R}" fill-opacity=".5"/>'
+                      + ok(320, 170, 440, 170) + yuzuklu_el(510, 260, 1.0)
+                      + t(300, 320, "bulaşmış giysi ve takıları çıkar", "middle", "ts"),
+                      "Kimyasal bulaşmış giysiler ve takılar çıkarılır")
+    c["kimyasal-yanikta-3"] = svg("KİMYASAL 3 · BOL SUYLA YIKA",
+                      su_kol() + saat(510, 110, 42, (0, -.6), (.87, .5)) + t(510, 190, "15–20 dk", "middle", "tb")
+                      + t(300, 320, "bol, yavaş akan suyla nazikçe", "middle", "ts"),
+                      "Kimyasal değen bölge en az 15–20 dakika bol, yavaş akan suyla yıkanır")
+    c["kimyasal-yanikta-4"] = svg("KİMYASAL 4 · ÖRT, 112",
+                      kol(20, 250, .9) + yanik_iz(290, 226, .9) + film(230, 190, 130, 72) + telefon(500, 270, 1.0, "112"),
+                      "Yanığın üstü örtülür ve 112 aranır")
+    c["elektrik-yaniginda-1"] = svg("ELEKTRİK 1 · AKIMI KES",
+                      pano(170, 270, .8) + ok(40, 120, 40, 200) + t(160, 316, "şalteri indir", "middle", "ts")
+                      + cizgi(W / 2, 30, W / 2, H - 50, "k")
+                      + kopuk_kablo(350, 290, 190, 470, 286) + yol("M560 160 L470 270", "l") + kutu(552, 140, 14, 30, 3)
+                      + t(450, 316, "yoksa kuru tahta çubuk", "middle", "ts"),
+                      "Önce şalter indirilir; kesilemiyorsa kişi kuru tahta çubukla kablodan ayrılır")
+    c["elektrik-yaniginda-2"] = svg("ELEKTRİK 2 · NEFESİNE BAK",
+                      zemin(Z) + bas_profil(170, Z, 1.0) + "".join(yol(f"M{235 + i * 16} {Z - 130 - i * 4} q12 20 0 40", "ls") for i in range(3))
+                      + t(460, 120, "nefes yoksa", "middle", "ts") + t(460, 156, "kalp masajı", "middle"),
+                      "Nefes alıp almadığına bakılır; almıyorsa kalp masajına başlanır")
+    c["elektrik-yaniginda-3"] = svg("ELEKTRİK 3 · SU DÖKME",
+                      kova(170, 270, 1.1) + yasak(170, 210, 100) + zemin(Z, 330, 580) + yatan(360, Z, 1.3) + yasak(470, 240, 60)
+                      + t(170, 330, "su dökme", "middle", "ts") + t(470, 330, "kıpırdatma", "middle", "ts"),
+                      "Elektrik yanığında kişiye su dökülmez, kişi kıpırdatılmaz")
+    c["elektrik-yaniginda-4"] = svg("ELEKTRİK 4 · ÖRT, 112",
+                      kol(20, 250, .9) + yanik_iz(330, 230, .6, False) + film(290, 200, 90, 60) + telefon(500, 270, 1.0, "112")
+                      + t(220, 120, "küçük görünür,", "middle", "ts") + t(220, 144, "içeride derin olabilir", "middle", "ts"),
+                      "Elektrik yanığı temiz bezle örtülür ve 112 aranır; içeride derin olabilir")
+    c["kendine"] = svg("KENDİNE",
+                      su_kol() + yuzuklu_el(520, 300, .9) + carpi(520, 190, 14)
+                      + t(140, 80, "geç kaldıysan da soğut", "middle", "ts") + t(140, 104, "ilk 3 saat işe yarar", "middle", "ts"),
+                      "Kendi yanığını hemen akan suyla soğut, yüzüğünü çıkar; ilk 3 saat içinde soğutmak hâlâ işe yarar")
+    c["baskasina"] = svg("BAŞKASINA",
+                      zemin(Z) + bebek(120, Z, 1.6) + ortu(150, Z - 80, 150, 76) + yanik_iz(330, Z - 30, .5, False)
+                      + damlalar(306, 214) + t(460, 120, "yalnız yanık yeri", "middle", "ts") + t(460, 144, "soğut, gövdesi", "middle", "ts")
+                      + t(460, 168, "sıcak kalsın", "middle", "ts") + t(460, 230, "doktora götür", "middle"),
+                      "Bebekte yalnızca yanık bölge soğutulur, gövde sıcak tutulur, doktora götürülür")
+    return c
+
+
+TAHTA = "#c8a26a"
+
+
+def boru_uzuv(d, w=26):
+    """kalın, kenarı çizgili uzuv (kol, bacak); d: orta çizgi yolu"""
+    return (f'<path d="{d}" style="stroke:#e9f3ff;stroke-width:{w};fill:none;stroke-linecap:round;stroke-linejoin:round"/>'
+            f'<path d="{d}" style="stroke:#0f3d6e;stroke-width:{w - 7};fill:none;stroke-linecap:round;stroke-linejoin:round"/>')
+
+
+def tahta(x, y, w, h=12):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="{TAHTA}" fill-opacity=".85" stroke="{TAHTA}" stroke-width="2"/>'
+
+
+def serit(x, y1, y2):
+    """sargı şeridi, dikey"""
+    return f'<rect x="{x - 7}" y="{y1}" width="14" height="{y2 - y1}" rx="3" fill="#e9f3ff" fill-opacity=".55" class="ls"/>'
+
+
+def kemik(x, y, s=1.0, aci=-35):
+    """deriden çıkan kemik ucu"""
+    return (f'<g transform="rotate({aci} {x} {y})"><rect x="{x}" y="{y - 6 * s}" width="{40 * s}" height="{12 * s}" fill="#f4efe2" stroke="#e9f3ff" stroke-width="2"/>'
+            f'<path d="M{x + 40 * s} {y - 8 * s} l8 4 l-4 5 l6 6 l-10 1 Z" fill="#f4efe2" stroke="#e9f3ff" stroke-width="2"/></g>')
+
+
+def govde_on(cx=300, cy=80, s=1.0):
+    """önden gövde ve baş; (cx,cy) boyun"""
+    P = lambda dx, dy: f"{cx + dx * s:.1f} {cy + dy * s:.1f}"
+    return (daire(cx, cy - 30 * s, 28 * s, "l f")
+            + yol(f"M{P(-80, 30)} Q{P(0, 14)} {P(80, 30)} L{P(68, 250)} L{P(-68, 250)} Z", "l f")
+            + boru_uzuv(f"M{P(76, 40)} L{P(92, 150)} L{P(96, 230)}", 26))       # sağlam kol (izleyenin sağı)
+
+
+def bukuk_kol(cx=300, cy=80, s=1.0):
+    """yaralı kol dirsekten bükülü, el göğsün alt kısmında (izleyenin solu)"""
+    P = lambda dx, dy: f"{cx + dx * s:.1f} {cy + dy * s:.1f}"
+    return boru_uzuv(f"M{P(-76, 40)} L{P(-90, 156)} L{P(30, 128)}", 28) + daire(cx + 40 * s, cy + 124 * s, 14 * s, "l f")
+
+
+def aski_ucgen(cx=300, cy=80, s=1.0, acik=False):
+    """üçgen askı; acik=True ise alt uç henüz sarkıyor"""
+    P = lambda dx, dy: f"{cx + dx * s:.1f},{cy + dy * s:.1f}"
+    if acik:
+        return f'<polygon points="{P(66, 24)} {P(-104, 172)} {P(0, 250)}" fill="{SARI_D}" fill-opacity=".35" stroke="{SARI_D}" stroke-width="2.5"/>'
+    return (f'<polygon points="{P(66, 24)} {P(-104, 172)} {P(46, 150)}" fill="{SARI_D}" fill-opacity=".45" stroke="{SARI_D}" stroke-width="2.5"/>'
+            + f'<path d="M{P(46, 150).replace(",", " ")} L{P(-62, 24).replace(",", " ")}" style="stroke:{SARI_D};stroke-width:14;stroke-opacity:.6;stroke-linecap:round"/>'
+            + f'<circle cx="{cx - 40 * s}" cy="{cy + 6 * s}" r="{9 * s}" fill="{SARI_D}"/>')
+
+
+def bacaklar_ust(x=60, y=190, w=420):
+    """üstten iki bacak: kalça solda, ayaklar sağda; y: iki bacağın ortası"""
+    g = kutu(x, y - 52, w, 40, 18) + kutu(x, y + 12, w, 40, 18)
+    g += f'<ellipse cx="{x + w + 14}" cy="{y - 32}" rx="18" ry="24" class="l f"/>' + f'<ellipse cx="{x + w + 14}" cy="{y + 32}" rx="18" ry="24" class="l f"/>'
+    g += daire(x + w * .48, y - 32, 10, "ls") + daire(x + w * .48, y + 32, 10, "ls")    # dizler
+    return g
+
+
+def dolgu(x, y, w, h):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="#9cc9ff" fill-opacity=".35" stroke="#9cc9ff" stroke-width="2" stroke-dasharray="6 4"/>'
+
+
+def sekiz(x, y, s=1.0):
+    """sekiz şeklinde bağ"""
+    return f'<path d="M{x} {y} c{20 * s} {-30 * s} {20 * s} {30 * s} 0 0 c{-20 * s} {-30 * s} {-20 * s} {30 * s} 0 0" style="stroke:#e9f3ff;stroke-width:5;fill:none"/>'.replace("c", " c")
+
+
+def ayakkabi(x, y, s=1.0):
+    """yandan ayakkabı; (x,y) topuk altı"""
+    P = lambda dx, dy: f"{x + dx * s:.1f} {y - dy * s:.1f}"
+    return (yol(f"M{P(0, 0)} L{P(170, 0)} Q{P(186, 24)} {P(150, 40)} L{P(80, 70)} L{P(40, 100)} L{P(0, 100)} Z", "l f")
+            + "".join(yol(f"M{P(58 + i * 16, 82 - i * 10)} l{30 * s} {10 * s}", "ls") for i in range(3)))
+
+
+def kirik_cikik():
+    c = {}
+    Z = 290
+    c["uyari"] = svg("UYARI · KIRIK, ÇIKIK",
+                      boru_uzuv("M40 190 L250 170 L380 240", 34) + daire(400, 252, 20, "l f")
+                      + egri_ok("M420 140 Q470 180 430 220", "l") + yasak(430, 180, 64)
+                      + t(130, 280, "düzeltme, oturtma", "middle") + t(130, 306, "bulduğun gibi sabitle", "middle", "ts"),
+                      "Kırık ya da çıkık yer düzeltilmez, yerine oturtulmaz; bulunduğu gibi sabitlenir")
+    c["adim-1"] = svg("ADIM 1 · ÖNCE HAYATİ OLAN",
+                      zemin(Z) + yatan_govde(80, Z, .9) + "".join(yol(f"M{40 + i * 14} {Z - 80 - i * 6} q10 16 0 32", "ls") for i in range(3))
+                      + kan_yara(380, Z - 14, 1.0) + t(70, 120, "nefes?", "middle") + t(400, 200, "kanama?", "middle"),
+                      "Önce nefes alıp almadığına ve ciddi kanama olup olmadığına bakılır")
+    c["adim-2"] = svg("ADIM 2 · KIPIRDATMA",
+                      zemin(Z) + yatan_govde(80, Z, .9) + ortu(160, Z - 66, 300, 62)
+                      + t(300, 110, "bulduğun yerde bırak", "middle") + t(300, 140, "üstünü ört, sıcak tut", "middle", "ts"),
+                      "Yaralı bulunduğu yerde bırakılır, üstü örtülüp sıcak tutulur")
+    c["adim-3"] = svg("ADIM 3 · TAKILARI ÇIKAR",
+                      yuzuklu_el(140, 290, 1.6) + ok(200, 160, 300, 120, "ls")
+                      + f'<rect x="320" y="104" width="30" height="12" rx="4" fill="{SARI_D}"/>' + saat(420, 110, 26) + yol("M396 110 h-20 M444 110 h20", "l")
+                      + t(430, 210, "şişince çıkmaz", "middle"),
+                      "Yüzük, saat ve bilezik şişme başlamadan çıkarılır")
+    c["adim-4"] = svg("ADIM 4 · AÇIK YARAYI ÖRT",
+                      kol(40, 250) + kemik(250, 206, 1.0) + kan_yara(240, 214, .6) + film(196, 140, 120, 96)
+                      + egri_ok("M420 120 Q360 120 320 170", "ls") + yasak(380, 140, 40)
+                      + t(300, 300, "temiz bezle ört · içeri itme, üstüne bastırma", "middle", "ts"),
+                      "Açık yara temiz bezle örtülür; dışarı çıkan kemik içeri itilmez, üstüne bastırılmaz")
+    c["adim-5"] = svg("ADIM 5 · TESPİT ET",
+                      dolgu(54, 226, 330, 12) + tahta(50, 238, 340, 14) + kol(40, 226) + "".join(serit(x, 176, 260) for x in (90, 200, 320))
+                      + t(410, 140, "eklemden ekleme", "middle") + t(410, 300, "parmaklar açıkta, sıkma", "middle", "ts")
+                      + t(140, 120, "tahta, karton, gazete", "middle", "ts"),
+                      "Kırık, altındaki ve üstündeki eklemi içine alan sert bir malzemeyle, dolgu konarak, sıkmadan sabitlenir")
+    c["adim-6"] = svg("ADIM 6 · DOLAŞIMA BAK",
+                      el(180, 300, 1.8) + ok(180, 60, 180, 100, "l") + saat(430, 120, 40) + t(430, 200, "2 saniyede", "middle", "ts")
+                      + t(430, 226, "pembeleşmeli", "middle") + t(430, 290, "soğuk, mor: gevşet, 112", "middle", "ts"),
+                      "Parmak ucuna bastırılır, bırakınca 2 saniyede pembeleşmeli; soğuk ya da morsa bağ gevşetilip 112 aranır")
+    c["adim-7"] = svg("ADIM 7 · SOĞUK, 112",
+                      kol(40, 250) + buz(230, 160, .8) + film(214, 150, 110, 70) + saat(420, 100, 36, (0, -.6), (0, 1))
+                      + t(420, 166, "en fazla 20 dk", "middle", "ts") + telefon(530, 300, 1.0, "112")
+                      + t(270, 300, "buzu beze sar", "middle", "ts"),
+                      "Beze sarılı buz en fazla 20 dakika tutulur, 112 aranır")
+    c["kol-askisi-1"] = svg("ASKI 1 · ÜÇGEN KATLA",
+                      kutu(60, 90, 160, 160, 4) + yol("M60 90 L220 250", "k") + ok(250, 170, 330, 170)
+                      + f'<polygon points="360,90 540,250 360,250" fill="{SARI_D}" fill-opacity=".4" stroke="{SARI_D}" stroke-width="2.5"/>'
+                      + t(300, 310, "eşarp, tişört ya da havlu", "middle", "ts"),
+                      "Üçgen sargı yoksa eşarp, tişört ya da havlu üçgen katlanır")
+    c["kol-askisi-2"] = svg("ASKI 2 · KOLUN ALTINA",
+                      govde_on(300, 80, .85) + aski_ucgen(300, 80, .85, acik=True) + bukuk_kol(300, 80, .85)
+                      + cizgi(212, 226, 130, 302, "ls") + t(130, 324, "sivri uç dirsekte", "middle", "ts"),
+                      "Kol dirsekten bükülür, üçgen kolun altına konur; sivri ucu dirsek tarafında")
+    c["kol-askisi-3"] = svg("ASKI 3 · BOYUNDA DÜĞÜMLE",
+                      govde_on(300, 80, .85) + bukuk_kol(300, 80, .85) + aski_ucgen(300, 80, .85)
+                      + etiket(266, 85, 140, 50, "düğüm", True, "ts") + etiket(334, 185, 420, 280, "parmaklar görünsün", False, "ts"),
+                      "Askının iki ucu boyunda düğümlenir, parmaklar açıkta kalır")
+    c["kol-askisi-4"] = svg("ASKI 4 · GÖVDEYE BAĞLA",
+                      govde_on(300, 80, .85) + bukuk_kol(300, 80, .85) + aski_ucgen(300, 80, .85)
+                      + f'<rect x="226" y="190" width="148" height="28" rx="6" fill="#e9f3ff" fill-opacity=".4" class="ls"/>'
+                      + t(500, 250, "sallanmasın", "middle", "ts"),
+                      "Askıdaki kol geniş bir bezle gövdeye bağlanır")
+    c["bacakta-1"] = svg("BACAK 1 · ARAYA DOLGU",
+                      bacaklar_ust() + dolgu(80, 178, 380, 24) + etiket(260, 190, 300, 300, "battaniye, giysi", False, "ts"),
+                      "İki bacağın arasına battaniye ya da katlanmış giysi konur")
+    c["bacakta-2"] = svg("BACAK 2 · ŞERİTLERİ GEÇİR",
+                      bacaklar_ust() + dolgu(80, 178, 380, 24) + "".join(serit(x, 120, 260) for x in (262, 450))
+                      + ok(262, 80, 262, 112, "ls") + ok(450, 80, 450, 112, "ls")
+                      + t(360, 300, "kaldırmadan, diz ve bilek altından", "middle", "ts"),
+                      "Şeritler bacak kaldırılmadan diz ve bileğin altındaki boşluktan geçirilir")
+    c["bacakta-3"] = svg("BACAK 3 · TAHTA",
+                      bacaklar_ust() + dolgu(80, 178, 380, 24) + dolgu(30, 122, 460, 14) + tahta(20, 102, 480, 18)
+                      + t(260, 80, "dış yana · yoksa sağlam bacak destek", "middle", "ts"),
+                      "Dolgulu tahta bacağın dış yanına konur; yoksa sağlam bacak destek olur")
+    c["bacakta-4"] = svg("BACAK 4 · BAĞLA",
+                      bacaklar_ust() + dolgu(80, 178, 380, 24) + dolgu(30, 122, 460, 14) + tahta(20, 102, 480, 18)
+                      + "".join(serit(x, 98, 260) + daire(x, 108, 7, "l f") for x in (110, 210, 330, 430))
+                      + sekiz(510, 190, 1.2) + t(300, 300, "ayaklardan başla, düğümler tahtada", "middle", "ts"),
+                      "Ayaklardan başlanarak bağlanır, düğümler tahtanın üstünde, bilekler sekiz şeklinde")
+    c["bacakta-5"] = svg("BACAK 5 · AYAKKABI",
+                      ayakkabi(120, 250, 1.6) + egri_ok("M300 90 q30 -20 60 0", "ls")
+                      + t(460, 160, "çıkarma", "middle") + t(460, 196, "bağcığı gevşet", "middle", "ts"),
+                      "Ayak bileği yaralıysa ayakkabı çıkarılmaz, bağcıkları gevşetilir")
+    c["cikikta"] = svg("ÇIKIKTA",
+                      govde_on(220, 70, .9) + bukuk_kol(220, 70, .9) + aski_ucgen(220, 70, .9)
+                      + t(470, 130, "bulduğun gibi", "middle", "ts") + t(470, 154, "sabitle", "middle")
+                      + t(470, 220, "yerine oturtma", "middle", "ts"),
+                      "Çıkık eklem bulunduğu gibi sabitlenir, omuz çıkığında kol askıya alınır, yerine oturtulmaz")
+    c["kendine"] = svg("KENDİNE",
+                      govde_on(200, 70, .9) + bukuk_kol(200, 70, .9) + aski_ucgen(200, 70, .9)
+                      + t(450, 110, "havlu ya da tişörtle", "middle", "ts") + t(450, 134, "askı yap", "middle")
+                      + t(450, 200, "bacaksa basma", "middle", "ts") + t(450, 224, "araç kullanma", "middle", "ts"),
+                      "Kendi kolunu havlu ya da tişörtle askıya al; bacaksa basma, araç kullanma")
+    k, ko, kk, kb = ayakta_kisi(110, Z, 1.0, egim=-24)
+    c["baskasina"] = svg("BAŞKASINA",
+                      zemin(Z) + yatan_govde(200, Z, .8) + k + hy_kol(ko, (ko[0] + 50, ko[1] + 60), (196, Z - 40))
+                      + ok(330, 140, 230, 140, "l") + t(400, 110, "tehlike varsa", "middle", "ts") + t(400, 170, "omuzlarından sürükle", "middle", "ts"),
+                      "Kalça ya da uyluk yaralısı ancak tehlike varsa, giysisinin omuzlarından tutularak sürüklenir")
+    return c
+
+
+def ust_kisi(uzak_kol, yakin_kol, uzak_bacak, yakin_bacak, bas=(90, 170), govde=(118, 132, 176, 76)):
+    """üstten sırt üstü (ya da yan) yatan kişi: baş solda, sen alttasın (yakın taraf).
+    kollar ve bacaklar: orta çizgi nokta listeleri"""
+    p = lambda pts: "M" + " L".join(f"{a} {b}" for a, b in pts)
+    g = "".join(boru_uzuv(p(u), 26) for u in (uzak_bacak, yakin_bacak))
+    g += kutu(*govde, 30)
+    g += "".join(boru_uzuv(p(u), 22) for u in (uzak_kol, yakin_kol))
+    g += daire(bas[0], bas[1], 26, "l f")
+    return g
+
+
+UZ_KOL = [(140, 140), (210, 124), (280, 120)]
+YK_KOL = [(140, 200), (210, 216), (280, 220)]
+UZ_BCK = [(290, 152), (380, 150), (470, 150)]
+YK_BCK = [(290, 188), (380, 190), (470, 190)]
+UZ_KOL_GOGUS = [(140, 140), (205, 166), (150, 196)]
+UZ_BCK_KIVRIK = [(290, 152), (372, 108), (420, 158)]
+YK_KOL_YUKARI = [(140, 200), (80, 214), (20, 214)]
+
+
+def sen_isareti(x=300, y=312):
+    return t(x, y, "▲ sen buradasın, diz çök", "middle", "ts")
+
+
+def yan_yatis_ust(x=0, y=0, s=1.0):
+    """üstten yan yatış pozisyonu (yüzü alta, sana dönük)"""
+    g = (boru_uzuv(f"M{290} {170} L{380} {168} L{470} {184}", 26)                 # alttaki bacak, hafif bükük
+         + boru_uzuv(f"M{290} {182} L{360} {240} L{440} {226}", 26)                # üstteki bacak, öne destek
+         + boru_uzuv("M140 186 L80 200 L20 200", 22)                               # uzatılmış alt kol
+         + kutu(118, 146, 176, 50, 24)
+         + boru_uzuv("M160 150 L210 196 L150 214", 22)                             # üst kol
+         + daire(92, 188, 26, "l f"))
+    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>' if (x or y or s != 1.0) else g
+
+
+def yan_govde(x, y, s=1.0, ayak_yukari=False):
+    """yandan sırt üstü yatan kişi; ayak_yukari: bacaklar bir kutu üstünde"""
+    g = yatan_govde(x, y, s)
+    if ayak_yukari:
+        g = (daire(x, y - 28 * s, 26 * s, "l f")
+             + yol(f"M{x + 26 * s} {y - 12 * s} L{x + 34 * s} {y - 4 * s} L{x + 240 * s} {y - 4 * s} Q{x + 250 * s} {y - 30 * s} {x + 240 * s} {y - 50 * s} "
+                   f"L{x + 120 * s} {y - 56 * s} Q{x + 60 * s} {y - 58 * s} {x + 40 * s} {y - 40 * s} Z", "l f")
+             + yol(f"M{x + 240 * s} {y - 8 * s} L{x + 420 * s} {y - 70 * s} M{x + 240 * s} {y - 40 * s} L{x + 420 * s} {y - 96 * s}", "l"))
+    return g
+
+
+def seker_kup(x, y, s=1.0):
+    return "".join(kutu(x + dx * s, y + dy * s, 30 * s, 30 * s, 4, "ls f") for dx, dy in ((0, 0), (34, 0), (17, -32)))
+
+
+def bilinc_kaybi():
+    c = {}
+    Z = 290
+    ust = lambda uk=UZ_KOL, yk=YK_KOL, ub=UZ_BCK, yb=YK_BCK: ust_kisi(uk, yk, ub, yb)
+    c["uyari"] = svg("UYARI · BİLİNÇ KAYBI",
+                      cizgi(W / 2, 30, W / 2, H - 50, "k")
+                      + zemin(250, 20, 280) + yatan_govde(40, 250, .55) + carpi(150, 70, 18)
+                      + t(150, 300, "sırt üstü: dil, kusmuk tıkar", "middle", "ts")
+                      + f'<g transform="translate(330 70) scale(.42)">{yan_yatis_ust()}</g>' + tik(450, 60)
+                      + t(450, 300, "nefes alıyorsa: yan yatır", "middle", "ts"),
+                      "Cevap vermeyen ama nefes alan kişi yan yatırılır; sırt üstü kalırsa nefes yolu tıkanabilir")
+    c["adim-1"] = svg("ADIM 1 · SESLEN",
+                      zemin(Z) + yatan_govde(250, Z, .7) + el(320, Z - 34, .5)
+                      + kutu(200, 60, 190, 46, 14) + t(295, 90, "İyi misin?", "middle")
+                      + telefon(90, 270, 1.0, "112") + t(90, 110, "cevap yoksa", "middle", "ts"),
+                      "Omzuna dokunup seslenilir; cevap vermiyorsa 112 aranır")
+    c["adim-2"] = svg("ADIM 2 · NEFESİNE BAK",
+                      zemin(Z) + bas_profil(170, Z, 1.0) + "".join(yol(f"M{235 + i * 16} {Z - 130 - i * 4} q12 20 0 40", "ls") for i in range(3))
+                      + t(460, 110, "normal nefes?", "middle") + t(460, 160, "yok ya da hırıltılı:", "middle", "ts")
+                      + t(460, 186, "kalp masajı", "middle"),
+                      "Normal nefes alıp almadığına bakılır; yoksa ya da hırıltılıysa kalp masajı")
+    c["adim-3"] = svg("ADIM 3 · KAZADAYSA KIPIRDATMA",
+                      zemin(Z) + yatan_govde(80, Z, .9) + egri_ok("M200 150 Q260 100 320 150", "l") + yasak(260, 130, 50)
+                      + t(470, 100, "düştü, çarptı:", "middle", "ts") + t(470, 130, "bulduğun gibi", "middle"),
+                      "Düşme ya da kaza sonrası nefes alan kişi kıpırdatılmaz")
+    c["adim-4"] = svg("ADIM 4 · YAN YATIR",
+                      yan_yatis_ust() + t(470, 90, "nefes alıyorsa", "middle", "ts") + sen_isareti(),
+                      "Nefes alan kişi yan yatırılır")
+    c["adim-5"] = svg("ADIM 5 · GEVŞET",
+                      ust() + kutu(276, 138, 16, 64, 3, "ls") + f'<rect x="276" y="138" width="16" height="64" fill="{SARI_D}" fill-opacity=".6"/>'
+                      + gozluk(470, 100, 1.2) + ok(400, 100, 440, 100, "ls")
+                      + t(300, 312, "yaka, kemer; gözlüğü çıkar", "middle", "ts"),
+                      "Sıkan yaka ve kemer gevşetilir, gözlük çıkarılır")
+    c["adim-6"] = svg("ADIM 6 · SICAK TUT",
+                      zemin(Z) + yatan_govde(60, Z, .9) + ortu(120, Z - 66, 300, 62) + kisi(520, Z, 1.0)
+                      + t(300, 110, "üstünü ört, yanından ayrılma", "middle", "ts"),
+                      "Üstü örtülüp sıcak tutulur, yanından ayrılınmaz")
+    c["adim-7"] = svg("ADIM 7 · NEFESİ İZLE",
+                      saat(140, 150, 56, (.5, -.5), (0, -1)) + "".join(yol(f"M{260 + i * 20} {120 - i * 6} q14 30 0 60", "ls") for i in range(3))
+                      + t(450, 130, "birkaç dakikada bir", "middle", "ts") + t(450, 190, "durursa:", "middle", "ts")
+                      + t(450, 222, "kalp masajı", "middle"),
+                      "Birkaç dakikada bir nefese bakılır; durursa sırt üstü çevrilip kalp masajına başlanır")
+    c["yan-yatirma-1"] = svg("YAN 1 · DİZ ÇÖK",
+                      ust() + f'<path d="M80 272 H520" style="stroke:{SARI_D};stroke-width:4;stroke-dasharray:10 8"/>' + sen_isareti(),
+                      "Çevrileceği tarafa, yaralının yanına diz çökülür")
+    c["yan-yatirma-2"] = svg("YAN 2 · UZAK EL OMUZA",
+                      ust(uk=UZ_KOL_GOGUS) + egri_ok("M290 112 Q250 150 215 180", "ls") + sen_isareti()
+                      + t(480, 80, "uzak eli yakın omuza", "middle", "ts"),
+                      "Uzaktaki kol göğsün üstünden getirilip eli yakın omzun üstüne konur")
+    c["yan-yatirma-3"] = svg("YAN 3 · UZAK DİZ",
+                      ust(uk=UZ_KOL_GOGUS, ub=UZ_BCK_KIVRIK) + sen_isareti() + t(470, 80, "dik açıyla kıvır", "middle", "ts"),
+                      "Uzaktaki bacak dizden dik açıyla kıvrılır")
+    c["yan-yatirma-4"] = svg("YAN 4 · YAKIN KOL YUKARI",
+                      ust(uk=UZ_KOL_GOGUS, ub=UZ_BCK_KIVRIK, yk=YK_KOL_YUKARI) + egri_ok("M230 260 Q120 270 60 236", "ls") + sen_isareti()
+                      + t(470, 80, "baş hizasına uzat", "middle", "ts"),
+                      "Yakın kol omuzdan yukarı, baş hizasına uzatılır")
+    c["yan-yatirma-5"] = svg("YAN 5 · TEK HAMLEDE ÇEVİR",
+                      ust(uk=UZ_KOL_GOGUS, ub=UZ_BCK_KIVRIK, yk=YK_KOL_YUKARI) + daire(150, 126, 9, "l f") + daire(300, 140, 9, "l f")
+                      + egri_ok("M150 100 Q120 60 70 60", "ls").replace("", "") + egri_ok("M520 70 Q560 170 520 260", "l")
+                      + t(470, 60, "omuz + kalça", "middle", "ts") + sen_isareti(),
+                      "Uzaktaki omuz ve kalçadan tutulup tek hamlede kendine doğru çevrilir")
+    c["yan-yatirma-6"] = svg("YAN 6 · BACAKLAR DESTEK",
+                      yan_yatis_ust() + etiket(380, 238, 470, 290, "üst bacak öne", False, "ts") + etiket(430, 172, 400, 96, "alt bacak hafif bükük", True, "ts"),
+                      "Üstteki bacak kalça ve dizden bükülüp öne destek olur, alttaki hafif bükülü kalır")
+    c["yan-yatirma-7"] = svg("YAN 7 · BAŞ KOLUN ÜSTÜNDE",
+                      yan_yatis_ust() + etiket(80, 202, 120, 290, "ağzı aşağıda", False, "ts") + egri_ok("M60 240 q4 30 -10 50", "su")
+                      + t(470, 80, "kusarsa akıp gitsin", "middle", "ts"),
+                      "Baş uzatılan kolun üstüne konur, yüzü hafif yere dönük, ağzı aşağıda")
+    c["boyun-ya-da-sirt-yaralanmasi-olabilirse"] = svg("BOYUN, SIRT",
+                      ust() + f'<path d="M40 170 H520" style="stroke:{SARI_D};stroke-width:3;stroke-dasharray:8 6"/>'
+                      + el(40, 120, .55) + el(40, 220, .55, True)
+                      + t(300, 60, "bulduğun gibi bırak", "middle") + t(300, 312, "kusarsa baş, boyun, gövde tek parça çevir", "middle", "ts"),
+                      "Boyun ya da sırt yaralanması şüphesinde kıpırdatılmaz; kusarsa baş, boyun ve gövde tek parça çevrilir")
+    c["bayilmada"] = svg("BAYILMADA",
+                      zemin(Z) + yan_govde(60, Z, .9, ayak_yukari=True) + kutu(410, Z - 70, 110, 70, 6)
+                      + ok(560, Z, 560, Z - 70, "ls", iki=True) + t(575, Z - 80, "30 cm", "end", "ts")
+                      + t(260, 110, "sırt üstü, ayaklar yukarı", "middle"),
+                      "Bayılan kişi sırt üstü yatırılıp ayakları 30 cm kaldırılır")
+    c["seker-hastasiysa"] = svg("ŞEKER HASTASIYSA",
+                      seker_kup(80, 160, 1.4) + bardak(250, 250, 1.1) + saat(440, 130, 40) + t(440, 200, "15 dk", "middle", "tb")
+                      + t(300, 300, "uyanık ve yutabiliyorsa · bilinci kapalıysa ağzına hiçbir şey", "middle", "ts"),
+                      "Uyanık ve yutabilen şeker hastasına şeker ya da şekerli içecek verilir; 15 dakikada düzelmezse tekrarlanır")
+    c["nobet-sara-geciriyorsa"] = svg("NÖBET",
+                      zemin(Z) + kutu(30, Z - 22, 90, 22, 10) + yatan_govde(60, Z - 6, .9)
+                      + "".join(yol(f"M{180 + i * 60} {Z - 90} l8 -12 l8 12", "ls") for i in range(4))
+                      + el(470, 170, .7) + yasak(480, 130, 52)
+                      + t(150, 100, "başının altına yumuşak", "middle", "ts") + t(480, 230, "tutma, ağzına sokma", "middle", "ts"),
+                      "Nöbette başın altına yumuşak bir şey konur; kişi tutulmaz, ağzına bir şey sokulmaz")
+    c["kendine"] = svg("KENDİNE",
+                      zemin(Z) + kutu(150, Z - 70, 90, 70, 6)
+                      + yol(f"M200 {Z - 70} L290 {Z - 110} L280 {Z - 20} L300 {Z}", "l")                       # uyluk, kaval
+                      + yol(f"M200 {Z - 70} Q230 {Z - 160} 290 {Z - 150}", "l") + daire(296, Z - 124, 18, "l f")   # öne eğik gövde, baş dizlerde
+                      + yol(f"M240 {Z - 140} L300 {Z - 90}", "l")
+                      + t(470, 110, "başın dönüyorsa", "middle", "ts") + t(470, 140, "uzan ya da otur,", "middle", "ts")
+                      + t(470, 170, "başını dizlere eğ", "middle"),
+                      "Bayılacak gibiysen uzan ya da otur, başını dizlerinin arasına eğ")
+    c["baskasina"] = svg("BAŞKASINA",
+                      f'<g transform="translate(0 20) scale(.8)">{yan_yatis_ust()}</g>' + saat(480, 110, 40) + t(480, 190, "30 dk", "middle", "tb")
+                      + t(480, 230, "öbür yana çevir", "middle", "ts"),
+                      "Yan yatış 30 dakikadan uzun sürerse öbür yana çevrilir")
+    return c
+
+
+def beton_blok(x, y, w, h):
+    """taranmış beton blok; (x,y) sol üst"""
+    tarama = "".join(cizgi(x + i, y + h, x + i + h, y, "ls") for i in range(-int(h) + 14, int(w), 22))
+    return (f'<clipPath id="bb{x}{y}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath>'
+            + kutu(x, y, w, h, 3) + f'<g clip-path="url(#bb{x}{y})" opacity=".55">{tarama}</g>' + kutu(x, y, w, h, 3, "l"))
+
+
+def ezik_sahne(Z=290, kalkik=False):
+    """yerde yatan, bacakları beton blok altında kalan kişi"""
+    g = zemin(Z) + yatan_govde(60, Z, .9)
+    g += beton_blok(310, Z - 110 if kalkik else Z - 54, 150, 52)
+    return g
+
+
+def kalp_sekil(x, y, s=1.0):
+    return yol(f"M{x} {y + 30 * s} C{x - 40 * s} {y} {x - 30 * s} {y - 26 * s} {x} {y - 10 * s} "
+               f"C{x + 30 * s} {y - 26 * s} {x + 40 * s} {y} {x} {y + 30 * s} Z", "l f")
+
+
+def bobrek(x, y, s=1.0):
+    return yol(f"M{x} {y - 26 * s} C{x + 30 * s} {y - 30 * s} {x + 30 * s} {y + 30 * s} {x} {y + 26 * s} "
+               f"C{x - 16 * s} {y + 22 * s} {x - 6 * s} {y + 6 * s} {x - 10 * s} {y} C{x - 6 * s} {y - 6 * s} {x - 16 * s} {y - 22 * s} {x} {y - 26 * s} Z", "l f")
+
+
+def idrar_bardak(x, y, renk, s=1.0):
+    return (f'<path d="M{x - 25 * s} {y - 56 * s} L{x - 20 * s} {y} H{x + 20 * s} L{x + 25 * s} {y - 56 * s} Z" fill="{renk}" fill-opacity=".8"/>'
+            + yol(f"M{x - 28 * s} {y - 80 * s} L{x - 20 * s} {y} H{x + 20 * s} L{x + 28 * s} {y - 80 * s}", "l"))
+
+
+def ezilme():
+    c = {}
+    Z = 290
+    c["uyari"] = svg("UYARI · EZİLME",
+                      ezik_sahne(Z) + t(300, 90, "ağrısı olmayabilir,", "middle", "ts") + t(300, 118, "yine de hastaneye", "middle")
+                      + t(300, 150, "ezilmeye turnike yok", "middle", "ts"),
+                      "Ezilen kişinin ağrısı olmayabilir; yine de hastaneye ulaştırılır, ezilmeye turnike bağlanmaz")
+    c["adim-1"] = svg("ADIM 1 · ÖNCE GÜVENLİK",
+                      zemin(Z) + bina(60, Z, 160, 220, hasar=True) + kivilcim(280, 240, 1.2) + duman(330, 250, 3, 24, 80)
+                      + t(490, 110, "yıkılma, gaz,", "middle", "ts") + t(490, 136, "kablo varsa", "middle", "ts") + t(490, 170, "yaklaşma", "middle"),
+                      "Yıkılma, gaz kokusu ya da kopuk kablo varsa yaklaşılmaz")
+    c["adim-2"] = svg("ADIM 2 · 112",
+                      telefon(200, 280, 1.4, "112") + t(420, 140, "yerini söyle,", "middle", "ts") + t(420, 170, "kaç kişi sıkıştı", "middle"),
+                      "112 aranır; yer ve sıkışan kişi sayısı söylenir")
+    c["adim-3"] = svg("ADIM 3 · NEFESİNE BAK",
+                      zemin(Z) + bas_profil(170, Z, 1.0) + "".join(yol(f"M{235 + i * 16} {Z - 130 - i * 4} q12 20 0 40", "ls") for i in range(3))
+                      + t(460, 120, "nefes yoksa", "middle", "ts") + t(460, 156, "kalp masajı", "middle"),
+                      "Bilincine ve nefesine bakılır; nefes yoksa kalp masajı")
+    c["adim-4"] = svg("ADIM 4 · YÜKÜ KALDIR",
+                      ezik_sahne(Z, kalkik=True) + ok(385, 170, 385, 100, "l") + ok(440, 170, 440, 100, "l")
+                      + t(160, 90, "güvenliyse, hemen", "middle") + t(160, 120, "göğüs, karın: hiç bekleme", "middle", "ts"),
+                      "Güvenliyse yük olabildiğince çabuk kaldırılır")
+    c["adim-5"] = svg("ADIM 5 · KANAMAYA BASTIR",
+                      kol(40, 250) + kan_yara(330, 222) + ped(285, 190, 90, 26) + bastiran_el(330, 188, 1.0)
+                      + t(150, 110, "temiz bezle bastır", "middle", "ts") + t(390, 300, "turnike: yalnız durmayan kanamada", "middle", "ts"),
+                      "Kanayan yere temiz bezle bastırılır; turnike yalnızca durmayan, hayatı tehdit eden kanamada")
+    c["adim-6"] = svg("ADIM 6 · KIPIRDATMA, ÖRT",
+                      zemin(Z) + yatan_govde(60, Z, .9) + ortu(110, Z - 66, 190, 62) + egri_ok("M360 200 Q400 160 440 200", "l") + yasak(400, 190, 44)
+                      + t(300, 100, "ezilen bacağı oynatma, sıcak tut", "middle", "ts"),
+                      "Ezilen kol ya da bacak kıpırdatılmaz, yaralı örtülüp sıcak tutulur")
+    c["adim-7"] = svg("ADIM 7 · HASTANEYE",
+                      zemin(Z) + kisi(150, Z, 1.2) + tik(150, 60)
+                      + kutu(340, 110, 160, 190, 8) + kutu(400, 230, 40, 70, 2) + cizgi(420, 140, 420, 196, "y") + cizgi(392, 168, 448, 168, "y")
+                      + t(300, 330, "iyi görünse de mutlaka", "middle", "ts"),
+                      "Ezilen kişi iyi görünse de mutlaka hastaneye ulaştırılır")
+    c["bilmen-gereken"] = svg("BİLMEN GEREKEN",
+                      zemin(Z, 20, 300) + yol(f"M40 {Z - 8} L260 {Z - 8} L260 {Z - 34} L40 {Z - 34} Z", "l f") + beton_blok(110, Z - 90, 110, 56)
+                      + egri_ok(f"M240 {Z - 60} Q320 140 380 120", "k") + egri_ok(f"M240 {Z - 40} Q340 220 420 230", "k")
+                      + kalp_sekil(440, 110, 1.2) + bobrek(470, 230, 1.2)
+                      + t(150, 80, "yük kalkınca", "middle", "ts") + t(150, 106, "kana karışır", "middle", "ts"),
+                      "Sıkışan kasta biriken zararlı maddeler yük kalkınca kana karışıp kalbi ve böbreği bozabilir")
+    c["kendine"] = svg("KENDİNE",
+                      idrar_bardak(160, 260, "#f6e27a", 1.4) + tik(160, 90)
+                      + idrar_bardak(360, 260, "#8a4a1c", 1.4) + carpi(360, 90, 18)
+                      + t(160, 316, "normal", "middle", "ts") + t(360, 316, "az, koyu (çay rengi)", "middle", "ts")
+                      + t(520, 170, "sağlık", "middle", "ts") + t(520, 194, "ekibine", "middle", "ts") + t(520, 218, "söyle", "middle"),
+                      "İdrar azaldıysa ya da çay rengine döndüyse hemen sağlık ekibine söylenir")
+    tek = beton_blok(30, 210, 170, 70) + kisi(250, 290, .9, "yan") + zemin(290, 20, 280)
+    cok = (zemin(290, 320, 580) + beton_blok(340, 104, 220, 40)
+           + "".join(kisi(x, 290, .9, "yukari") for x in (370, 450, 530)))
+    c["baskasina"] = svg("BAŞKASINA",
+                      iki_panel(tek, cok) + t(150, 320, "tek başına zorlama", "middle", "ts") + t(450, 320, "yardım çağır", "middle", "ts"),
+                      "Tek başına kaldırılamayacak yük zorlanmaz, yardım çağrılır")
+    return c
+
+
+SOGUK_M = "#9cc9ff"
+
+
+def titreme(x, y, h=120):
+    """bedenin iki yanında titreme çizgileri; (x,y) göğüs ortası"""
+    return "".join(yol(f"M{x + d} {y - h / 2} l6 10 l-6 10 l6 10 l-6 10 l6 10", "ls") for d in (-44, 40))
+
+
+def cikolata(x, y, w=80, h=46):
+    return kutu(x, y, w, h, 4) + "".join(cizgi(x + i, y, x + i, y + h, "ls") for i in range(20, w, 20)) + cizgi(x, y + h / 2, x + w, y + h / 2, "ls")
+
+
+def koltuk_alti_kisi(x, y, s=1.0):
+    """önden ayakta kişi, elleri koltuk altlarında (kollar göğüste çaprazlanmış)"""
+    h = lambda v: y - v * s
+    return (daire(x, h(146), 14 * s, "l f") + cizgi(x, h(132), x, h(68))
+            + yol(f"M{x - 20 * s} {y} L{x} {h(68)} L{x + 20 * s} {y}")
+            + yol(f"M{x - 18 * s} {h(118)} L{x + 10 * s} {h(98)} L{x + 22 * s} {h(112)}")
+            + yol(f"M{x + 18 * s} {h(118)} L{x - 10 * s} {h(100)} L{x - 22 * s} {h(112)}"))
+
+
+def donuk_el(x, y, s=1.0, kabarcik=False):
+    """parmak uçları donmuş (açık mavi) el; (x,y) bilek"""
+    uc = "".join(f'<ellipse cx="{x + dx * s:.1f}" cy="{y - dy * s:.1f}" rx="{7 * s:.1f}" ry="{11 * s:.1f}" fill="{SOGUK_M}" fill-opacity=".75"/>'
+                 for dx, dy in ((-20, 84), (-1, 94), (18, 88), (35, 76)))
+    g = el(x, y, s) + uc
+    if kabarcik:
+        g += "".join(f'<circle cx="{x + dx * s}" cy="{y - dy * s}" r="{4 * s}" fill="#e9f3ff" fill-opacity=".8"/>' for dx, dy in ((-2, 60), (14, 54)))
+    return g
+
+
+def hipotermi():
+    c = {}
+    Z = 290
+    tk, to, tkk, tb = ayakta_kisi(150, Z, 1.0)
+    c["uyari"] = svg("UYARI · HİPOTERMİ",
+                      zemin(Z) + tk + titreme(150, 160) + _kar_tanesi(60, 70, 18) + _kar_tanesi(250, 50, 14)
+                      + t(150, 330, "titreme, peltek konuşma, uyku", "middle", "ts")
+                      + alev(450, 250, 1.0) + yasak(450, 210, 64) + t(450, 120, "yavaşça ısıt", "middle"),
+                      "Durmayan titreme, peltek konuşma ve uyku hali hipotermi belirtisidir; kişi yavaşça ısıtılır")
+    c["adim-1"] = svg("ADIM 1 · 112",
+                      telefon(200, 280, 1.4, "112") + _kar_tanesi(420, 140, 30) + t(420, 230, "üşüyen kişi:", "middle", "ts") + t(420, 260, "hemen ara", "middle"),
+                      "112 aranır")
+    c["adim-2"] = svg("ADIM 2 · SOĞUKTAN ÇIKAR",
+                      zemin(Z) + ruzgar(30, (90, 130), "") + yatan_govde(40, Z, .55) + ok(285, 200, 372, 200)
+                      + ev(470, Z, 150, 130) + t(470, 52, "içeri, rüzgârsız", "middle", "ts")
+                      + t(150, 330, "çok üşüdüyse yürütme, nazikçe taşı", "middle", "ts"),
+                      "Kişi içeri ya da rüzgâr almayan yere götürülür; çok üşümüşse yürütülmez, nazikçe taşınır")
+    c["adim-3"] = svg("ADIM 3 · YERDEN AYIR",
+                      zemin(Z) + ortu(50, Z - 22, 440, 22) + yatan_govde(80, Z - 22, .9)
+                      + etiket(470, Z - 12, 520, 200, "battaniye, mont, karton", True, "ts"),
+                      "Kişinin altına battaniye, mont ya da karton serilerek soğuk zeminden ayrılır")
+    c["adim-4"] = svg("ADIM 4 · ISLAK GİYSİYİ ÇIKAR",
+                      tisort(150, 80, 1.1) + damlalar(110, 250) + damlalar(160, 262) + ok(260, 170, 340, 170) + tisort(450, 80, 1.1) + tik(450, 60)
+                      + t(150, 320, "ıslak", "middle", "ts") + t(450, 320, "kuru, bol", "middle", "ts"),
+                      "Islak giysi nazikçe çıkarılır, kuru ve bol giysi giydirilir")
+    c["adim-5"] = svg("ADIM 5 · BAŞI DAHİL ÖRT",
+                      zemin(Z) + yatan_govde(80, Z, .9) + ortu(110, Z - 66, 330, 62)
+                      + f'<path d="M80 {Z - 50} A24 24 0 0 1 128 {Z - 50} Z" fill="{SOGUK_M}" fill-opacity=".5" stroke="{SOGUK_M}" stroke-width="2.5"/>'
+                      + t(300, 120, "battaniye, uyku tulumu", "middle", "ts") + etiket(104, Z - 68, 160, 160, "başı ve boynu da", False, "ts"),
+                      "Battaniye ya da uyku tulumuyla sarılır, baş ve boyun da örtülür")
+    c["adim-6"] = svg("ADIM 6 · ILIK, ŞEKERLİ",
+                      bardak(170, 270, 1.4) + duman(150, 140, 3, 18, 50) + cikolata(320, 200, 110, 60)
+                      + t(300, 90, "uyanık ve yutabiliyorsa", "middle", "ts") + t(300, 320, "alkol yok", "middle", "ts"),
+                      "Tamamen uyanık ve yutabiliyorsa ılık, alkolsüz, şekerli içecek ve şekerli yiyecek verilir")
+    c["adim-7"] = svg("ADIM 7 · UYANIK TUT",
+                      zemin(Z) + yatan_govde(220, Z, .7) + ortu(250, Z - 52, 230, 50) + kisi(110, Z, 1.1, "yan")
+                      + kutu(60, 50, 200, 46, 14) + t(160, 80, "konuşmaya devam", "middle", "ts"),
+                      "Yanında kalınır, konuşarak uyanık tutulur")
+    c["bilinci-kapanirsa"] = svg("BİLİNCİ KAPANIRSA",
+                      zemin(Z) + bas_profil(170, Z, 1.0) + f'<g opacity=".45">{"".join(yol(f"M{235 + i * 16} {Z - 130 - i * 4} q12 20 0 40", "ls") for i in range(2))}</g>'
+                      + t(450, 100, "nefes yavaş olabilir:", "middle", "ts") + t(450, 130, "dikkatle bak", "middle")
+                      + t(450, 200, "yoksa kalp masajı,", "middle", "ts") + t(450, 226, "ölü sanma", "middle"),
+                      "Bilinci kapanan kişinin nefesine dikkatle bakılır; yoksa kalp masajı yapılır, ölü sanılmaz")
+    c["donmada-1"] = svg("DONMA 1 · SICAK, KURU YER",
+                      _kar_tanesi(110, 150, 40) + ok(170, 150, 268, 150) + ev(390, 250, 180, 150)
+                      + t(300, 310, "önce hipotermiye bak", "middle", "ts"),
+                      "Sıcak ve kuru bir yere alınır, önce hipotermiye bakılır")
+    c["donmada-2"] = svg("DONMA 2 · TAKILARI ÇIKAR",
+                      donuk_el(160, 300, 1.6) + f'<rect x="{160 - 12 * 1.6:.1f}" y="{300 - 64 * 1.6:.1f}" width="32" height="12" rx="4" fill="{SARI_D}"/>'
+                      + ok(250, 170, 340, 130, "ls") + f'<rect x="360" y="112" width="30" height="12" rx="4" fill="{SARI_D}"/>'
+                      + t(450, 210, "yüzük, eldiven,", "middle", "ts") + t(450, 236, "ıslak çorap", "middle", "ts"),
+                      "Yüzük, eldiven, ıslak çorap ve ayakkabı çıkarılır")
+    c["donmada-3"] = svg("DONMA 3 · OVMA, KOLTUK ALTI",
+                      zemin(Z) + koltuk_alti_kisi(150, Z, 1.4) + tik(150, 50)
+                      + donuk_el(440, 260, 1.0) + yol("M380 160 l30 -10 l-30 -10 M500 160 l-30 -10 l30 -10", "l") + yasak(440, 160, 70)
+                      + t(440, 66, "ovma", "middle") + t(150, 330, "ellerini koltuk altına", "middle", "ts"),
+                      "Donan yer ovulmaz; eller koltuk altına konarak kendiliğinden ısınması sağlanır")
+    c["donmada-4"] = svg("DONMA 4 · ZORLA AÇMA",
+                      donuk_el(170, 300, 1.6) + ok(300, 230, 300, 120, "l") + t(310, 110, "yukarı kaldır", "start", "ts")
+                      + t(450, 230, "doğal duruşunda", "middle", "ts") + t(450, 260, "zorla açma", "middle"),
+                      "El ve ayak doğal duruşunda bırakılır, zorla açılmaz, mümkünse yukarı kaldırılır")
+    c["donmada-5"] = svg("DONMA 5 · PATLATMA, ÖRT",
+                      donuk_el(200, 300, 1.6, kabarcik=True) + "".join(kutu(200 + dx * 1.6, 300 - 70 * 1.6, 6, 30, 2, "ls") for dx in (-12, 8, 26))
+                      + film(150, 170, 140, 130) + t(450, 160, "kabarcığı patlatma", "middle", "ts") + t(450, 196, "temiz, kuru bez", "middle")
+                      + t(450, 226, "parmak aralarına da", "middle", "ts"),
+                      "Su toplamış yerler patlatılmaz, temiz kuru bezle örtülür, parmak aralarına bez konur")
+    c["donmada-6"] = svg("DONMA 6 · YENİDEN DONMASIN",
+                      el(180, 300, 1.6) + film(130, 150, 120, 160) + _kar_tanesi(420, 150, 34) + carpi(420, 150, 44)
+                      + t(420, 250, "sarılı ve sıcak tut", "middle", "ts") + t(420, 280, "kullanma", "middle"),
+                      "Isınan bölge kullanılmaz, yeniden donmasın diye sarılı ve sıcak tutulur")
+    c["kendine"] = svg("KENDİNE",
+                      zemin(Z) + koltuk_alti_kisi(170, Z, 1.4) + titreme(170, 190, 80)
+                      + t(430, 110, "titreme durmuyorsa", "middle", "ts") + t(430, 140, "kuru, rüzgârsız yere", "middle")
+                      + t(430, 200, "elleri koltuk altına", "middle", "ts") + t(430, 230, "alkol, sigara yok", "middle", "ts"),
+                      "Titremen durmuyorsa kuru, rüzgârsız bir yere geç, ellerini koltuk altına sok")
+    c["baskasina"] = svg("BAŞKASINA",
+                      zemin(Z) + bebek(100, Z, 1.6) + ortu(130, Z - 78, 160, 74)
+                      + t(450, 100, "bebek: soğuk, gevşek,", "middle", "ts") + t(450, 126, "sessiz, emmiyor", "middle", "ts")
+                      + t(450, 200, "sarılarak ısıt", "middle") + t(450, 236, "sarsma, nazik ol", "middle", "ts"),
+                      "Bebekte hipotermi: soğuk, gevşek, sessiz, emmiyor; vücut ısısıyla sarılarak ısıtılır")
+    return c
+
+
 KARTLAR = {
     "hayatta_kalma/ates-yakma": ates_yakma,
     "hayatta_kalma/su-aritma": su_aritma,
@@ -1476,6 +3930,25 @@ KARTLAR = {
     "hayatta_kalma/orman-yangini": orman_yangini,
     "hayatta_kalma/tuvalet-hijyen": tuvalet_hijyen,
     "hayatta_kalma/kene-yilan-akrep": kene_yilan_akrep,
+    "tamir/gaz-kokusu": gaz_kokusu,
+    "tamir/elektrik-salter": elektrik_salter,
+    "tamir/su-borusu": su_borusu,
+    "tamir/ip-dugum": ip_dugum,
+    "tamir/telefon-arac-sarj": telefon_arac_sarj,
+    "tamir/lastik-degistirme": lastik_degistirme,
+    "tamir/bant-kelepce": bant_kelepce,
+    "tamir/kirik-cam": kirik_cam_kart,
+    "tamir/cadir-branda": cadir_branda,
+    "tamir/hasarli-bina": hasarli_bina,
+    "ilk_yardim/ciddi-kanama": ciddi_kanama,
+    "ilk_yardim/cpr-yetiskin": cpr_yetiskin,
+    "ilk_yardim/cpr-cocuk-bebek": cpr_cocuk_bebek,
+    "ilk_yardim/hava-yolu-tikanmasi": hava_yolu_tikanmasi,
+    "ilk_yardim/yanik": yanik,
+    "ilk_yardim/kirik-cikik": kirik_cikik,
+    "ilk_yardim/bilinc-kaybi": bilinc_kaybi,
+    "ilk_yardim/ezilme": ezilme,
+    "ilk_yardim/hipotermi": hipotermi,
 }
 
 
@@ -1560,6 +4033,33 @@ IKONLAR = {
         zemin(370, 40, 560) + cadir_kesit(300, 370, 460, 300) + mangal(300, 368, 1.5) + co_bulut(300, 200, 1.3),
         "Çadırda mangal ve karbonmonoksit bulutu"),
     "hayatta_kalma/afet-cantasi": lambda: ikon(canta(230, 380, 2.3) + duduk(470, 180, 1.1) + fener(480, 330, 1.1), "Afet çantası: çanta, düdük, fener"),
+    "tamir/gaz-kokusu": lambda: ikon(
+        boru_vana(300, 300, 2.3, kapali=True, uzun=120) + koku(110, 250, 2, 36, 170) + koku(440, 250, 2, 36, 170),
+        "Gaz vanası kapalı, gaz kokusu"),
+    "tamir/elektrik-salter": lambda: ikon(
+        pano(250, 360, 1.5) + simsek(500, 70, 1.4), "Sigorta kutusu ve elektrik işareti"),
+    "tamir/su-borusu": lambda: ikon(
+        patlak_boru(300, 260, 2, uzun=140), "Patlayan su borusu"),
+    "tamir/ip-dugum": lambda: ikon(camadan_bitmis(300, 190, 1.1).replace("stroke-width:9", "stroke-width:13").replace("stroke-width:17", "stroke-width:22"), "Camadan bağı"),
+    "tamir/telefon-arac-sarj": lambda: ikon(
+        araba(30, 370, 1.4) + yol("M340 250 Q400 250 420 200", "l") + kucuk_tel(470, 230, 1.4, pil=.5),
+        "Arabadan telefon şarjı"),
+    "tamir/lastik-degistirme": lambda: ikon(teker_on(230, 210, 150) + bijon_anahtari(230, 160, 1.3, -25), "Tekerlek ve bijon anahtarı"),
+    "tamir/bant-kelepce": lambda: ikon(
+        boru_yatay(30, 570, 260, 26) + bant_sarim(170, 260, 260, 26) + kelepce(170, 260, 26) + kelepce(430, 260, 26) + bant_rulo(300, 110, 60),
+        "Bant ve kelepçe sarılmış boru"),
+    "tamir/kirik-cam": lambda: ikon(cerceve(180, 60, 240, 300) + kirik_cam(180, 60, 240, 300), "Kırık pencere camı"),
+    "tamir/cadir-branda": lambda: ikon(branda(110, 80, 380, 260) + yirtik(170, 190, 140) + yama_besgen(360, 140, 90, 110), "Yırtık branda ve yama"),
+    "tamir/hasarli-bina": lambda: ikon(zemin(380, 40, 560) + f'<g transform="rotate(6 220 380)">{bina(140, 380, 160, 280, hasar=True)}</g>' + yasak(430, 230, 90), "Hasarlı bina: girme"),
+    "ilk_yardim/ciddi-kanama": lambda: ikon(kol(40, 280, 1.35) + kan_yara(400, 246, 1.3) + turnike_bant(300, 208, 286), "Kolda kanama ve turnike"),
+    "ilk_yardim/cpr-yetiskin": lambda: ikon(zemin(360, 30, 570) + basan(192, 292, 360, 1.25) + yatan_govde(80, 360, 1.25) + kutu(172, 279.5, 40, 15, 4, "l f"), "Kalp masajı"),
+    "ilk_yardim/cpr-cocuk-bebek": lambda: ikon(zemin(330, 40, 560) + bebek(150, 330, 2.6) + iki_parmak(301, 242, 1.4), "Bebeğe kalp masajı"),
+    "ilk_yardim/hava-yolu-tikanmasi": lambda: ikon(zemin(330, 40, 560) + (lambda k: k[0] + bogaz_eller(k[1], k[3], 1.3))(ayakta_kisi(300, 330, 1.3, egim=14)), "Boğulma: eller boğazda"),
+    "ilk_yardim/yanik": lambda: ikon(kol(-40, 300, 1.3) + yanik_iz(380, 268, 1.6) + musluk(300, 90, 1.4), "Yanık kol musluk altında"),
+    "ilk_yardim/kirik-cikik": lambda: ikon(govde_on(300, 80, 1.1) + bukuk_kol(300, 80, 1.1) + aski_ucgen(300, 80, 1.1), "Kol askısı"),
+    "ilk_yardim/bilinc-kaybi": lambda: ikon(f'<g transform="translate(20 40) scale(1.0)">{yan_yatis_ust()}</g>', "Yan yatış pozisyonu"),
+    "ilk_yardim/ezilme": lambda: ikon(zemin(320, 40, 560) + yatan_govde(60, 320, 1.0) + beton_blok(330, 250, 170, 66), "Beton altında kalan bacak"),
+    "ilk_yardim/hipotermi": lambda: ikon(zemin(330, 40, 560) + ayakta_kisi(300, 330, 1.4)[0] + titreme(300, 160, 150) + _kar_tanesi(120, 80, 30) + _kar_tanesi(480, 110, 24), "Soğukta titreyen kişi"),
 }
 
 def main():
