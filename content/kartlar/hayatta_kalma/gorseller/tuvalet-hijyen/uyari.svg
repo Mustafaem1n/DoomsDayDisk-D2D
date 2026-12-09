@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Elini sık sık sabunla yıka"><title>Elini sık sık sabunla yıka</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><rect class="l f" x="104.0" y="223.6" width="112.0" height="36.4" rx="10"/><circle class="ls" cx="126.4" cy="198.4" r="12.6"/><circle class="ls" cx="162.8" cy="178.8" r="16.799999999999997"/><circle class="ls" cx="199.2" cy="201.2" r="9.799999999999999"/><circle class="ls" cx="151.6" cy="142.4" r="8.399999999999999"/><path class="l f" d="M308.4 300.0 L303.6 252.0 L298.8 199.2 Q306.0 189.6 313.2 199.2 L318.0 232.8 L320.4 184.8 Q328.8 175.2 337.2 184.8 L337.2 230.4 L344.4 189.6 Q352.8 182.4 358.8 192.0 L354.0 235.2 L366.0 204.0 Q374.4 199.2 378.0 208.8 L368.4 252.0 L385.2 256.8 Q394.8 268.8 382.8 276.0 L358.8 278.4 L351.6 300.0"/><path class="l f" d="M471.6 300.0 L476.4 252.0 L481.2 199.2 Q474.0 189.6 466.8 199.2 L462.0 232.8 L459.6 184.8 Q451.2 175.2 442.8 184.8 L442.8 230.4 L435.6 189.6 Q427.2 182.4 421.2 192.0 L426.0 235.2 L414.0 204.0 Q405.6 199.2 402.0 208.8 L411.6 252.0 L394.8 256.8 Q385.2 268.8 397.2 276.0 L421.2 278.4 L428.4 300.0"/><line class="su" x1="370" y1="60" x2="370" y2="150"/><line class="su" x1="390" y1="60" x2="390" y2="150"/><line class="su" x1="410" y1="60" x2="410" y2="150"/><text x="300" y="330" class="ts" text-anchor="middle">elini sık sık sabunla yıka</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="427.6" y="348" width="158.4" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="439.6" y="369" class="ts">UYARI · HİJYEN</text></svg>

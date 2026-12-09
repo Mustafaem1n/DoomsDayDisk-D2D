@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Keneye çıplak elle dokunma; yılan ısırığını kesme, emme, turnike yapma"><title>Keneye çıplak elle dokunma; yılan ısırığını kesme, emme, turnike yapma</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="ls" d="M124.0 160.4 q-28.8 -41.6 -48.0 -44.800000000000004"/><path class="ls" d="M124.0 166.8 q-28.8 -28.8 -48.0 -19.200000000000003"/><path class="ls" d="M124.0 173.2 q-28.8 -16.0 -48.0 6.4"/><path class="ls" d="M124.0 179.6 q-28.8 -3.2 -48.0 32.0"/><path class="ls" d="M156.0 160.4 q28.8 -41.6 48.0 -44.800000000000004"/><path class="ls" d="M156.0 166.8 q28.8 -28.8 48.0 -19.200000000000003"/><path class="ls" d="M156.0 173.2 q28.8 -16.0 48.0 6.4"/><path class="ls" d="M156.0 179.6 q28.8 -3.2 48.0 32.0"/><ellipse class="l f" cx="140" cy="179.6" rx="28.8" ry="38.400000000000006"/><ellipse class="l f" cx="140" cy="131.6" rx="12.8" ry="12.8"/><line class="ls" x1="140" y1="118.8" x2="140" y2="106.0"/><path class="l f" d="M125.6 320.0 L122.4 288.0 L119.2 252.8 Q124.0 246.4 128.8 252.8 L132.0 275.2 L133.6 243.2 Q139.2 236.8 144.8 243.2 L144.8 273.6 L149.6 246.4 Q155.2 241.6 159.2 248.0 L156.0 276.8 L164.0 256.0 Q169.6 252.8 172.0 259.2 L165.6 288.0 L176.8 291.2 Q183.2 299.2 175.2 304.0 L159.2 305.6 L154.4 320.0"/><circle class="y" cx="140" cy="200" r="100"/><line class="y" x1="69.29" y1="129.29000000000002" x2="210.70999999999998" y2="270.71"/><path class="l f" d="M300.0 230.0 L510.0 225.8 Q531.0 230.0 545.0 223.0 L560.4 220.2 Q567.4 211.8 557.6 204.8 L531.0 202.0 L510.0 197.8 L300.0 195.0 Z"/><line class="y" x1="430" y1="170" x2="470" y2="250"/><circle class="y" cx="460" cy="210" r="90"/><line class="y" x1="396.361" y1="146.361" x2="523.639" y2="273.639"/><text x="140" y="330" class="ts" text-anchor="middle">çıplak elle dokunma</text><text x="460" y="330" class="ts" text-anchor="middle">kesme, emme, turnike yok</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="379.6" y="348" width="206.4" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="391.6" y="369" class="ts">UYARI · KENE, YILAN</text></svg>

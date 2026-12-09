@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Kaynayan su"><title>Kaynayan su</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><style>.l{stroke-width:7}.ls{stroke-width:4.5}</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="420" fill="#0f3d6e"/><rect width="600" height="420" fill="url(#iz)"/><rect width="600" height="420" fill="url(#iz5)"/><rect class="l f" x="174.0" y="183.0" width="252.0" height="147.0" rx="8"/><line class="l" x1="136.2" y1="204.0" x2="174.0" y2="204.0"/><line class="l" x1="426.0" y1="204.0" x2="463.8" y2="204.0"/><rect class="suf" x="178.2" y="220.8" width="243.60000000000002" height="105.0"/><path class="ls" d="M225 150 c-12 -27.5 12 -38.5 0 -55.0 c-12 -27.5 12 -38.5 0 -55.0"/><path class="ls" d="M300 150 c-12 -27.5 12 -38.5 0 -55.0 c-12 -27.5 12 -38.5 0 -55.0"/><path class="ls" d="M375 150 c-12 -27.5 12 -38.5 0 -55.0 c-12 -27.5 12 -38.5 0 -55.0"/><path class="a" d="M240 385 C224.6 379.4 223.2 358.4 235.8 341.6 C237.2 354.2 244.2 357.0 242.8 336.0 C258.2 352.8 256.8 378.0 240 385Z"/><path class="a" d="M300 388 C282.4 381.6 280.8 357.6 295.2 338.4 C296.8 352.8 304.8 356.0 303.2 332.0 C320.8 351.2 319.2 380.0 300 388Z"/><path class="a" d="M360 385 C344.6 379.4 343.2 358.4 355.8 341.6 C357.2 354.2 364.2 357.0 362.8 336.0 C378.2 352.8 376.8 378.0 360 385Z"/></svg>

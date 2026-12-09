@@ -1,6 +1,6 @@
 """Kart servisi: content/kartlar/<kategori>/<ad>.md dosyalarını API olarak sunar.
 
-  GET /api/kartlar?kategori=hayatta_kalma  -> kart listesi
+  GET /api/kartlar?kategori=hayatta_kalma  -> kart listesi (ikon: liste karosunun çizimi var mı)
   GET /api/kartlar/{kategori}/{ad}         -> tek kart (başlık alanları + Markdown gövde + çizim listesi)
   GET /api/kartlar/{kategori}/{ad}/gorsel/{anahtar}.svg -> kartın çizimi
 
@@ -64,6 +64,7 @@ def listele(kategori: Optional[str] = None):
             "baslik": k["baslik"],
             "durum": k.get("durum", "taslak"),
             "hayati": bool(k.get("hayati")),
+            "ikon": (_kok() / kat / "gorseller" / ad / "ikon.svg").is_file(),
         })
     return sonuc
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Sel sonrası: hasar kontrolü, kopuk kabloya dokunma, şişe suyu"><title>Sel sonrası: hasar kontrolü, kopuk kabloya dokunma, şişe suyu</title><style>
+.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
+.f{fill:#0f3d6e}
+.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
+.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
+.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
+.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
+.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
+.suf{fill:#7fd3ff;fill-opacity:.3}
+.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
+.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
+.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
+.dm{fill:#d7e3ef;fill-opacity:.55}
+</style><defs>
+<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
+<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
+</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><rect class="l f" x="40" y="100" width="160" height="200" rx="0"/><rect class="ls" x="52" y="114" width="18" height="24" rx="0"/><rect class="ls" x="92" y="114" width="18" height="24" rx="0"/><rect class="ls" x="132" y="114" width="18" height="24" rx="0"/><rect class="ls" x="172" y="114" width="18" height="24" rx="0"/><rect class="ls" x="52" y="164" width="18" height="24" rx="0"/><rect class="ls" x="92" y="164" width="18" height="24" rx="0"/><rect class="ls" x="132" y="164" width="18" height="24" rx="0"/><rect class="ls" x="172" y="164" width="18" height="24" rx="0"/><rect class="ls" x="52" y="214" width="18" height="24" rx="0"/><rect class="ls" x="92" y="214" width="18" height="24" rx="0"/><rect class="ls" x="132" y="214" width="18" height="24" rx="0"/><rect class="ls" x="172" y="214" width="18" height="24" rx="0"/><rect class="ls" x="52" y="264" width="18" height="24" rx="0"/><rect class="ls" x="92" y="264" width="18" height="24" rx="0"/><rect class="ls" x="132" y="264" width="18" height="24" rx="0"/><rect class="ls" x="172" y="264" width="18" height="24" rx="0"/><path class="l" d="M136.0 100 l-14 30 l18 22 l-16 34 l14 26"/><text x="120" y="330" class="ts" text-anchor="middle">hasara bak</text><path class="l" d="M260 300 L300 220 L330 260 L360 210"/><path class="a" d="M300 210 C293.4 207.6 292.8 198.6 298.2 191.4 C298.8 196.8 301.8 198.0 301.2 189.0 C307.8 196.2 307.2 207.0 300 210Z"/><circle class="y" cx="310" cy="250" r="60"/><line class="y" x1="267.574" y1="207.574" x2="352.426" y2="292.426"/><text x="310" y="330" class="ts" text-anchor="middle">kopuk kablo</text><path class="l f" d="M453.6 300 V192.0 Q453.6 168.0 470.4 158.4 V141.6 H489.6 V158.4 Q506.4 168.0 506.4 192.0 V300 Z"/><rect class="suf" x="456.0" y="204.0" width="48.0" height="93.6"/><text x="480" y="330" class="ts" text-anchor="middle">şişe suyu</text><text x="300" y="50" class="t" text-anchor="middle">"geri dönün" denmeden dönme</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="379.6" y="348" width="206.4" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="391.6" y="369" class="ts">SEL GEÇTİKTEN SONRA</text></svg>
