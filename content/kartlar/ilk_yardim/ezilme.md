@@ -2,10 +2,10 @@
 id: ilk_yardim/ezilme
 baslik: Ezilme yaralanması
 kategori: ilk_yardim
+kime: baskasina
 hayati: true
 anahtar_kelimeler: [ezilme, ezilme yaralanması, crush, sıkışma, enkaz, göçük, ağırlık altında, ezilme sendromu]
 es_anlamlilar: [enkaz altında kaldı, bacağı sıkıştı, kolu sıkıştı, beton altında, duvar düştü, üstüne dolap düştü, araç altında kaldı, göçük altında kaldı, ezildi, sıkıştı çıkaramıyoruz, crush sendromu, enkazdan çıkarıldı]
-sekmeler: [kendine, baskasina]
 kaynaklar:
   - ad: "MEB Destek Hizmetleri Genel Müdürlüğü, Merkez İşyeri Sağlık ve Güvenlik Birimi, Yaralanmalarda İlk Yardım (sunum), Ezilme yaralanmaları"
     url: "https://ilkyardim.meb.gov.tr/media/tljng25u/10-yaralanmalarda-ilk-yardim.pdf"
@@ -42,14 +42,10 @@ surum: 1
 - Bu tehlike hafif görünen ezilmelerde de olur; kişi kendini iyi hissedebilir.
 - Yine de yükü kaldırmayı geciktirme: sıkışma uzadıkça zarar artar.
 
-## Kendine
-- Sıkıştıysan kıpırdama, sesini duyur (bkz. "Enkaz altında kalınca" kartı).
-- Çıktıktan sonra iyi hissetsen bile hastaneye git.
-- İdrarın azaldıysa ya da koyulaştıysa (çay rengi) hemen sağlık ekibine söyle.
-
-## Başkasına
+## Yardım ederken
 - Tek başına kaldıramayacağın yükü zorlama; yük kayıp yaralıya ya da sana düşebilir. Yardım çağır.
 - Kurtarma ekibi gelene kadar konuş, sakinleştir, sıcak tut.
+- Çıkarıldıktan sonra idrarı azalır ya da koyulaşırsa (çay rengi) sağlık ekibine hemen söyle.
 
 ## Yapma
 - "Bekleyelim" diye yükü kaldırmayı geciktirme.
@@ -80,8 +76,8 @@ KONTROLCÜ İÇİN, KAYNAKLAR ARASINDAKİ FARKLAR:
 - Hemen yap 6: MEB (yaralanan uzuvları hareket ettirmeyin; sıcak tutun), Surf Life Saving Australia (sıcak tut).
 - Hemen yap 7: MEB (durumunu izleyin; tüm yaralılar hastaneye), Surf Life Saving Australia (ambulans çağırmak dışında yaralıyı bırakma; tümü hastaneye).
 - Bilmen gereken: MEB (uzun süreli sıkışmada kaslarda zararlı maddeler birikir, böbrek yetmezliği başta organ yetmezliği; hafif yaralanmada da), Surf Life Saving Australia (ezilme sendromu: yük kalkınca açığa çıkan maddeler böbrek ve kalp sorunları), FPHC (sıkışma süresi en önemli değiştirilebilir risk).
-- Kendine: "Enkaz altında kalınca" kartına bağlantı. "İyi hissetsen bile hastaneye" MEB ve Surf Life Saving Australia'dan. İdrar belirtisi MEB'in ezilme belirtilerinden (idrar miktarında azalma, renginde koyulaşma); "çay rengi" bizim örneğimiz.
-- Başkasına: "Yük kayıp düşebilir, yardım çağır" bizim açıklamamız; Surf Life Saving Australia'nın "güvenli ve fiziksel olarak mümkünse" ve FPHC'nin "kurtarıcı güvenliği" vurgusuna dayanıyor. Kontrolcü onaylasın. "Konuş, sakinleştir" bizim eklememiz.
+- Kendine: bölüm kaldırıldı; ezilmenin kendine kartı yok, enkaz altındaki kişi için "Enkaz altında kalınca" kartı var. Eski "kendine" maddesindeki idrar belirtisi Yardım ederken bölümüne alındı (MEB: idrar miktarında azalma, renginde koyulaşma; "çay rengi" bizim örneğimiz). "İyi hissetse bile hastaneye" Yapma 5'te zaten var.
+- Yardım ederken: "Yük kayıp düşebilir, yardım çağır" bizim açıklamamız; Surf Life Saving Australia'nın "güvenli ve fiziksel olarak mümkünse" ve FPHC'nin "kurtarıcı güvenliği" vurgusuna dayanıyor. Kontrolcü onaylasın. "Konuş, sakinleştir" bizim eklememiz.
 - Yapma: FPHC ve Surf Life Saving Australia (geciktirme; turnike), MEB (uzuvları oynatma; hastaneye), Surf Life Saving Australia (yalnız bırakma).
 - Ne zaman yardım çağır: MEB ezilme belirtileri (kırıklar, halsizlik, uykuya meyil, bilinç değişiklikleri, ezilme yaraları, idrar azalması ve koyulaşması, dış ve iç kanama, şok belirtileri). Şok belirtilerinin örnekleri "Kırık ve çıkık" kartındaki NHS listesiyle aynı. Göğüs, karın, baş: Surf Life Saving Australia.
 St John Ambulance ezilme sayfası 404 verdi; kullanılmadı. -->

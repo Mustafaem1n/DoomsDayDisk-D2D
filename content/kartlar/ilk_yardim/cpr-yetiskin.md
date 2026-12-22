@@ -2,6 +2,7 @@
 id: ilk_yardim/cpr-yetiskin
 baslik: Kalp masajı (CPR) — yetişkin
 kategori: ilk_yardim
+kime: baskasina
 hayati: true
 anahtar_kelimeler: [cpr, kalp masajı, nefes yok, kalp durması, temel yaşam desteği, suni solunum, şok cihazı, OED, defibrilatör]
 es_anlamlilar: [suni teneffüs, canlandırma, temel yaşam desteği, kalbi durdu, kalp durdu, nefes almıyor, nefes almıyo, bayıldı uyanmıyor, cevap vermiyor, kalp masajı nasıl yapılır, ağızdan ağıza, şok cihazı nasıl kullanılır, kalp krizi geçirdi yere düştü]
@@ -74,7 +75,7 @@ KONTROLCÜ İÇİN, KAYNAKLAR ARASINDAKİ FARKLAR:
   d) 112'yi arama sırası: MEB bilinç yoksa 112 "aratılır", ilk yardımcı yalnızsa nefes kontrolünden sonra kendisi arar. RCUK/ERC 2025 cevap vermeyen herkes için nefese bakmadan önce aramayı, nefese telefon bağlanırken bakmayı söylüyor. Kartta önce arama yazıldı.
   e) Zemin: MEB "sert zemine sırt üstü yatırılır". RCUK/ERC 2025 sert zemin daha iyi, ama kişiyi yataktan yere indirmeyin, yatakta daha derin basın diyor. Çelişen kısım karta konmadı; yalnızca "sırt üstü yatır" yazıldı.
   f) "Bak-dinle-hisset" (MEB) sadeleştirildi: "göğsüne bak, nefesini dinle". "Seyrek, hırıltılı nefes = kalp durmuş say" RCUK/ERC'den (MEB'de yok).
-  g) Kendine / Başkasına sekmeleri bu kartta kaldırıldı: CPR kişinin kendine uygulanamaz (KART_FORMATI'nda sekmeler isteğe bağlı).
+  g) Bu kartın yalnızca "başkasına" hâli var: CPR kişinin kendine uygulanamaz.
 - Uyarı: RCUK/ERC (cevapsız ve anormal nefesli kişide kalp durması varsayılır; CPR'ın zarar riski düşüktür, kurtarıcılar kaygılanmasın), MEB (112). "Hiçbir şey yapmamak öldürür" RCUK'un "hareketsiz kalmaktan daha büyük zarar olmaz" ifadesinden uyarlandı.
 - Hemen yap 1: MEB (kendinin ve hastanın güvenliğinden emin olunur), RCUK ("yaklaşmak güvenli mi"). Örnek tehlikeler bizim eklememiz (afet bağlamı).
 - Hemen yap 2: MEB (omuzlara dokunup "İyi misiniz?" diye sorulur).

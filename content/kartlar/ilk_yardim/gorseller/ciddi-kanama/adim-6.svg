@@ -1,21 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Turnikenin bağlandığı saat kâğıda yazılıp yaralının üstüne konuyor"><title>Turnikenin bağlandığı saat kâğıda yazılıp yaralının üstüne konuyor</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
-</style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><rect class="l f" x="120" y="110" width="150" height="100" rx="4"/><text x="195" y="148" class="ts" text-anchor="middle">TURNİKE</text><text x="195" y="186" class="tb" text-anchor="middle">14:05</text><circle class="l f" cx="420" cy="160" r="56"/><line class="ls" x1="420.0" y1="114.08000000000001" x2="420" y2="104"/><line class="ls" x1="465.92" y1="160.0" x2="476" y2="160"/><line class="ls" x1="420.0" y1="205.92" x2="420" y2="216"/><line class="ls" x1="374.08" y1="160.0" x2="364" y2="160"/><line class="l" x1="420" y1="160" x2="425.6" y2="126.4"/><line class="ls" x1="420" y1="160" x2="422.8" y2="204.8"/><circle cx="420" cy="160" r="4" fill="#e9f3ff"/><text x="300" y="300" class="ts" text-anchor="middle">kâğıdı yaralının üstüne koy</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="389.20000000000005" y="348" width="196.79999999999998" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="401.20000000000005" y="369" class="ts">ADIM 6 · SAATİ YAZ</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Kâğıda turnikenin bağlandığı saat yazılıyor"><title>Kâğıda turnikenin bağlandığı saat yazılıyor</title><style>
+.c{stroke:#14212b;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
+.i{stroke:#14212b;stroke-width:4.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.y{font:900 40px system-ui,-apple-system,"Segoe UI",sans-serif;fill:#14212b}
+.bas{animation:bas 1.5s ease-in-out infinite}@keyframes bas{0%,100%{transform:translateY(-9px)}45%,65%{transform:translateY(0)}}
+.in{animation:in 2.4s ease-in-out infinite}@keyframes in{0%,15%{transform:translateY(-26px)}55%,100%{transform:translateY(0)}}
+.kay{animation:kay 1.5s ease-in infinite}@keyframes kay{0%{transform:translateY(24px);opacity:0}40%{opacity:1}100%{transform:translateY(-34px);opacity:0}}
+.tit{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}@keyframes tit{to{transform:scale(1.06,.93)}}
+.vana{animation:vana 3.2s ease-in-out infinite;transform-origin:300px 262px}@keyframes vana{0%,18%{transform:rotate(90deg)}50%,100%{transform:rotate(0)}}
+.don{animation:don 2.6s ease-in-out infinite;transform-origin:212px 206px}@keyframes don{0%{transform:rotate(-38deg)}60%,100%{transform:rotate(0)}}
+.son{animation:son 3.2s ease-in-out infinite}@keyframes son{0%,45%{opacity:0}56%,100%{opacity:1}}
+.nab{animation:nab 1.4s ease-out infinite}@keyframes nab{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="600" height="420" fill="#ffe0d6"/><circle cx="280" cy="215" r="190" fill="#ffc9ba"/><g transform="rotate(-4 255 210)"><rect class="c" x="120" y="52" width="270" height="306" rx="16" fill="#ffffff" /><rect class="c" x="202" y="34" width="106" height="40" rx="12" fill="#ffb703" /><text class="y" x="255" y="146" text-anchor="middle" style="font-size:38px;fill:#14212b">TURNİKE</text><text class="y" x="255" y="250" text-anchor="middle" style="font-size:88px;fill:#d31f35">14:05</text><path class="i" d="M160 296H350M160 326H290"/></g><path d="M470 330L546 420" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="57"/><path d="M470 330L546 420" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="44"/><path d="M552 426L620 500" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="71"/><path d="M552 426L620 500" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#12806f" stroke-width="58"/><g transform="translate(376 268) rotate(-28)"><rect class="c" x="0" y="-15" width="150" height="30" rx="8" fill="#1457d9" /><path class="c" d="M0 -15L-34 0L0 15Z" fill="#ffe2b8" /></g><path d="M470 318C446 300 430 282 436 258" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="43"/><path d="M470 318C446 300 430 282 436 258" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="30"/><path d="M478 300C476 276 470 262 458 250" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="39"/><path d="M478 300C476 276 470 262 458 250" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="26"/></svg>

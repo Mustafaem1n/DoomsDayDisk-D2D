@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Yanık en az 20 dakika serin akan suyla soğutulur; buz, krem, diş macunu sürülmez"><title>Yanık en az 20 dakika serin akan suyla soğutulur; buz, krem, diş macunu sürülmez</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Yanık en az 20 dakika serin akan suyla soğutulur; buz, krem, diş macunu sürülmez"><title>Yanık en az 20 dakika serin akan suyla soğutulur; buz, krem, diş macunu sürülmez</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><line class="k" x1="360.0" y1="30" x2="360.0" y2="290"/><path class="l f" d="M-60.0 270.0 L210.0 264.6 Q237.0 270.0 255.0 261.0 L274.8 257.4 Q283.8 246.6 271.2 237.6 L237.0 234.0 L210.0 228.6 L-60.0 225.0 Z"/><ellipse cx="220" cy="248" rx="30.0" ry="12.0" fill="#ff8a5c" fill-opacity=".55" stroke="#ff8a5c" stroke-width="2"/><circle cx="208.0" cy="246.0" r="4.0" fill="#e9f3ff" fill-opacity=".7"/><circle cx="224.0" cy="251.0" r="4.0" fill="#e9f3ff" fill-opacity=".7"/><circle cx="236.0" cy="245.0" r="4.0" fill="#e9f3ff" fill-opacity=".7"/><rect class="l f" x="150" y="100.0" width="70.0" height="20.0" rx="4"/><path class="l f" d="M220.0 100.0 q24 0 24 24 v14 h-20 v-10 q0 -8 -6 -8"/><rect class="ls" x="176.0" y="76.0" width="20.0" height="24.0" rx="2"/><line class="l" x1="164.0" y1="72.0" x2="208.0" y2="72.0"/><line class="su" x1="228.0" y1="142.0" x2="228.0" y2="220.0"/><line class="su" x1="234.0" y1="142.0" x2="234.0" y2="220.0"/><line class="su" x1="240.0" y1="142.0" x2="240.0" y2="220.0"/><path class="ok" d="M40.0 60 L54.0 76.0 L82.0 42.0"/><text x="150" y="316" class="ts" text-anchor="middle">20 dakika serin su</text><path class="l f" d="M400 100.2 L499.0 107.4 L499.0 132.6 L400 139.8 Z"/><rect class="l f" x="499.0" y="111.0" width="21.6" height="18.0" rx="3"/><line class="ls" x1="409.0" y1="100.2" x2="409.0" y2="139.8"/><rect x="430" y="200" width="36.0" height="36.0" rx="6" class="ls" fill="#7fd3ff" fill-opacity=".25" transform="rotate(-12 430 200)"/><rect x="462.4" y="209.0" width="36.0" height="36.0" rx="6" class="ls" fill="#7fd3ff" fill-opacity=".25" transform="rotate(10 462.4 209.0)"/><circle class="y" cx="470" cy="180" r="92"/><line class="y" x1="404.9468" y1="114.94680000000001" x2="535.0532" y2="245.0532"/><text x="480" y="316" class="ts" text-anchor="middle">buz, krem, macun yok</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="437.2" y="348" width="148.8" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="449.2" y="369" class="ts">UYARI · YANIK</text></svg>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#ffc4b8"/><circle cx="300" cy="210" r="190" fill="#ffab9b"/><g class="sahne" transform="translate(77.9 71.5) scale(0.855)"><line class="k" x1="360.0" y1="30" x2="360.0" y2="290"/><clipPath id="kl-60_280_90"><path d="M-60.0 231.4 C30.0 227.8 120.0 231.4 199.2 237.7 C215.4 238.6 220.8 235.0 228.0 228.7 C238.8 217.0 262.2 217.0 266.7 226.0 C270.3 234.1 260.4 239.5 251.4 242.2 C274.8 241.3 300.0 245.8 298.2 257.5 C296.4 267.4 285.6 269.2 282.0 270.1 C271.2 279.1 226.2 279.1 199.2 275.5 C120.0 282.7 30.0 284.5 -60.0 280.0 Z"/></clipPath><path class="l f" d="M-60.0 231.4 C30.0 227.8 120.0 231.4 199.2 237.7 C215.4 238.6 220.8 235.0 228.0 228.7 C238.8 217.0 262.2 217.0 266.7 226.0 C270.3 234.1 260.4 239.5 251.4 242.2 C274.8 241.3 300.0 245.8 298.2 257.5 C296.4 267.4 285.6 269.2 282.0 270.1 C271.2 279.1 226.2 279.1 199.2 275.5 C120.0 282.7 30.0 284.5 -60.0 280.0 Z" style="fill:#eeb084"/><path clip-path="url(#kl-60_280_90)" d="M-60.0 267.4C30.0 269.2 120.0 267.4 201.0 262.0C237.0 265.6 273.0 265.6 309.0 262.0V300H-60Z" fill="#d98f60"/><path class="l" d="M-60.0 231.4 C30.0 227.8 120.0 231.4 199.2 237.7 C215.4 238.6 220.8 235.0 228.0 228.7 C238.8 217.0 262.2 217.0 266.7 226.0 C270.3 234.1 260.4 239.5 251.4 242.2 C274.8 241.3 300.0 245.8 298.2 257.5 C296.4 267.4 285.6 269.2 282.0 270.1 C271.2 279.1 226.2 279.1 199.2 275.5 C120.0 282.7 30.0 284.5 -60.0 280.0 Z"/><path class="ls" d="M296.4 257.5C285.6 259.3 273.0 259.3 264.0 258.4M251.4 242.2C244.2 244.0 237.0 244.0 231.6 243.1"/><path class="l f tasar" d="M-500 224.2H-20.4Q-11.4 255.7 -20.4 287.2H-500Z" style="fill:#8fa1b3"/><ellipse cx="220" cy="258" rx="38.0" ry="16.0" fill="#ef6a4a"/><ellipse cx="220" cy="258" rx="27.0" ry="10.0" fill="#d31f35"/><circle cx="205.0" cy="255.0" r="6.0" fill="#ffe2c9" stroke="#14212b" stroke-width="2.5"/><circle cx="223.0" cy="262.0" r="6.0" fill="#ffe2c9" stroke="#14212b" stroke-width="2.5"/><circle cx="239.0" cy="255.0" r="6.0" fill="#ffe2c9" stroke="#14212b" stroke-width="2.5"/><path d="M235.0 144.0V232.0" stroke="#4db5e8" stroke-width="18.0" stroke-linecap="round"/><path class="aksu" d="M235.0 150.0V228.0" stroke="#fff" stroke-width="5.0" stroke-linecap="round" stroke-dasharray="16.0 18.0"/><line class="l" x1="186.0" y1="86.0" x2="186.0" y2="112.0"/><path d="M166.0 82.0L206.0 82.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="15.4"/><path d="M166.0 82.0L206.0 82.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#d31f35" stroke-width="9.0"/><path class="l f" d="M150 107.0H216.0q34.0 0 34.0 34.0v8.0h-30.0v-8.0q0 -8.0 -8.0 -8.0H150Z" style="fill:#cfd8dc"/><rect class="l f" x="142.0" y="98.0" width="14.0" height="44.0" rx="3" style="fill:#90a4ae"/><circle cx="50" cy="60" r="31.2" fill="#1b9e4b" stroke="#fff" stroke-width="5"/><path d="M36.0 60.9l10.0 10.6l18.1 -21.2" fill="none" stroke="#fff" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round"/><text x="60" y="170" class="tb" text-anchor="middle">20 dk</text><rect class="l f" x="507.2" y="108.3" width="23.400000000000002" height="23.400000000000002" rx="4" style="fill:#d31f35"/><path class="l f" d="M410 96.6 L509.0 105.6 L509.0 134.4 L410 143.4 Z"/><path class="" d="M428.0 98.4L473.0 102.0V138.0L428.0 141.6Z" style="fill:#7ad0c0"/><g transform="rotate(-12 430 190)"><rect class="l f" x="430" y="190" width="37.800000000000004" height="37.800000000000004" rx="8" style="fill:#cdeefb"/><path class="beyaz" d="M438.1 209.8v-10.8h10.8"/></g><g transform="rotate(10 462.4 199.0)"><rect class="l f" x="464.2" y="197.2" width="37.800000000000004" height="37.800000000000004" rx="8" style="fill:#cdeefb"/><path class="beyaz" d="M472.3 217.0v-10.8h10.8"/></g><g fill="none" stroke="#fff" stroke-width="25"><circle cx="470" cy="170" r="100"/><path d="M399.3 99.3L540.7 240.7"/></g><g fill="none" stroke="#d31f35" stroke-width="16"><circle cx="470" cy="170" r="100"/><path d="M399.3 99.3L540.7 240.7"/></g></g></svg>

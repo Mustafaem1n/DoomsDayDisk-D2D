@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Hazır turnike yoksa geniş, esnemeyen bez sarılıp düğümlenir, üstüne çubuk konur"><title>Hazır turnike yoksa geniş, esnemeyen bez sarılıp düğümlenir, üstüne çubuk konur</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#ffe0d6"/><circle cx="300" cy="210" r="190" fill="#ffc9ba"/><g class="sahne" transform="translate(-30.8 76.5) scale(1.065)"><clipPath id="kl60_230_120"><path d="M60.0 165.2 C180.0 160.4 300.0 165.2 405.6 173.6 C427.2 174.8 434.4 170.0 444.0 161.6 C458.4 146.0 489.6 146.0 495.6 158.0 C500.4 168.8 487.2 176.0 475.2 179.6 C506.4 178.4 540.0 184.4 537.6 200.0 C535.2 213.2 520.8 215.6 516.0 216.8 C501.6 228.8 441.6 228.8 405.6 224.0 C300.0 233.6 180.0 236.0 60.0 230.0 Z"/></clipPath><path class="l f" d="M60.0 165.2 C180.0 160.4 300.0 165.2 405.6 173.6 C427.2 174.8 434.4 170.0 444.0 161.6 C458.4 146.0 489.6 146.0 495.6 158.0 C500.4 168.8 487.2 176.0 475.2 179.6 C506.4 178.4 540.0 184.4 537.6 200.0 C535.2 213.2 520.8 215.6 516.0 216.8 C501.6 228.8 441.6 228.8 405.6 224.0 C300.0 233.6 180.0 236.0 60.0 230.0 Z" style="fill:#eeb084"/><path clip-path="url(#kl60_230_120)" d="M60.0 213.2C180.0 215.6 300.0 213.2 408.0 206.0C456.0 210.8 504.0 210.8 552.0 206.0V250H60Z" fill="#d98f60"/><path class="l" d="M60.0 165.2 C180.0 160.4 300.0 165.2 405.6 173.6 C427.2 174.8 434.4 170.0 444.0 161.6 C458.4 146.0 489.6 146.0 495.6 158.0 C500.4 168.8 487.2 176.0 475.2 179.6 C506.4 178.4 540.0 184.4 537.6 200.0 C535.2 213.2 520.8 215.6 516.0 216.8 C501.6 228.8 441.6 228.8 405.6 224.0 C300.0 233.6 180.0 236.0 60.0 230.0 Z"/><path class="ls" d="M535.2 200.0C520.8 202.4 504.0 202.4 492.0 201.2M475.2 179.6C465.6 182.0 456.0 182.0 448.8 180.8"/><path class="l f tasar" d="M-500 155.6H112.8Q124.8 197.6 112.8 239.6H-500Z" style="fill:#8fa1b3"/><path d="M370.0 188.0C386.0 178.0 416.0 179.0 430.0 190.0C432.0 202.0 425.0 218.0 421.0 212.0C417.0 202.0 413.0 204.0 410.0 214.0C408.0 240.0 400.0 241.0 398.0 226.0C396.0 207.0 390.0 204.0 386.0 212.0C382.0 221.0 374.0 212.0 370.0 188.0Z" fill="#d31f35"/><path d="M385.0 190.0C395.0 186.0 407.0 186.0 415.0 191.0" stroke="#a51226" stroke-width="5.0" stroke-linecap="round" fill="none"/><path class="l f" d="M283 160H317Q324 200.0 317 241H283Q276 200.0 283 160Z" style="fill:#ffb703"/><circle class="l f" cx="300" cy="160" r="10"/><path d="M236.0 148.0L364.0 148.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="21.0"/><path d="M236.0 148.0L364.0 148.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#a06a3c" stroke-width="12.0"/><circle class="l f" cx="300" cy="146" r="12" style="fill:#ffb703"/><text x="140" y="110" class="t" text-anchor="middle">en az 8–10 cm</text><path d="M500 20 q34 22 0 44 q-34 22 0 44" style="stroke:#14212b;stroke-width:21;fill:none;stroke-linecap:round;stroke-linejoin:round"/><path d="M500 20 q34 22 0 44 q-34 22 0 44" style="stroke:#a06a3c;stroke-width:11;fill:none;stroke-linecap:round;stroke-linejoin:round"/><g fill="none" stroke="#fff" stroke-width="19"><circle cx="500" cy="72" r="60"/><path d="M457.6 29.6L542.4 114.4"/></g><g fill="none" stroke="#d31f35" stroke-width="10"><circle cx="500" cy="72" r="60"/><path d="M457.6 29.6L542.4 114.4"/></g></g></svg>

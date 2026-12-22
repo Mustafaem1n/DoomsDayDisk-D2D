@@ -2,10 +2,10 @@
 id: ilk_yardim/hipotermi
 baslik: Hipotermi ve donma
 kategori: ilk_yardim
+kime: baskasina
 hayati: true
 anahtar_kelimeler: [hipotermi, donma, soğuk, üşüme, titreme, vücut ısısı düştü, soğuk su, kar, buz]
 es_anlamlilar: [çok üşüdü, titremesi durmuyor, dudakları morardı, donuyor, parmakları dondu, ayakları dondu, kulakları dondu, eli uyuştu soğuktan, soğuk suya düştü, kar altında kaldı, peltek konuşuyor, uyuyakalıyor soğukta, bebek buz gibi]
-sekmeler: [kendine, baskasina]
 kaynaklar:
   - ad: "Resuscitation Council UK, First Aid Guidelines 2025 (ERC Guidelines 2025 First Aid özeti), Prevention of hypothermia"
     url: "https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines"
@@ -54,13 +54,7 @@ surum: 1
 5. Su toplamış yerleri patlatma; temiz, kuru bir bezle ört, parmakların arasına bez koy.
 6. Isındıktan sonra donan yeri kullanma, kıpırdatma; yeniden donmasın diye sarılı ve sıcak tut.
 
-## Kendine
-- Titremen durmuyor, ellerin sakarlaşıyorsa hemen kuru ve rüzgârsız bir yere geç.
-- Ellerini koltuk altlarına sok.
-- Hafif üşümede hareket etmek ısıtır; çok üşüdüysen kendini yorma.
-- Alkol ve sigara kullanma.
-
-## Başkasına
+## Yardım ederken
 - Bebek ve yaşlıya dikkat: bebek dokununca soğuk, gevşek, alışılmadık sessiz ve uykulu olabilir, emmek istemeyebilir.
 - Uyku tulumu ya da battaniyenin içinde ona sarılarak kendi vücut ısınla ısıt.
 - Çok üşümüş kişiyi taşırken sarsma, nazik davran.
@@ -101,8 +95,8 @@ KONTROLCÜ İÇİN, KAYNAKLAR ARASINDAKİ FARKLAR:
 - Donmada 4: MEB (el ve ayak doğal pozisyonda; yumruk yapılmış el ve büzülmüş ayak açılmaya çalışılmaz; el ve ayaklar yukarı kaldırılır), NHS (şişliği azaltmak için kaldır).
 - Donmada 5: MEB (su toplamış bölgeler patlatılmaz, temiz bezle örtülür), MedlinePlus (kabarcıklara dokunma; kuru steril sargı; parmak aralarına sargı koy), NHS (hafif sargı).
 - Donmada 6: MEB (kesin istirahat, hareket ettirilmez; ısınmadan sonra hissizlik sürerse bandaj), MedlinePlus (çözülen bölgeyi olabildiğince az oynat; yeniden donmayı önlemek için sar ve sıcak tut).
-- Kendine: NHS (sürekli titreme, uyanık kalmakta zorlanma hipotermi olabilir; eller koltuk altına), MedlinePlus (çok hafif hipotermide kas egzersizi güvenli; ağır hipotermide zorlanma; alkol ve sigara dolaşımı bozar). "Ellerin sakarlaşıyorsa" MedlinePlus'ın "koordinasyon kaybı" belirtisinden.
-- Başkasına: NHS (bebekte hipotermi: dokununca soğuk, gevşek, alışılmadık sessiz ve uykulu, beslenmek istemeyebilir; yalnız yaşayan yaşlılar risk altında), MedlinePlus (vücut ısısıyla ısıtma; ağır hipotermide en az zorlanma). "Uyku tulumunun içinde sarılarak" bizim uygulama örneğimiz.
+- Kendine: bu bölüm "hipotermi-kendine.md" kartına taşındı.
+- Yardım ederken: NHS (bebekte hipotermi: dokununca soğuk, gevşek, alışılmadık sessiz ve uykulu, beslenmek istemeyebilir; yalnız yaşayan yaşlılar risk altında), MedlinePlus (vücut ısısıyla ısıtma; ağır hipotermide en az zorlanma). "Uyku tulumunun içinde sarılarak" bizim uygulama örneğimiz.
 - Yapma: NHS (sıcak banyo, sıcak su torbası, ısı lambası; ateş, radyatör; ovma; alkol), MedlinePlus (doğrudan ısı: sıcak su, ısıtıcı ped, ısı lambası, radyatör, kamp ateşi, saç kurutma makinesi; ovma, masaj; yeniden donma riski varsa çözme; alkol; hareketsiz yatanı ölü sanma), MEB (donuk bölge ovulmaz).
 - Ne zaman yardım çağır: NHS ve MedlinePlus (her hipotermi şüphesi), NHS donma (sert donmuş deri; beyaz, mavi ya da alacalı; şişlik ve his kaybı; kan ya da berrak sıvı dolu kabarcık; kararan deri), MedlinePlus donma (renk ve his çabuk geri gelmiyorsa).
 Not: Mevcut "Soğukta ısınma" kartı (hayatta kalma) belirtilerde bu karta yönlendiriyor; başlık ve kapsam ona uygun. -->

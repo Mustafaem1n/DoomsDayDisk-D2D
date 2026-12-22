@@ -2,10 +2,10 @@
 id: ilk_yardim/ciddi-kanama
 baslik: Ciddi kanama
 kategori: ilk_yardim
+kime: baskasina
 hayati: true
 anahtar_kelimeler: [kanama, kan, kesik, yaralanma, turnike, bastırma, sargı, kopma, fışkırma]
 es_anlamlilar: [kan kaybı, kan akıyor, kanıyor, kan durmuyor, kan durmuyo, kan fışkırıyor, kolu kesildi, bacağı kesildi, derin kesik, turnike nasıl yapılır, kol koptu, parmak koptu, kanamayı durdurma]
-sekmeler: [kendine, baskasina]
 kaynaklar:
   - ad: "MEB İlk Yardım (Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı, 2025, kapsamında), Kanamalar"
     url: "https://ilkyardim.meb.gov.tr/ilk-yardim-uygulamalari/kanamalar/"
@@ -48,13 +48,7 @@ surum: 1
 4. Çevir: kanama durana kadar çubuğu çevir. Kanama durunca daha fazla sıkma.
 5. Sabitle: çubuğu dönmeyecek şekilde uzva bağla.
 
-## Kendine
-- Bastır: yaranın üstüne kendi elinle, bezle, tüm gücünle bastır.
-- Yardım iste: 112'yi ara, telefonu hoparlöre al; çevredekilere seslen.
-- Otur ya da uzan: başın dönerse düşmemek için yere otur ya da uzan.
-- Turnike: kol ya da bacağına turnikeyi kendin de bağlayabilirsin. Tek elle sıkmak zordur; yakında biri varsa yardım iste.
-
-## Başkasına
+## Yardım ederken
 - Korun: eldiven tak; yoksa eline poşet geçir.
 - Yatır: yaralıyı sırt üstü yatır, sakinleştir.
 - Söyle: turnike bağlamadan önce çok acıtacağını söyle.
@@ -89,8 +83,8 @@ KONTROLCÜ İÇİN, KAYNAKLAR ARASINDA ÇELİŞKİ (ekip kararı: çelişen adı
 - Hemen yap 7: MEB (kanayan bölge dışarıda kalacak şekilde üstü örtülür; turnikenin üstüne bir şey örtülmez), St John (ambulans gelene kadar izle).
 - Turnike yoksa 1: MEB (genişlik en az 8–10 cm; ip, tel gibi kesici malzeme kullanılmaz), St John (üçgen sargı, eşarp, kravat).
 - Turnike yoksa 2–5: MEB (geniş, kuvvetli, esnemeyen sargı uzva sarılır; içinden kalem gibi sert cisim geçirilir; kanama durana kadar döndürülür; çözülmeyecek şekilde tespit edilir; kanama durduktan sonra daha fazla sıkılmaz), St John (kumaşı sar, uçları çaprazla, çubuğu düğümle bağla, kanama durana kadar çevir, çubuğu sabitle; kalem, çatal). MEB'deki "şerit yarı uzunluğunda katlanıp halkadan geçirilir" tekniği sadeleştirildi; St John'un düğüm tarifi izlendi.
-- Kendine: ERC/RCUK ilk yardımı "kendine bakım dahil" tanımlıyor. Bastırma ve 112 Hemen yap'tan. "Seslen", "otur ya da uzan", "turnikeyi kendin bağlayabilirsin, tek elle zor" bizim eklememiz; kontrolcü onaylasın.
-- Başkasına: "Korun: eldiven ya da poşet" bizim eklememiz. Yatır ve sakinleştir: MEB. Acıtacağını söyle: St John. Kopan parça: RCUK (önce kanamayı durdur; parçayı nemli temiz beze sar, temiz poşete koy, poşeti buzlu suyun içine koy; buzla doğrudan temas olmasın; parçayı yaralıyla aynı hastaneye gönder). Not düş: MEB (yapılan uygulamalar, ör. turnike, yaralının üzerine yazılır). İzle: MEB (yaşam bulguları 2–3 dakikada bir değerlendirilir); "nefes ve cevap" bizim sadeleştirmemiz.
+- Kendine: bu bölüm "ciddi-kanama-kendine.md" kartına taşındı.
+- Yardım ederken: "Korun: eldiven ya da poşet" bizim eklememiz. Yatır ve sakinleştir: MEB. Acıtacağını söyle: St John. Kopan parça: RCUK (önce kanamayı durdur; parçayı nemli temiz beze sar, temiz poşete koy, poşeti buzlu suyun içine koy; buzla doğrudan temas olmasın; parçayı yaralıyla aynı hastaneye gönder). Not düş: MEB (yapılan uygulamalar, ör. turnike, yaralının üzerine yazılır). İzle: MEB (yaşam bulguları 2–3 dakikada bir değerlendirilir); "nefes ve cevap" bizim sadeleştirmemiz.
 - Yapma 1: MEB Yaralanmalar (saplanan yabancı cisimler çıkarılmaz). "Çevresine bastır" bizim eklememiz.
 - Yapma 2: MEB "ikinci bez" tarifinden çıkarım. 3: MEB. 4: RCUK (eklem üstü değil), MEB (turnike üstü örtülmez). 5: MEB iç kanama (yiyecek ve içecek asla verilmez); dış kanamada da şok pozisyonu ve sevk öngörüldüğü için genelledik, kontrolcü onaylasın.
 - Ne zaman yardım çağır 2: MEB iç kanama (şiddetli travma, darbe, kırık sonrası; şok belirtileri; 112; üstü örtülür; hareket ettirilmez; yiyecek-içecek verilmez). "Halsiz, soluk, şaşkın" belirtileri bizim sadeleştirmemiz; MEB'deki "ayakları 30 cm kaldır" adımı karta konmadı, kontrolcü karar versin.

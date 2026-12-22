@@ -1,21 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Kaynayan su"><title>Kaynayan su</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
-</style><style>.l{stroke-width:7}.ls{stroke-width:4.5}</style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="420" fill="#0f3d6e"/><rect width="600" height="420" fill="url(#iz)"/><rect width="600" height="420" fill="url(#iz5)"/><rect class="l f" x="174.0" y="183.0" width="252.0" height="147.0" rx="8"/><line class="l" x1="136.2" y1="204.0" x2="174.0" y2="204.0"/><line class="l" x1="426.0" y1="204.0" x2="463.8" y2="204.0"/><rect class="suf" x="178.2" y="220.8" width="243.60000000000002" height="105.0"/><path class="ls" d="M225 150 c-12 -27.5 12 -38.5 0 -55.0 c-12 -27.5 12 -38.5 0 -55.0"/><path class="ls" d="M300 150 c-12 -27.5 12 -38.5 0 -55.0 c-12 -27.5 12 -38.5 0 -55.0"/><path class="ls" d="M375 150 c-12 -27.5 12 -38.5 0 -55.0 c-12 -27.5 12 -38.5 0 -55.0"/><path class="a" d="M240 385 C224.6 379.4 223.2 358.4 235.8 341.6 C237.2 354.2 244.2 357.0 242.8 336.0 C258.2 352.8 256.8 378.0 240 385Z"/><path class="a" d="M300 388 C282.4 381.6 280.8 357.6 295.2 338.4 C296.8 352.8 304.8 356.0 303.2 332.0 C320.8 351.2 319.2 380.0 300 388Z"/><path class="a" d="M360 385 C344.6 379.4 343.2 358.4 355.8 341.6 C357.2 354.2 364.2 357.0 362.8 336.0 C378.2 352.8 376.8 378.0 360 385Z"/></svg>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect width="600" height="420" fill="#cdebdf"/><circle cx="300" cy="210" r="190" fill="#a9dbc8"/><rect class="l f" x="132.0" y="195.6" width="46.2" height="29.400000000000002" rx="4" style="fill:#546e7a"/><rect class="l f" x="421.8" y="195.6" width="46.2" height="29.400000000000002" rx="4" style="fill:#546e7a"/><rect class="l f" x="174.0" y="183.0" width="252.0" height="147.0" rx="10" style="fill:#90a4ae"/><rect class="suf" x="182.39999999999998" y="220.8" width="235.20000000000002" height="100.80000000000001" rx="14.700000000000001"/><path class="duman" style="animation-delay:0.00s" d="M225 150 c-14 -27.5 14 -38.5 0 -55.0 c-14 -27.5 14 -38.5 0 -55.0"/><path class="duman" style="animation-delay:0.25s" d="M300 150 c-14 -27.5 14 -38.5 0 -55.0 c-14 -27.5 14 -38.5 0 -55.0"/><path class="duman" style="animation-delay:0.50s" d="M375 150 c-14 -27.5 14 -38.5 0 -55.0 c-14 -27.5 14 -38.5 0 -55.0"/><g transform="translate(240 385) scale(0.7)"><g class="titrek"><path d="M0 0C-32 -5 -36 -36 -12 -66C-8 -50 4 -48 3 -78C34 -52 36 -8 0 0Z" fill="#ff7a1a" stroke="#14212b" stroke-width="8.6" stroke-linejoin="round"/><path d="M0 -5C-15 -8 -15 -24 -2 -40C13 -26 15 -9 0 -5Z" fill="#ffd23f"/></g></g><g transform="translate(300 388) scale(0.8)"><g class="titrek"><path d="M0 0C-32 -5 -36 -36 -12 -66C-8 -50 4 -48 3 -78C34 -52 36 -8 0 0Z" fill="#ff7a1a" stroke="#14212b" stroke-width="7.5" stroke-linejoin="round"/><path d="M0 -5C-15 -8 -15 -24 -2 -40C13 -26 15 -9 0 -5Z" fill="#ffd23f"/></g></g><g transform="translate(360 385) scale(0.7)"><g class="titrek"><path d="M0 0C-32 -5 -36 -36 -12 -66C-8 -50 4 -48 3 -78C34 -52 36 -8 0 0Z" fill="#ff7a1a" stroke="#14212b" stroke-width="8.6" stroke-linejoin="round"/><path d="M0 -5C-15 -8 -15 -24 -2 -40C13 -26 15 -9 0 -5Z" fill="#ffd23f"/></g></g></svg>

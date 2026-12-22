@@ -2,10 +2,10 @@
 id: ilk_yardim/yanik
 baslik: Yanık
 kategori: ilk_yardim
+kime: baskasina
 hayati: true
 anahtar_kelimeler: [yanık, haşlanma, kaynar su, ateş, alev, kimyasal yanık, elektrik yanığı, kabarcık, su toplaması]
 es_anlamlilar: [elim yandı, yandım, kaynar su döküldü, sıcak su döküldü, çay döküldü, yağ sıçradı, sobaya değdi, üstü tutuştu, giysisi yandı, su topladı, kabardı, asit döküldü, çamaşır suyu değdi, elektrik çarptı, yanığa ne sürülür, yanığa diş macunu, yanığa yoğurt]
-sekmeler: [kendine, baskasina]
 kaynaklar:
   - ad: "MEB İlk Yardım (Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı, 2025, kapsamında), Yanık, Sıcak Çarpması ve Donma"
     url: "https://ilkyardim.meb.gov.tr/ilk-yardim-uygulamalari/yanik-sicak-carpmasi-ve-donma/"
@@ -53,12 +53,7 @@ surum: 1
 3. Kişiye su dökme, onu kıpırdatma.
 4. Yanığın üstünü temiz bir bezle ört, 112'yi ara. Dışarıdan küçük görünse de elektrik yanığı içeride derin olabilir.
 
-## Kendine
-- Hemen akan suyun altına gir; geç kaldıysan da soğut. İlk 3 saat içinde soğutmak hâlâ işe yarar.
-- Yüzüğünü, saatini hemen çıkar; parmakların şişince çıkmaz.
-- Yanık büyükse ya da yüzündeyse kendin araç kullanma; birinden götürmesini iste ya da 112'yi ara.
-
-## Başkasına
+## Yardım ederken
 - Sakinleştir; soğuturken yanında kal.
 - Bebek ve çocukta yalnızca yanık bölgeyi soğut, gövdesini sıcak tut; küçük görünse de doktora götür.
 - Yanık parmaklar ya da yanık bölgeler birbirine değmesin; birlikte sarma.
@@ -100,8 +95,8 @@ KONTROLCÜ İÇİN, KAYNAKLAR ARASINDAKİ FARKLAR:
 - Hemen yap 7: British Red Cross (gerekirse soğuturken 999'u ara; ambulans gelene kadar soğutmaya devam et), MEB (112).
 - Kimyasal 1: bizim eklememiz (yardım edenin korunması; ciddi kanama kartındaki eldiven ya da poşet önerisiyle aynı). Kontrolcü onaylasın. 2–4: MEB (kimyasalla teması en kısa sürede kes; en az 15–20 dakika bol tazyiksiz suyla yumuşakça yıka; giysiler çıkarılır; örtülür; 112), NHS ve MedlinePlus (kimyasal yanıkta acil yardım).
 - Elektrik 1–4: MEB (önce akım kesilir; kesilemiyorsa tahta çubuk ya da ip gibi yalıtkan bir şeyle ayrılır; ABC; su ile müdahale edilmez; hareket ettirilmez; temiz bezle örtülür; 112), MedlinePlus (kurbana doğrudan dokunma; metal olmayan bir cisimle ayır). "Şalter ya da sigorta" ve tamir kartına bağlantı bizim eklememiz. "İçeride derin olabilir" bizim açıklamamız; NHS ve MedlinePlus elektrik yanığını her zaman acil sayıyor. Bkz. not e.
-- Kendine: NHS (3 saat içinde soğut; büyük yanıkta acile kendin araç kullanarak gitme), MEB (ödem yüzünden yüzük, saat çıkarılır).
-- Başkasına: MEB (sakinleştirilir), British Red Cross (bebek ve çocukta her zaman tıbbi yardım; bütün vücudu soğutma), MEB (yanık bölgeler birlikte bandaj yapılmaz). "Gövdesini sıcak tut" bizim çıkarımımız (British Red Cross hipotermi uyarısı).
+- Kendine: bu bölüm "yanik-kendine.md" kartına taşındı.
+- Yardım ederken: MEB (sakinleştirilir), British Red Cross (bebek ve çocukta her zaman tıbbi yardım; bütün vücudu soğutma), MEB (yanık bölgeler birlikte bandaj yapılmaz). "Gövdesini sıcak tut" bizim çıkarımımız (British Red Cross hipotermi uyarısı).
 - Yapma: buz (MedlinePlus, British Red Cross); yağ, tereyağı, diş macunu, merhem, ilaç (MEB, NHS, British Red Cross, MedlinePlus); kabarcık (MEB, NHS, MedlinePlus); yapışan giysi (NHS, British Red Cross, MedlinePlus); yapışkanlı sargı (NHS); bütün vücudu soğuk suya sokma (British Red Cross, MedlinePlus); üfleme (MedlinePlus).
 - Ne zaman yardım çağır: MedlinePlus (avuç içi kadar ya da büyük; tam kat yanık beyaz ya da kararmış, uyuşuk; el, ayak, yüz, kasık, kalça, büyük eklem; kimyasal; solunum yolu belirtileri; 5 yaş altı ve 55 yaş üstünde risk yüksek; emin değilsen), NHS (çok büyük ya da derin; yüz, cinsel bölge, kalça; kimyasal ya da elektrik), British Red Cross (bebek ve çocukta her zaman), MEB (3. derecede ağrı yoktur).
 St John Ambulance 404 verdi; kullanılmadı. -->

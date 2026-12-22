@@ -16,12 +16,19 @@ Tek web uygulaması, iki görünüm:
 - **Telefondan:** Mac ile telefonu aynı ağa al (Mac'in etkin noktası ya da aynı Wi-Fi) → Mac'in IP'sini bul
   (`ipconfig getifaddr en0`) → telefonda `http://<ip>` aç.
 
+## Basit mod kart ekranı
+
+- Bölüm rengi `body` sınıfından gelir: `ilk`, `hay`, `tam` (CSS değişkenleri `--k`, `--kk`, `--ky`).
+- Her ekran 720×1280'e kaydırmadan sığar: metin uzunsa `sigdir()` önce yazıyı biraz küçültür, sonra çizimi alçaltır.
+- "Sonraki" düğmesinde sıradaki adımın adı yazar; ilerleme çubuğu bölümlere göre öbeklenir.
+- Kaynaklar tek satırdır, dokununca tamamı açılır. TASLAK uyarısı ve "Kontrol eden" her zaman görünür.
+
 ## Yapılacaklar
 
 ### Aşama 1
 - [x] Basit mod iskeleti: 6 kutucuk, durum çubuğu, sahte tuş kısayolları, kablo çekildi uyarısı
 - [ ] Kutucuklardan kart listelerine ve karta geçiş (≤ 3 dokunuş)
-- [ ] Kart görünümü: uyarı kutusu, adımlar, "Kendine / Başkasına" sekmeleri, kaynak, kontrol eden
+- [ ] Kart görünümü: uyarı kutusu, adımlar, "Kendine uygulanır / Başkasına uygulanır" etiketi (ana sayfada İlk yardım: Kendime | Başkasına), kaynak, kontrol eden
 - [ ] Tam mod: arama kutusu → `/api/arama` sonuçları
 - [ ] Telefonla bağlantı testi (etkin nokta üzerinden `http://<ip>`)
 

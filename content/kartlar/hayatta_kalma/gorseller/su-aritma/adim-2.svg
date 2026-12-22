@@ -1,21 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Bulanık su temiz bir bezden süzülerek tencereye akıtılıyor"><title>Bulanık su temiz bir bezden süzülerek tencereye akıtılıyor</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
-</style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M120 70 L210 70 L230 150 L140 150 Z"/><path class="su" d="M210 150 Q236 170 250 200"/><line class="l" x1="220" y1="200" x2="400" y2="200"/><path class="l" d="M220 200 Q310.0 240 400 200"/><path class="su" d="M285 236 v14"/><path class="su" d="M310 236 v14"/><path class="su" d="M335 236 v14"/><rect class="l f" x="250.0" y="250.0" width="120.0" height="70.0" rx="8"/><line class="l" x1="232.0" y1="260.0" x2="250.0" y2="260.0"/><line class="l" x1="370.0" y1="260.0" x2="388.0" y2="260.0"/><rect class="suf" x="252.0" y="268.0" width="116.0" height="50.0"/><line class="ls" x1="330" y1="222" x2="400" y2="150"/><circle cx="330" cy="222" r="4" fill="#e9f3ff"/><text x="408" y="156" class="t" text-anchor="start">temiz bez / tülbent</text><text x="150" y="50" class="ts" text-anchor="middle">bulanık su</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="446.8" y="348" width="139.2" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="458.8" y="369" class="ts">ADIM 2 · SÜZ</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Bulanık su temiz bezden süzülüyor, altta duru su birikiyor"><title>Bulanık su temiz bezden süzülüyor, altta duru su birikiyor</title><style>
+.c{stroke:#14212b;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
+.i{stroke:#14212b;stroke-width:4.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.y{font:900 40px system-ui,-apple-system,"Segoe UI",sans-serif;fill:#14212b}
+.bas{animation:bas 1.5s ease-in-out infinite}@keyframes bas{0%,100%{transform:translateY(-9px)}45%,65%{transform:translateY(0)}}
+.in{animation:in 2.4s ease-in-out infinite}@keyframes in{0%,15%{transform:translateY(-26px)}55%,100%{transform:translateY(0)}}
+.kay{animation:kay 1.5s ease-in infinite}@keyframes kay{0%{transform:translateY(24px);opacity:0}40%{opacity:1}100%{transform:translateY(-34px);opacity:0}}
+.tit{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}@keyframes tit{to{transform:scale(1.06,.93)}}
+.vana{animation:vana 3.2s ease-in-out infinite;transform-origin:300px 262px}@keyframes vana{0%,18%{transform:rotate(90deg)}50%,100%{transform:rotate(0)}}
+.don{animation:don 2.6s ease-in-out infinite;transform-origin:212px 206px}@keyframes don{0%{transform:rotate(-38deg)}60%,100%{transform:rotate(0)}}
+.son{animation:son 3.2s ease-in-out infinite}@keyframes son{0%,45%{opacity:0}56%,100%{opacity:1}}
+.nab{animation:nab 1.4s ease-out infinite}@keyframes nab{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="600" height="420" fill="#cdebdf"/><circle cx="320" cy="215" r="190" fill="#a9dbc8"/><g transform="translate(214 84) rotate(62)"><path class="c" d="M-70 0H70L54 128H-54Z" fill="#4f8fb0" /><ellipse class="c" cx="0" cy="0" rx="70" ry="20" fill="#a98a55"/></g><path d="M240 140C296 126 318 160 320 214" stroke="#14212b" stroke-width="43" fill="none" stroke-linecap="round"/><path d="M238 138C296 126 318 160 320 218" stroke="#a98a55" stroke-width="30" fill="none" stroke-linecap="round"/><circle cx="262" cy="138" r="5" fill="#6b4f25"/><circle cx="292" cy="146" r="5" fill="#6b4f25"/><circle cx="310" cy="168" r="5" fill="#6b4f25"/><circle cx="318" cy="194" r="5" fill="#6b4f25"/><rect class="c" x="180" y="240" width="280" height="160" rx="22" fill="#90a4ae" /><path d="M190 316H450V378q0 14 -14 14H204q-14 0 -14 -14z" fill="#4db5e8"/><path d="M190 316H450" stroke="#fff" stroke-width="6"/><path class="kay" style="animation-direction:reverse;animation-delay:0.0s" d="M286 284c9 13 8 20 0 20s-9 -7 0 -20z" fill="#2a93cc"/><path class="kay" style="animation-direction:reverse;animation-delay:0.35s" d="M320 284c9 13 8 20 0 20s-9 -7 0 -20z" fill="#2a93cc"/><path class="kay" style="animation-direction:reverse;animation-delay:0.7s" d="M354 284c9 13 8 20 0 20s-9 -7 0 -20z" fill="#2a93cc"/><path class="c" d="M150 232C220 226 260 286 320 286C380 286 420 226 490 232L500 282L470 256C430 262 390 304 320 304C250 304 210 262 170 256L140 282Z" fill="#ffffff" /><ellipse cx="320" cy="262" rx="56" ry="15" fill="#a98a55"/><circle cx="288" cy="262" r="5" fill="#6b4f25"/><circle cx="306" cy="268" r="5" fill="#6b4f25"/><circle cx="330" cy="260" r="5" fill="#6b4f25"/><circle cx="350" cy="266" r="5" fill="#6b4f25"/></svg>

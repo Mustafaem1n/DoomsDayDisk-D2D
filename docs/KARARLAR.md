@@ -31,6 +31,8 @@
 | Tarih | Karar | Gerekçe | Kim |
 |---|---|---|---|
 | | Kart formatı (content/KART_FORMATI.md) kabul edildi | | |
+| 2026-12-09 | İlk yardım kartları kime uygulandığına göre ayrıldı: kendine ve başkasına ayrı kartlar; kart içi sekmeler kaldırıldı; ana sayfada İlk yardım kutusu "Kendime / Başkasına" diye ikiye bölündü | Kendine uygulanan ilk yardım (ör. tek elle turnike) başkasına uygulanandan farklı; panikte tek dokunuşla doğru adımlar | Ekip |
+| 2026-12-22 | Kartların görünümü yenilendi: her bölümün kendi rengi (ilk yardım kırmızı, hayatta kalma yeşil, tamir sarı), lacivert blueprint çizimler yerine düz renkli çizimler, büyük fiil + ana cümle + kısa maddeler, "Sonraki" düğmesinde sıradaki adımın adı. Kart metinleri değişmedi | Panikte bir bakışta anlaşılsın, daha ilgi çekici olsun. Çizimler de metin gibi kontrol edilecek | |
 | | | | |
 
 ## D. Donanım karar noktaları (Bölüm 7)

@@ -2,10 +2,10 @@
 id: ilk_yardim/bilinc-kaybi
 baslik: Bilinç kaybı ve yan yatış
 kategori: ilk_yardim
+kime: baskasina
 hayati: true
 anahtar_kelimeler: [bilinç kaybı, bayılma, baygın, yan yatış, kurtarma pozisyonu, derlenme pozisyonu, koma, sara, nöbet, havale, şeker düşmesi]
 es_anlamlilar: [bayıldı, kendinden geçti, ayılmıyor, cevap vermiyor, tepki vermiyor, yerde yatıyor, gözünü açmıyor, sara krizi, kasılıyor, köpük, şekeri düştü, başım dönüyor, gözüm kararıyor, bayılacak gibiyim, yan yatırma, koma pozisyonu]
-sekmeler: [kendine, baskasina]
 kaynaklar:
   - ad: "MEB İlk Yardım (Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı, 2025, kapsamında), Bilinç Bozuklukları"
     url: "https://ilkyardim.meb.gov.tr/ilk-yardim-uygulamalari/bilinc-bozukluklari/"
@@ -70,12 +70,7 @@ surum: 1
 - Tutma, bağlamaya çalışma; kilitlenen çenesini açmaya, ağzına bir şey sokmaya çalışma.
 - Nöbet bitince nefes alıyorsa yan yatır; 112'yi ara.
 
-## Kendine
-- Başın dönüyor, gözün kararıyorsa hemen uzan, ayaklarını yükselt; uzanamıyorsan otur, başını dizlerinin arasına eğ.
-- Şeker hastasıysan hemen şeker ya da şekerli bir şey al.
-- Düzelince yavaş kalk; ani kalkış yeniden bayıltabilir.
-
-## Başkasına
+## Yardım ederken
 - Etraftaki kalabalığı uzaklaştır, hava alsın.
 - Yan yatış 30 dakikadan uzun sürerse öbür yanına çevir.
 - Yardım gelene kadar yanından ayrılma.
@@ -117,8 +112,8 @@ KONTROLCÜ İÇİN, KAYNAKLAR ARASINDAKİ FARKLAR:
 - Bayılmada: MEB (sırtüstü yatırılıp ayaklar 30 cm kaldırılır; sıkan giysiler gevşetilir; meraklılar uzaklaştırılır; iyi hissedene kadar dinlenir), MedlinePlus (ayakları yaklaşık 30 cm kaldır; bir dakika içinde kendine gelmezse 911).
 - Şeker hastasıysa: MEB (bilinci yerinde ve kusmuyorsa şeker ya da şekerli içecek; 15–20 dakikada geçmezse yardım; bilinci yoksa kurtarma pozisyonu ve 112), RCUK/ERC (uyanık ve yutabiliyorsa glikoz ya da şekerli içecek; 15 dakikada düzelmezse tekrar; düzelmezse ya da bilinç kapanırsa 999; bilinci kapalıya ağızdan şeker verme, yan yatış), MedlinePlus (kendine gelince tatlı bir şey ver). Bkz. not f.
 - Nöbet: MEB sara krizi (kriz kendi sürecine bırakılır; bağlanmaz; kilitlenmiş çene açılmaz; ağızdan bir şey verilmez, koklatılmaz; başın altına yumuşak malzeme; tehlikeli eşyalar kaldırılır; sıkan giysiler gevşetilir; kusmaya karşı tedbir; 112). "Nöbet bitince yan yatır" bizim bağlantımız (MEB "kusmaya karşı tedbir" ve kartın yan yatış adımları); kontrolcü onaylasın. Bkz. not e.
-- Kendine: MEB (baş dönmesinde sırtüstü uzan, ayaklar 30 cm; aniden ayağa kalkmak bayılma nedenleri arasında), MedlinePlus (bayılacak gibiysen uzan ya da otur, başını dizlerinin arasına eğ). "Şeker hastasıysan şeker al" MEB ve RCUK/ERC'nin uyarlaması.
-- Başkasına: MEB (meraklılar uzaklaştırılır; yanında beklenir), St John Ambulance (30 dakikadan uzun kalırsa öbür yana çevir).
+- Kendine: bu bölüm "bayilma-kendine.md" ("Bayılacak gibiysen") kartına taşındı.
+- Yardım ederken: MEB (meraklılar uzaklaştırılır; yanında beklenir), St John Ambulance (30 dakikadan uzun kalırsa öbür yana çevir).
 - Yapma: MedlinePlus (bilinci kapalıya yiyecek içecek verme; yastık koyma; tokat atma, su çarpma; yalnız bırakma), RCUK/ERC (bilinci kapalıya ağızdan şeker verme), MEB sara (yabancı madde kullanılmaz, koklatılmaz). "Kolonya, soğan" bizim örneğimiz. Son madde RCUK/ERC (hırıltılı nefes).
 - Ne zaman yardım çağır: MedlinePlus (bir dakikada kendine gelmiyorsa; düştü ya da yaralandı, kanıyor; şeker hastası; nöbet; altını kaçırma; nefes yok; hamile; 50 yaş üstü; kendine gelince göğüs ağrısı, baskı, çarpıntı; konuşamıyor, göremiyor, kol bacak oynatamıyor), MEB (112).
 NHS'in yan yatış adresi St John Ambulance sayfasına yönlendiriyor; kaynak olarak St John Ambulance yazıldı. -->
