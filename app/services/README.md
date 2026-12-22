@@ -1,6 +1,6 @@
 # app/services/ — Servisler
 
-Her dosya bir servis. Şu an yalnızca **ne yapacaklarını anlatan taslaklar**. Her servis bir FastAPI
+Her dosya bir servis. `kartlar.py` ve `arama.py` çalışıyor; diğerleri **ne yapacaklarını anlatan taslaklar**. Her servis bir FastAPI
 `APIRouter` olarak yazılıp [../main.py](../main.py) içinde `include_router` ile eklenecek.
 
 | Dosya | Aşama | Bağımlılık | Kabul kriteri |
@@ -13,6 +13,11 @@ Her dosya bir servis. Şu an yalnızca **ne yapacaklarını anlatan taslaklar**.
 | [ilaclar.py](ilaclar.py) | 3 | `content/ilaclar/` | "parol" → parasetamol, doz yok |
 | [wikipedia.py](wikipedia.py) | 3 | kiwix-serve | Asistan bulamazsa Wikipedia'ya bakıyor |
 | [hayattayim.py](hayattayim.py) | 3 | SQLite | Tam adla arama, silme kodu, 30 gün |
+
+## Arama yanlış kart getirirse
+
+Önce kartın `anahtar_kelimeler` ya da `es_anlamlilar` alanına insanların yazacağı sözü ekleyin; genel bir eş anlamlıysa
+`content/sozluk/es_anlamlilar.yaml` dosyasına. Dizin kendiliğinden yenilenir. Sonra sorguyu `app/tests/test_arama.py` içine yazın.
 
 ## Yeni servis eklerken şablon
 

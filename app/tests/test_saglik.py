@@ -1,3 +1,5 @@
+import re
+
 from fastapi.testclient import TestClient
 
 from app.main import app
@@ -27,3 +29,9 @@ def test_kablo_cekildi_senaryosu():
 def test_ana_sayfalar_aciliyor():
     assert istemci.get("/").status_code == 200
     assert istemci.get("/basit/").status_code == 200
+
+
+def test_arayuzler_dis_kaynak_kullanmiyor():
+    """Cihaz internetsiz: sayfalar dışarıdan font, betik ya da görsel istememeli."""
+    for yol in ("/", "/basit/"):
+        assert not re.search(r"""(?:src|href)=["'](?:https?:)?//|url\(["']?https?:|@import""", istemci.get(yol).text)

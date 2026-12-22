@@ -53,6 +53,20 @@ def tum_kartlar() -> list:
     return kartlar
 
 
+def ozet(k: dict) -> dict:
+    """Kartın listede ve arama sonucunda görünen alanları."""
+    kat, ad = k["id"].split("/", 1)
+    return {
+        "kategori": kat,
+        "ad": ad,
+        "baslik": k["baslik"],
+        "durum": k.get("durum", "taslak"),
+        "hayati": bool(k.get("hayati")),
+        "kime": k.get("kime"),
+        "ikon": (_kok() / kat / "gorseller" / ad / "ikon.svg").is_file(),
+    }
+
+
 @router.get("")
 def listele(kategori: Optional[str] = None, kime: Optional[str] = None):
     if kime is not None and kime not in KIMLER:
@@ -63,16 +77,7 @@ def listele(kategori: Optional[str] = None, kime: Optional[str] = None):
             continue
         if kime and k.get("kime") != kime:
             continue
-        kat, ad = k["id"].split("/", 1)
-        sonuc.append({
-            "kategori": kat,
-            "ad": ad,
-            "baslik": k["baslik"],
-            "durum": k.get("durum", "taslak"),
-            "hayati": bool(k.get("hayati")),
-            "kime": k.get("kime"),
-            "ikon": (_kok() / kat / "gorseller" / ad / "ikon.svg").is_file(),
-        })
+        sonuc.append(ozet(k))
     return sonuc
 
 
