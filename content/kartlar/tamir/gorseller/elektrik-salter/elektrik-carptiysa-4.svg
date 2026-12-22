@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="112 aranıyor; kişi nefes almıyorsa hemen söylenir"><title>112 aranıyor; kişi nefes almıyorsa hemen söylenir</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="112 aranıyor; kişi nefes almıyorsa hemen söylenir"><title>112 aranıyor; kişi nefes almıyorsa hemen söylenir</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><rect class="l f" x="158.8" y="64.0" width="122.4" height="216.0" rx="10"/><line class="ls" x1="202.0" y1="262.0" x2="238.0" y2="262.0"/><text x="220" y="186.39999999999998" class="tb" text-anchor="middle">112</text><path class="ls" d="M303.0 147.9 A26 26 0 0 1 303.0 192.1"/><path class="ls" d="M311.0 134.3 A42 42 0 0 1 311.0 205.7"/><path class="ls" d="M319.0 120.7 A58 58 0 0 1 319.0 219.3"/><text x="450" y="160" class="t" text-anchor="middle">nefes almıyorsa</text><text x="450" y="190" class="t" text-anchor="middle">hemen söyle</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="398.8" y="348" width="187.2" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="410.8" y="369" class="ts">ÇARPTIYSA 4 · ARA</text></svg>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#ffe9a6"/><circle cx="300" cy="210" r="190" fill="#ffd763"/><g class="sahne" transform="translate(-124.7 -74.2) scale(1.676)"><rect class="l f" x="155.2" y="60.400000000000006" width="129.6" height="219.6" rx="21.6" style="fill:#14212b"/><rect class="" x="166.0" y="74.79999999999998" width="108.0" height="176.4" rx="9.0" style="fill:#0e7a3a"/><text x="220" y="143.2" text-anchor="middle" style="font:900 52px system-ui,-apple-system,sans-serif;fill:#fff;stroke:none">112</text><circle class="" cx="220" cy="200.8" r="30.6" style="fill:#fff"/><path transform="translate(198.4 179.2) scale(1.8)" d="M4 3c0 -5 6 -5 7 -2l1 5c0 2 -3 3 -2 5c2 4 4 5 7 7c2 1 3 -3 5 -2l4 2c3 2 2 7 -3 7c-10 0 -19 -11 -19 -22z" fill="#0e7a3a"/><path class="ses" style="animation-delay:0.0s" d="M303.0 147.9 A26 26 0 0 1 303.0 192.1"/><path class="ses" style="animation-delay:0.2s" d="M312.0 132.6 A44 44 0 0 1 312.0 207.4"/><path class="ses" style="animation-delay:0.4s" d="M321.0 117.30000000000001 A62 62 0 0 1 321.0 222.7"/></g></svg>

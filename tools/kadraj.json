@@ -1,0 +1,2402 @@
+{
+"hayatta_kalma/afet-cantasi/adim-1": [
+0.911,
+26.7,
+97.1
+],
+"hayatta_kalma/afet-cantasi/adim-2": [
+0.911,
+26.7,
+97.1
+],
+"hayatta_kalma/afet-cantasi/adim-3": [
+0.911,
+26.7,
+97.1
+],
+"hayatta_kalma/afet-cantasi/adim-4": [
+0.911,
+26.7,
+28.8
+],
+"hayatta_kalma/afet-cantasi/adim-5": [
+0.91,
+26.7,
+29.0
+],
+"hayatta_kalma/afet-cantasi/adim-6": [
+0.911,
+26.7,
+97.1
+],
+"hayatta_kalma/afet-cantasi/adim-7": [
+0.911,
+26.7,
+28.8
+],
+"hayatta_kalma/afet-cantasi/uyari": [
+1.133,
+-5.0,
+34.9
+],
+"hayatta_kalma/ates-yakma/adim-1": [
+0.975,
+5.5,
+88.7
+],
+"hayatta_kalma/ates-yakma/adim-2": [
+1.019,
+2.6,
+49.7
+],
+"hayatta_kalma/ates-yakma/adim-3": [
+0.911,
+26.7,
+97.1
+],
+"hayatta_kalma/ates-yakma/adim-4": [
+1.75,
+-32.5,
+-136.9
+],
+"hayatta_kalma/ates-yakma/adim-5": [
+1.127,
+9.3,
+30.7
+],
+"hayatta_kalma/ates-yakma/adim-6": [
+0.986,
+4.3,
+66.1
+],
+"hayatta_kalma/ates-yakma/uyari": [
+1.197,
+-59.2,
+-8.5
+],
+"hayatta_kalma/deprem-aninda/adim-1": [
+1.75,
+-228.1,
+-120.5
+],
+"hayatta_kalma/deprem-aninda/adim-2": [
+1.75,
+-199.9,
+-120.5
+],
+"hayatta_kalma/deprem-aninda/adim-3": [
+1.388,
+-194.5,
+-22.8
+],
+"hayatta_kalma/deprem-aninda/adim-4": [
+1.049,
+-4.3,
+68.7
+],
+"hayatta_kalma/deprem-aninda/adim-5": [
+0.965,
+7.6,
+64.2
+],
+"hayatta_kalma/deprem-aninda/adim-6": [
+0.911,
+26.7,
+28.8
+],
+"hayatta_kalma/deprem-aninda/adim-7": [
+0.957,
+-1.8,
+93.6
+],
+"hayatta_kalma/deprem-aninda/disaridaysan": [
+1.031,
+-3.8,
+63.3
+],
+"hayatta_kalma/enkaz-altinda/adim-1": [
+1.226,
+-71.1,
+11.3
+],
+"hayatta_kalma/enkaz-altinda/adim-2": [
+0.906,
+-14.7,
+-5.6
+],
+"hayatta_kalma/enkaz-altinda/adim-3": [
+0.945,
+16.6,
+4.6
+],
+"hayatta_kalma/enkaz-altinda/adim-4": [
+1.75,
+-201.6,
+-86.5
+],
+"hayatta_kalma/enkaz-altinda/adim-5": [
+1.75,
+-370.2,
+-88.2
+],
+"hayatta_kalma/enkaz-altinda/adim-6": [
+1.144,
+-47.1,
+20.0
+],
+"hayatta_kalma/enkaz-altinda/uyari": [
+1.052,
+13.5,
+42.7
+],
+"hayatta_kalma/gecici-barinak/adim-1": [
+1.029,
+-23.3,
+54.0
+],
+"hayatta_kalma/gecici-barinak/adim-2": [
+0.971,
+-9.8,
+80.0
+],
+"hayatta_kalma/gecici-barinak/adim-3": [
+1.19,
+-139.0,
+18.9
+],
+"hayatta_kalma/gecici-barinak/adim-4": [
+1.238,
+-71.3,
+5.5
+],
+"hayatta_kalma/gecici-barinak/adim-5": [
+1.13,
+13.8,
+35.5
+],
+"hayatta_kalma/gecici-barinak/adim-6": [
+1.185,
+-54.2,
+20.3
+],
+"hayatta_kalma/gecici-barinak/uyari": [
+0.975,
+22.0,
+78.9
+],
+"hayatta_kalma/karbonmonoksit/adim-1": [
+1.034,
+4.9,
+20.8
+],
+"hayatta_kalma/karbonmonoksit/adim-2": [
+1.337,
+-51.5,
+-46.9
+],
+"hayatta_kalma/karbonmonoksit/adim-3": [
+0.932,
+8.6,
+72.3
+],
+"hayatta_kalma/karbonmonoksit/adim-4": [
+1.676,
+-133.1,
+-74.2
+],
+"hayatta_kalma/karbonmonoksit/adim-5": [
+1.017,
+-8.0,
+67.1
+],
+"hayatta_kalma/karbonmonoksit/korun-1": [
+1.019,
+-3.0,
+56.4
+],
+"hayatta_kalma/karbonmonoksit/korun-2": [
+1.235,
+-70.5,
+-18.5
+],
+"hayatta_kalma/karbonmonoksit/korun-3": [
+1.042,
+-3.6,
+49.7
+],
+"hayatta_kalma/karbonmonoksit/korun-4": [
+1.37,
+-7.4,
+-23.2
+],
+"hayatta_kalma/karbonmonoksit/korun-5": [
+1.122,
+-67.9,
+15.7
+],
+"hayatta_kalma/karbonmonoksit/korun-6": [
+1.276,
+-142.8,
+-30.8
+],
+"hayatta_kalma/karbonmonoksit/uyari": [
+1.09,
+-26.7,
+25.1
+],
+"hayatta_kalma/kene-yilan-akrep/adim-1": [
+1.097,
+-74.3,
+32.1
+],
+"hayatta_kalma/kene-yilan-akrep/adim-2": [
+1.198,
+-63.7,
+18.6
+],
+"hayatta_kalma/kene-yilan-akrep/adim-3": [
+1.676,
+-230.9,
+-63.8
+],
+"hayatta_kalma/kene-yilan-akrep/adim-4": [
+1.301,
+-90.4,
+-39.2
+],
+"hayatta_kalma/kene-yilan-akrep/akrep-sokarsa-1": [
+1.139,
+-18.1,
+31.2
+],
+"hayatta_kalma/kene-yilan-akrep/akrep-sokarsa-2": [
+1.034,
+6.4,
+22.7
+],
+"hayatta_kalma/kene-yilan-akrep/akrep-sokarsa-3": [
+1.045,
+-14.7,
+37.0
+],
+"hayatta_kalma/kene-yilan-akrep/akrep-sokarsa-4": [
+1.069,
+5.8,
+-7.7
+],
+"hayatta_kalma/kene-yilan-akrep/uyari": [
+0.891,
+33.4,
+51.2
+],
+"hayatta_kalma/kene-yilan-akrep/yilan-isirirsa-1": [
+1.534,
+-152.8,
+-92.8
+],
+"hayatta_kalma/kene-yilan-akrep/yilan-isirirsa-2": [
+1.75,
+-196.9,
+-138.0
+],
+"hayatta_kalma/kene-yilan-akrep/yilan-isirirsa-3": [
+1.333,
+-25.3,
+-8.3
+],
+"hayatta_kalma/kene-yilan-akrep/yilan-isirirsa-4": [
+1.034,
+-14.2,
+61.6
+],
+"hayatta_kalma/kene-yilan-akrep/yilan-isirirsa-5": [
+1.236,
+-139.4,
+-13.6
+],
+"hayatta_kalma/orman-yangini/adim-1": [
+1.032,
+26.0,
+42.4
+],
+"hayatta_kalma/orman-yangini/adim-2": [
+0.971,
+12.1,
+60.8
+],
+"hayatta_kalma/orman-yangini/adim-3": [
+1.224,
+-134.3,
+17.1
+],
+"hayatta_kalma/orman-yangini/adim-4": [
+1.248,
+-85.5,
+-9.9
+],
+"hayatta_kalma/orman-yangini/adim-5": [
+1.008,
+-10.2,
+49.5
+],
+"hayatta_kalma/orman-yangini/adim-6": [
+1.337,
+-25.5,
+-12.4
+],
+"hayatta_kalma/orman-yangini/dumanli-bolgedeysen": [
+1.104,
+-31.2,
+20.8
+],
+"hayatta_kalma/orman-yangini/uyari": [
+0.922,
+30.8,
+75.3
+],
+"hayatta_kalma/sel-aninda/adim-1": [
+0.842,
+34.5,
+99.4
+],
+"hayatta_kalma/sel-aninda/adim-2": [
+1.318,
+-243.5,
+7.4
+],
+"hayatta_kalma/sel-aninda/adim-3": [
+0.911,
+26.7,
+97.1
+],
+"hayatta_kalma/sel-aninda/adim-4": [
+0.817,
+34.2,
+106.8
+],
+"hayatta_kalma/sel-aninda/adim-5": [
+0.975,
+-2.3,
+70.7
+],
+"hayatta_kalma/sel-aninda/sel-gectikten-sonra": [
+0.911,
+26.7,
+97.1
+],
+"hayatta_kalma/sel-aninda/uyari": [
+0.996,
+36.5,
+22.0
+],
+"hayatta_kalma/soguk-isinma/adim-1": [
+1.224,
+-156.5,
+-21.1
+],
+"hayatta_kalma/soguk-isinma/adim-2": [
+1.75,
+-225.0,
+-156.5
+],
+"hayatta_kalma/soguk-isinma/adim-3": [
+1.185,
+-55.4,
+3.9
+],
+"hayatta_kalma/soguk-isinma/adim-4": [
+1.132,
+-80.7,
+12.3
+],
+"hayatta_kalma/soguk-isinma/adim-5": [
+1.183,
+-60.0,
+20.8
+],
+"hayatta_kalma/soguk-isinma/adim-6": [
+1.116,
+2.8,
+39.4
+],
+"hayatta_kalma/soguk-isinma/adim-7": [
+1.303,
+-76.9,
+18.2
+],
+"hayatta_kalma/soguk-isinma/uyari": [
+0.947,
+23.1,
+49.7
+],
+"hayatta_kalma/su-aritma/adim-1": [
+0.847,
+46.0,
+185.8
+],
+"hayatta_kalma/su-aritma/adim-3": [
+1.518,
+-244.6,
+-64.4
+],
+"hayatta_kalma/su-aritma/adim-5": [
+1.664,
+-290.1,
+-104.3
+],
+"hayatta_kalma/su-aritma/adim-6": [
+1.148,
+-5.8,
+-6.5
+],
+"hayatta_kalma/su-aritma/kaynatamiyorsan-camasir-suyuyla-1": [
+1.225,
+-86.0,
+-6.1
+],
+"hayatta_kalma/su-aritma/kaynatamiyorsan-camasir-suyuyla-2": [
+1.208,
+-65.7,
+-4.4
+],
+"hayatta_kalma/su-aritma/kaynatamiyorsan-camasir-suyuyla-3": [
+1.034,
+-6.0,
+21.9
+],
+"hayatta_kalma/su-aritma/kaynatamiyorsan-camasir-suyuyla-4": [
+1.374,
+-244.7,
+-16.2
+],
+"hayatta_kalma/su-aritma/kaynatamiyorsan-camasir-suyuyla-5": [
+1.613,
+-183.8,
+-86.0
+],
+"hayatta_kalma/tuvalet-hijyen/adim-1": [
+0.924,
+21.7,
+74.9
+],
+"hayatta_kalma/tuvalet-hijyen/adim-2": [
+1.206,
+-73.6,
+14.4
+],
+"hayatta_kalma/tuvalet-hijyen/adim-3": [
+1.53,
+-148.0,
+-102.3
+],
+"hayatta_kalma/tuvalet-hijyen/adim-4": [
+0.907,
+8.6,
+53.1
+],
+"hayatta_kalma/tuvalet-hijyen/adim-5": [
+1.416,
+-141.0,
+-68.1
+],
+"hayatta_kalma/tuvalet-hijyen/adim-6": [
+0.941,
+21.6,
+79.1
+],
+"hayatta_kalma/tuvalet-hijyen/adim-7": [
+1.179,
+-52.7,
+-19.6
+],
+"hayatta_kalma/tuvalet-hijyen/uyari": [
+0.961,
+44.2,
+45.1
+],
+"hayatta_kalma/yardim-sinyali/adim-1": [
+1.233,
+-77.8,
+24.2
+],
+"hayatta_kalma/yardim-sinyali/adim-2": [
+1.723,
+-140.0,
+-113.8
+],
+"hayatta_kalma/yardim-sinyali/adim-3": [
+0.909,
+15.8,
+24.3
+],
+"hayatta_kalma/yardim-sinyali/adim-4": [
+1.058,
+1.8,
+64.7
+],
+"hayatta_kalma/yardim-sinyali/adim-5": [
+1.225,
+-1.7,
+18.6
+],
+"hayatta_kalma/yardim-sinyali/adim-6": [
+1.201,
+-151.0,
+42.5
+],
+"hayatta_kalma/yardim-sinyali/adim-7": [
+1.066,
+-20.8,
+52.1
+],
+"hayatta_kalma/yardim-sinyali/uyari": [
+1.052,
+-37.6,
+34.4
+],
+"hayatta_kalma/yiyecek-saklama/adim-1": [
+1.021,
+-6.6,
+28.7
+],
+"hayatta_kalma/yiyecek-saklama/adim-2": [
+0.946,
+15.5,
+75.2
+],
+"hayatta_kalma/yiyecek-saklama/adim-3": [
+1.117,
+-39.7,
+28.0
+],
+"hayatta_kalma/yiyecek-saklama/adim-5": [
+1.049,
+-4.0,
+31.6
+],
+"hayatta_kalma/yiyecek-saklama/adim-6": [
+1.106,
+-26.9,
+22.7
+],
+"hayatta_kalma/yiyecek-saklama/adim-7": [
+1.099,
+-19.3,
+33.7
+],
+"hayatta_kalma/yiyecek-saklama/bunlari-at": [
+0.95,
+6.9,
+52.3
+],
+"hayatta_kalma/yiyecek-saklama/evde-elektrik-kesildiyse": [
+0.958,
+7.7,
+60.1
+],
+"hayatta_kalma/yiyecek-saklama/kuru-yiyecegi-sakla-3": [
+1.045,
+-46.9,
+28.4
+],
+"hayatta_kalma/yiyecek-saklama/kuru-yiyecegi-sakla-4": [
+1.091,
+-27.3,
+-19.3
+],
+"hayatta_kalma/yiyecek-saklama/kuru-yiyecegi-sakla-5": [
+1.397,
+-189.1,
+-94.0
+],
+"hayatta_kalma/yiyecek-saklama/uyari": [
+1.063,
+-3.2,
+41.0
+],
+"hayatta_kalma/yon-bulma/adim-1": [
+1.347,
+-133.4,
+6.6
+],
+"hayatta_kalma/yon-bulma/adim-2": [
+1.265,
+28.8,
+-7.7
+],
+"hayatta_kalma/yon-bulma/adim-3": [
+1.427,
+-211.8,
+-59.3
+],
+"hayatta_kalma/yon-bulma/adim-4": [
+1.33,
+-123.1,
+-56.4
+],
+"hayatta_kalma/yon-bulma/adim-5": [
+1.203,
+-1.3,
+68.4
+],
+"hayatta_kalma/yon-bulma/adim-6": [
+1.11,
+0.7,
+59.3
+],
+"hayatta_kalma/yon-bulma/akrep-yelkovanli-saatle": [
+1.025,
+-22.7,
+39.2
+],
+"hayatta_kalma/yon-bulma/gece-kutup-yildizi": [
+1.08,
+-6.8,
+5.3
+],
+"hayatta_kalma/yon-bulma/uyari": [
+1.3,
+-90.0,
+24.3
+],
+"ilk_yardim/bayilma-kendine/adim-1": [
+1.312,
+-45.2,
+-24.8
+],
+"ilk_yardim/bayilma-kendine/adim-2": [
+1.012,
+-9.1,
+58.4
+],
+"ilk_yardim/bayilma-kendine/adim-3": [
+1.75,
+-189.6,
+-126.0
+],
+"ilk_yardim/bayilma-kendine/adim-4": [
+1.38,
+46.2,
+-16.4
+],
+"ilk_yardim/bayilma-kendine/adim-5": [
+1.75,
+-116.7,
+-108.4
+],
+"ilk_yardim/bayilma-kendine/adim-6": [
+1.258,
+-84.4,
+-9.1
+],
+"ilk_yardim/bayilma-kendine/adim-7": [
+1.016,
+20.0,
+57.4
+],
+"ilk_yardim/bayilma-kendine/bayildiysan": [
+1.171,
+-79.9,
+12.3
+],
+"ilk_yardim/bayilma-kendine/hamileysen": [
+1.102,
+0.9,
+46.2
+],
+"ilk_yardim/bayilma-kendine/uyari": [
+1.012,
+-9.1,
+58.4
+],
+"ilk_yardim/bilinc-kaybi/adim-1": [
+1.091,
+-31.6,
+35.6
+],
+"ilk_yardim/bilinc-kaybi/adim-2": [
+1.75,
+-77.4,
+-155.5
+],
+"ilk_yardim/bilinc-kaybi/adim-3": [
+1.312,
+-45.2,
+-28.6
+],
+"ilk_yardim/bilinc-kaybi/adim-4": [
+1.102,
+22.9,
+-41.1
+],
+"ilk_yardim/bilinc-kaybi/adim-5": [
+1.088,
+-34.6,
+67.4
+],
+"ilk_yardim/bilinc-kaybi/adim-6": [
+1.054,
+-10.5,
+46.4
+],
+"ilk_yardim/bilinc-kaybi/adim-7": [
+1.75,
+-43.4,
+-51.5
+],
+"ilk_yardim/bilinc-kaybi/bayilmada": [
+1.012,
+-9.1,
+58.4
+],
+"ilk_yardim/bilinc-kaybi/boyun-ya-da-sirt-yaralanmasi-olabilirse": [
+0.884,
+96.9,
+60.7
+],
+"ilk_yardim/bilinc-kaybi/nobet-sara-geciriyorsa": [
+1.024,
+10.7,
+55.0
+],
+"ilk_yardim/bilinc-kaybi/seker-hastasiysa": [
+1.321,
+-77.7,
+-13.5
+],
+"ilk_yardim/bilinc-kaybi/uyari": [
+0.957,
+6.8,
+112.7
+],
+"ilk_yardim/bilinc-kaybi/yan-yatirma-1": [
+1.179,
+-39.6,
+-40.9
+],
+"ilk_yardim/bilinc-kaybi/yan-yatirma-2": [
+1.237,
+-42.7,
+-50.5
+],
+"ilk_yardim/bilinc-kaybi/yan-yatirma-3": [
+1.237,
+-42.7,
+-43.1
+],
+"ilk_yardim/bilinc-kaybi/yan-yatirma-4": [
+1.12,
+16.2,
+-18.9
+],
+"ilk_yardim/bilinc-kaybi/yan-yatirma-5": [
+1.015,
+16.9,
+30.4
+],
+"ilk_yardim/bilinc-kaybi/yan-yatirma-6": [
+1.102,
+22.9,
+-6.9
+],
+"ilk_yardim/bilinc-kaybi/yan-yatirma-7": [
+1.102,
+22.9,
+-29.7
+],
+"ilk_yardim/bilinc-kaybi/yardim-ederken": [
+1.026,
+23.2,
+60.5
+],
+"ilk_yardim/ciddi-kanama-kendine/adim-1": [
+1.75,
+-30.8,
+-173.0
+],
+"ilk_yardim/ciddi-kanama-kendine/adim-2": [
+1.508,
+-15.6,
+-54.1
+],
+"ilk_yardim/ciddi-kanama-kendine/adim-3": [
+1.115,
+-39.6,
+93.6
+],
+"ilk_yardim/ciddi-kanama-kendine/adim-4": [
+1.115,
+-39.6,
+38.7
+],
+"ilk_yardim/ciddi-kanama-kendine/adim-6": [
+1.115,
+-39.6,
+-4.2
+],
+"ilk_yardim/ciddi-kanama-kendine/adim-7": [
+1.445,
+-130.6,
+-13.0
+],
+"ilk_yardim/ciddi-kanama-kendine/beklerken": [
+1.034,
+-8.5,
+52.2
+],
+"ilk_yardim/ciddi-kanama-kendine/kendine-turnike-1": [
+1.115,
+-39.6,
+-48.2
+],
+"ilk_yardim/ciddi-kanama-kendine/kendine-turnike-2": [
+1.071,
+-37.0,
+71.0
+],
+"ilk_yardim/ciddi-kanama-kendine/kendine-turnike-3": [
+1.065,
+-30.8,
+76.5
+],
+"ilk_yardim/ciddi-kanama-kendine/kendine-turnike-4": [
+1.115,
+-39.6,
+28.3
+],
+"ilk_yardim/ciddi-kanama-kendine/kendine-turnike-5": [
+1.115,
+-39.6,
+10.0
+],
+"ilk_yardim/ciddi-kanama-kendine/uyari": [
+1.078,
+-5.1,
+15.9
+],
+"ilk_yardim/ciddi-kanama/turnike-yoksa-1": [
+0.953,
+-11.2,
+70.0
+],
+"ilk_yardim/ciddi-kanama/turnike-yoksa-2": [
+1.115,
+-39.6,
+-10.0
+],
+"ilk_yardim/ciddi-kanama/turnike-yoksa-3": [
+1.115,
+-39.6,
+-1.4
+],
+"ilk_yardim/ciddi-kanama/turnike-yoksa-4": [
+1.115,
+-39.6,
+28.3
+],
+"ilk_yardim/ciddi-kanama/turnike-yoksa-5": [
+1.115,
+-39.6,
+26.2
+],
+"ilk_yardim/ciddi-kanama/yardim-ederken": [
+1.028,
+-0.8,
+53.9
+],
+"ilk_yardim/cpr-cocuk-bebek/adim-1": [
+1.158,
+-46.3,
+13.2
+],
+"ilk_yardim/cpr-cocuk-bebek/adim-2": [
+1.022,
+4.0,
+45.5
+],
+"ilk_yardim/cpr-cocuk-bebek/adim-3": [
+1.094,
+-34.7,
+-9.0
+],
+"ilk_yardim/cpr-cocuk-bebek/adim-4": [
+1.172,
+-32.6,
+0.5
+],
+"ilk_yardim/cpr-cocuk-bebek/adim-5": [
+1.245,
+-39.0,
+-7.2
+],
+"ilk_yardim/cpr-cocuk-bebek/adim-6": [
+1.153,
+10.4,
+6.0
+],
+"ilk_yardim/cpr-cocuk-bebek/adim-7": [
+1.28,
+-85.2,
+18.6
+],
+"ilk_yardim/cpr-cocuk-bebek/bebekte-1-yasindan-kucuk-1": [
+1.036,
+-53.2,
+41.1
+],
+"ilk_yardim/cpr-cocuk-bebek/bebekte-1-yasindan-kucuk-2": [
+1.094,
+-88.3,
+23.8
+],
+"ilk_yardim/cpr-cocuk-bebek/bebekte-1-yasindan-kucuk-3": [
+1.452,
+-19.5,
+-33.6
+],
+"ilk_yardim/cpr-cocuk-bebek/bebekte-1-yasindan-kucuk-4": [
+1.2,
+-68.8,
+28.4
+],
+"ilk_yardim/cpr-cocuk-bebek/cocukta-1-8-yas-1": [
+1.166,
+-49.2,
+28.4
+],
+"ilk_yardim/cpr-cocuk-bebek/cocukta-1-8-yas-2": [
+1.75,
+-93.1,
+-173.0
+],
+"ilk_yardim/cpr-cocuk-bebek/cocukta-1-8-yas-3": [
+1.048,
+-14.8,
+44.5
+],
+"ilk_yardim/cpr-cocuk-bebek/kendine-gelirse": [
+1.102,
+0.9,
+27.1
+],
+"ilk_yardim/cpr-cocuk-bebek/sok-cihazi-oed-gelince-1": [
+1.75,
+-157.2,
+-69.7
+],
+"ilk_yardim/cpr-cocuk-bebek/sok-cihazi-oed-gelince-2": [
+1.224,
+-63.1,
+-4.4
+],
+"ilk_yardim/cpr-cocuk-bebek/sok-cihazi-oed-gelince-3": [
+1.312,
+-97.7,
+-41.7
+],
+"ilk_yardim/cpr-cocuk-bebek/sok-cihazi-oed-gelince-4": [
+1.098,
+-25.9,
+22.5
+],
+"ilk_yardim/cpr-cocuk-bebek/uyari": [
+1.302,
+-66.6,
+-38.5
+],
+"ilk_yardim/cpr-yetiskin/adim-1": [
+1.158,
+-46.3,
+13.2
+],
+"ilk_yardim/cpr-yetiskin/adim-2": [
+1.183,
+-23.3,
+-3.0
+],
+"ilk_yardim/cpr-yetiskin/adim-3": [
+1.219,
+-73.8,
+-45.9
+],
+"ilk_yardim/cpr-yetiskin/adim-4": [
+1.105,
+-8.9,
+20.5
+],
+"ilk_yardim/cpr-yetiskin/adim-5": [
+1.139,
+-0.9,
+10.3
+],
+"ilk_yardim/cpr-yetiskin/adim-6": [
+1.558,
+-137.0,
+-52.6
+],
+"ilk_yardim/cpr-yetiskin/adim-7": [
+1.033,
+-17.3,
+42.2
+],
+"ilk_yardim/cpr-yetiskin/kendine-gelirse": [
+1.102,
+0.9,
+27.1
+],
+"ilk_yardim/cpr-yetiskin/nasil-basilir-1": [
+1.165,
+43.8,
+21.5
+],
+"ilk_yardim/cpr-yetiskin/nasil-basilir-2": [
+1.049,
+-14.8,
+47.6
+],
+"ilk_yardim/cpr-yetiskin/nasil-basilir-3": [
+1.183,
+-23.3,
+-3.0
+],
+"ilk_yardim/cpr-yetiskin/nasil-basilir-4": [
+0.99,
+18.6,
+55.0
+],
+"ilk_yardim/cpr-yetiskin/nasil-basilir-5": [
+1.049,
+-14.8,
+37.2
+],
+"ilk_yardim/cpr-yetiskin/nasil-nefes-verilir-1": [
+1.032,
+-69.2,
+67.9
+],
+"ilk_yardim/cpr-yetiskin/nasil-nefes-verilir-2": [
+1.529,
+-217.4,
+-90.9
+],
+"ilk_yardim/cpr-yetiskin/nasil-nefes-verilir-3": [
+0.982,
+-32.4,
+83.4
+],
+"ilk_yardim/cpr-yetiskin/nasil-nefes-verilir-4": [
+1.379,
+-142.3,
+-42.3
+],
+"ilk_yardim/cpr-yetiskin/nasil-nefes-verilir-5": [
+0.99,
+-32.5,
+37.2
+],
+"ilk_yardim/cpr-yetiskin/sok-cihazi-oed-gelince-1": [
+1.75,
+-157.2,
+-69.7
+],
+"ilk_yardim/cpr-yetiskin/sok-cihazi-oed-gelince-2": [
+1.165,
+43.8,
+21.5
+],
+"ilk_yardim/cpr-yetiskin/sok-cihazi-oed-gelince-3": [
+1.087,
+-19.5,
+26.0
+],
+"ilk_yardim/cpr-yetiskin/sok-cihazi-oed-gelince-4": [
+1.183,
+-23.3,
+-3.0
+],
+"ilk_yardim/cpr-yetiskin/uyari": [
+1.183,
+-23.3,
+-3.0
+],
+"ilk_yardim/ezilme/adim-1": [
+1.399,
+-55.8,
+-44.2
+],
+"ilk_yardim/ezilme/adim-2": [
+1.75,
+-50.0,
+-129.6
+],
+"ilk_yardim/ezilme/adim-3": [
+1.75,
+-77.4,
+-155.5
+],
+"ilk_yardim/ezilme/adim-4": [
+1.22,
+-15.9,
+-1.8
+],
+"ilk_yardim/ezilme/adim-5": [
+1.242,
+-21.9,
+49.2
+],
+"ilk_yardim/ezilme/adim-6": [
+1.312,
+-18.9,
+-28.6
+],
+"ilk_yardim/ezilme/adim-7": [
+1.327,
+-118.1,
+-32.9
+],
+"ilk_yardim/ezilme/bilmen-gereken": [
+0.919,
+98.9,
+85.4
+],
+"ilk_yardim/ezilme/uyari": [
+1.22,
+-15.9,
+-1.8
+],
+"ilk_yardim/hava-yolu-tikanmasi-kendine/adim-1": [
+1.355,
+-42.6,
+-24.2
+],
+"ilk_yardim/hava-yolu-tikanmasi-kendine/adim-2": [
+1.266,
+-65.3,
+-25.7
+],
+"ilk_yardim/hava-yolu-tikanmasi-kendine/adim-3": [
+1.75,
+-50.8,
+-173.0
+],
+"ilk_yardim/hava-yolu-tikanmasi-kendine/adim-4": [
+1.39,
+-101.4,
+-35.1
+],
+"ilk_yardim/hava-yolu-tikanmasi-kendine/adim-5": [
+1.276,
+-68.3,
+0.1
+],
+"ilk_yardim/hava-yolu-tikanmasi-kendine/adim-6": [
+1.309,
+-35.4,
+-10.5
+],
+"ilk_yardim/hava-yolu-tikanmasi-kendine/adim-7": [
+1.329,
+-106.5,
+-15.9
+],
+"ilk_yardim/hava-yolu-tikanmasi-kendine/uyari": [
+1.369,
+53.4,
+-28.5
+],
+"ilk_yardim/hava-yolu-tikanmasi/adim-1": [
+1.341,
+7.4,
+-19.6
+],
+"ilk_yardim/hava-yolu-tikanmasi/adim-2": [
+1.43,
+-255.4,
+-46.9
+],
+"ilk_yardim/hava-yolu-tikanmasi/adim-3": [
+1.43,
+-262.6,
+-46.9
+],
+"ilk_yardim/hava-yolu-tikanmasi/adim-4": [
+1.75,
+-50.0,
+-129.6
+],
+"ilk_yardim/hava-yolu-tikanmasi/adim-5": [
+1.143,
+-63.5,
+22.4
+],
+"ilk_yardim/hava-yolu-tikanmasi/adim-6": [
+1.312,
+-97.7,
+-41.7
+],
+"ilk_yardim/hava-yolu-tikanmasi/adim-7": [
+1.327,
+-118.1,
+-46.2
+],
+"ilk_yardim/hava-yolu-tikanmasi/bebekte-1-yasindan-kucuk-1": [
+1.14,
+29.1,
+-57.6
+],
+"ilk_yardim/hava-yolu-tikanmasi/bebekte-1-yasindan-kucuk-2": [
+1.044,
+28.7,
+34.5
+],
+"ilk_yardim/hava-yolu-tikanmasi/bebekte-1-yasindan-kucuk-3": [
+1.343,
+-140.5,
+-66.7
+],
+"ilk_yardim/hava-yolu-tikanmasi/bebekte-1-yasindan-kucuk-4": [
+1.161,
+-81.1,
+17.5
+],
+"ilk_yardim/hava-yolu-tikanmasi/bebekte-1-yasindan-kucuk-5": [
+1.073,
+-47.4,
+34.0
+],
+"ilk_yardim/hava-yolu-tikanmasi/cocukta-ve-hamilede": [
+1.203,
+-16.1,
+8.5
+],
+"ilk_yardim/hava-yolu-tikanmasi/uyari": [
+1.235,
+-69.0,
+-2.1
+],
+"ilk_yardim/hipotermi-kendine/adim-1": [
+1.594,
+-151.7,
+-119.7
+],
+"ilk_yardim/hipotermi-kendine/adim-2": [
+1.017,
+4.7,
+57.2
+],
+"ilk_yardim/hipotermi-kendine/adim-3": [
+1.115,
+-34.4,
+10.9
+],
+"ilk_yardim/hipotermi-kendine/adim-4": [
+1.75,
+-68.1,
+-153.8
+],
+"ilk_yardim/hipotermi-kendine/adim-5": [
+1.75,
+-67.5,
+-150.7
+],
+"ilk_yardim/hipotermi-kendine/adim-6": [
+1.75,
+-190.7,
+-101.4
+],
+"ilk_yardim/hipotermi-kendine/adim-7": [
+1.142,
+-47.4,
+21.5
+],
+"ilk_yardim/hipotermi-kendine/donmada-1": [
+1.291,
+-65.6,
+38.3
+],
+"ilk_yardim/hipotermi-kendine/donmada-2": [
+1.257,
+-62.3,
+-36.3
+],
+"ilk_yardim/hipotermi-kendine/donmada-3": [
+1.328,
+-114.3,
+-4.6
+],
+"ilk_yardim/hipotermi-kendine/donmada-4": [
+1.75,
+-85.0,
+-211.1
+],
+"ilk_yardim/hipotermi-kendine/donmada-5": [
+1.329,
+-128.5,
+-61.0
+],
+"ilk_yardim/hipotermi-kendine/uyari": [
+1.054,
+-16.5,
+46.3
+],
+"ilk_yardim/hipotermi/adim-1": [
+1.75,
+-223.8,
+-127.6
+],
+"ilk_yardim/hipotermi/adim-2": [
+1.017,
+4.7,
+57.2
+],
+"ilk_yardim/hipotermi/adim-3": [
+1.238,
+-34.2,
+-6.9
+],
+"ilk_yardim/hipotermi/adim-4": [
+1.115,
+-34.4,
+10.9
+],
+"ilk_yardim/hipotermi/adim-5": [
+1.299,
+-38.7,
+-24.7
+],
+"ilk_yardim/hipotermi/adim-6": [
+1.75,
+-190.7,
+-101.4
+],
+"ilk_yardim/hipotermi/adim-7": [
+1.201,
+-56.6,
+3.8
+],
+"ilk_yardim/hipotermi/bilinci-kapanirsa": [
+1.75,
+-77.4,
+-155.5
+],
+"ilk_yardim/hipotermi/donmada-1": [
+1.291,
+-65.6,
+38.3
+],
+"ilk_yardim/hipotermi/donmada-2": [
+1.257,
+-62.3,
+-36.3
+],
+"ilk_yardim/hipotermi/donmada-3": [
+1.328,
+-114.3,
+-4.6
+],
+"ilk_yardim/hipotermi/donmada-4": [
+1.588,
+-42.7,
+-151.1
+],
+"ilk_yardim/hipotermi/donmada-5": [
+1.75,
+-85.0,
+-211.1
+],
+"ilk_yardim/hipotermi/donmada-6": [
+1.329,
+-128.5,
+-61.0
+],
+"ilk_yardim/hipotermi/uyari": [
+1.138,
+-19.7,
+22.0
+],
+"ilk_yardim/hipotermi/yardim-ederken": [
+1.75,
+-60.4,
+-155.5
+],
+"ilk_yardim/kirik-cikik-kendine/adim-1": [
+1.115,
+-39.6,
+93.6
+],
+"ilk_yardim/kirik-cikik-kendine/adim-2": [
+1.025,
+-13.7,
+54.8
+],
+"ilk_yardim/kirik-cikik-kendine/adim-3": [
+1.234,
+-77.1,
+-16.0
+],
+"ilk_yardim/kirik-cikik-kendine/adim-4": [
+1.339,
+-101.4,
+-7.2
+],
+"ilk_yardim/kirik-cikik-kendine/adim-5": [
+1.013,
+51.9,
+27.4
+],
+"ilk_yardim/kirik-cikik-kendine/adim-6": [
+1.129,
+-17.8,
+48.9
+],
+"ilk_yardim/kirik-cikik-kendine/adim-7": [
+1.29,
+-24.4,
+-32.4
+],
+"ilk_yardim/kirik-cikik-kendine/kendine-aski-1": [
+1.049,
+-14.8,
+27.3
+],
+"ilk_yardim/kirik-cikik-kendine/kendine-aski-2": [
+1.339,
+-103.3,
+-7.2
+],
+"ilk_yardim/kirik-cikik-kendine/kendine-aski-3": [
+1.339,
+-101.4,
+-7.2
+],
+"ilk_yardim/kirik-cikik-kendine/kendine-aski-4": [
+1.339,
+-105.3,
+-7.2
+],
+"ilk_yardim/kirik-cikik-kendine/omzun-ciktiysa": [
+1.339,
+-101.4,
+-7.2
+],
+"ilk_yardim/kirik-cikik-kendine/uyari": [
+1.116,
+31.3,
+25.7
+],
+"ilk_yardim/kirik-cikik/adim-1": [
+1.261,
+-20.8,
+-13.6
+],
+"ilk_yardim/kirik-cikik/adim-2": [
+1.312,
+-45.2,
+-28.6
+],
+"ilk_yardim/kirik-cikik/adim-3": [
+1.234,
+-77.1,
+-16.0
+],
+"ilk_yardim/kirik-cikik/adim-4": [
+1.337,
+-25.5,
+-30.2
+],
+"ilk_yardim/kirik-cikik/adim-5": [
+1.337,
+-25.5,
+-70.9
+],
+"ilk_yardim/kirik-cikik/adim-6": [
+1.207,
+-70.6,
+-25.1
+],
+"ilk_yardim/kirik-cikik/adim-7": [
+1.018,
+-13.7,
+17.5
+],
+"ilk_yardim/kirik-cikik/bacakta-1": [
+1.013,
+51.9,
+18.6
+],
+"ilk_yardim/kirik-cikik/bacakta-2": [
+1.013,
+51.9,
+40.6
+],
+"ilk_yardim/kirik-cikik/bacakta-3": [
+1.013,
+51.9,
+35.5
+],
+"ilk_yardim/kirik-cikik/bacakta-4": [
+0.97,
+50.7,
+37.3
+],
+"ilk_yardim/kirik-cikik/bacakta-5": [
+1.75,
+-162.0,
+-73.5
+],
+"ilk_yardim/kirik-cikik/cikikta": [
+1.266,
+21.9,
+11.4
+],
+"ilk_yardim/kirik-cikik/kol-askisi-1": [
+1.049,
+-14.8,
+27.3
+],
+"ilk_yardim/kirik-cikik/kol-askisi-2": [
+1.339,
+-47.3,
+-7.2
+],
+"ilk_yardim/kirik-cikik/kol-askisi-3": [
+1.339,
+-101.4,
+-7.2
+],
+"ilk_yardim/kirik-cikik/kol-askisi-4": [
+1.339,
+-101.4,
+-7.2
+],
+"ilk_yardim/kirik-cikik/uyari": [
+1.116,
+31.3,
+25.7
+],
+"ilk_yardim/kirik-cikik/yardim-ederken": [
+1.099,
+-28.3,
+33.4
+],
+"ilk_yardim/sicak-carpmasi-kendine/adim-1": [
+0.947,
+9.3,
+77.4
+],
+"ilk_yardim/sicak-carpmasi-kendine/adim-2": [
+1.75,
+-62.9,
+-105.8
+],
+"ilk_yardim/sicak-carpmasi-kendine/adim-3": [
+1.75,
+37.5,
+-163.5
+],
+"ilk_yardim/sicak-carpmasi-kendine/adim-4": [
+1.674,
+-31.2,
+-103.4
+],
+"ilk_yardim/sicak-carpmasi-kendine/adim-5": [
+1.75,
+-44.8,
+-148.7
+],
+"ilk_yardim/sicak-carpmasi-kendine/adim-6": [
+1.126,
+-12.8,
+25.5
+],
+"ilk_yardim/sicak-carpmasi-kendine/adim-7": [
+1.399,
+-76.0,
+-30.9
+],
+"ilk_yardim/sicak-carpmasi-kendine/korunmak-icin": [
+1.019,
+-14.5,
+25.1
+],
+"ilk_yardim/sicak-carpmasi-kendine/uyari": [
+1.278,
+174.4,
+12.4
+],
+"ilk_yardim/sicak-carpmasi/adim-1": [
+1.332,
+-122.8,
+-7.8
+],
+"ilk_yardim/sicak-carpmasi/adim-2": [
+1.02,
+-10.2,
+56.3
+],
+"ilk_yardim/sicak-carpmasi/adim-3": [
+1.75,
+-62.9,
+-105.8
+],
+"ilk_yardim/sicak-carpmasi/adim-4": [
+0.924,
+17.5,
+84.0
+],
+"ilk_yardim/sicak-carpmasi/adim-5": [
+1.183,
+-11.5,
+8.8
+],
+"ilk_yardim/sicak-carpmasi/adim-6": [
+0.974,
+4.1,
+69.4
+],
+"ilk_yardim/sicak-carpmasi/adim-7": [
+1.75,
+37.5,
+-81.7
+],
+"ilk_yardim/sicak-carpmasi/uyari": [
+1.058,
+1.3,
+45.2
+],
+"ilk_yardim/sicak-carpmasi/yardim-ederken": [
+1.113,
+-17.3,
+29.2
+],
+"ilk_yardim/sicak-carpmasi/yatirirken": [
+1.126,
+-12.8,
+25.5
+],
+"ilk_yardim/yanik-kendine/adim-1": [
+1.562,
+-101.6,
+-86.4
+],
+"ilk_yardim/yanik-kendine/adim-2": [
+1.326,
+-89.4,
+-1.9
+],
+"ilk_yardim/yanik-kendine/adim-3": [
+1.039,
+-14.5,
+37.3
+],
+"ilk_yardim/yanik-kendine/adim-4": [
+1.234,
+-77.1,
+-16.0
+],
+"ilk_yardim/yanik-kendine/adim-5": [
+1.337,
+-25.5,
+-89.6
+],
+"ilk_yardim/yanik-kendine/adim-6": [
+1.416,
+-29.3,
+-58.8
+],
+"ilk_yardim/yanik-kendine/adim-7": [
+1.223,
+-46.3,
+-13.3
+],
+"ilk_yardim/yanik-kendine/elektrik-carptiysa": [
+1.053,
+25.1,
+26.8
+],
+"ilk_yardim/yanik-kendine/kimyasal-bulastiysa-1": [
+1.302,
+-24.2,
+-21.8
+],
+"ilk_yardim/yanik-kendine/kimyasal-bulastiysa-2": [
+1.061,
+-25.4,
+43.4
+],
+"ilk_yardim/yanik-kendine/kimyasal-bulastiysa-3": [
+0.974,
+-12.0,
+48.3
+],
+"ilk_yardim/yanik-kendine/kimyasal-bulastiysa-4": [
+1.057,
+6.0,
+-10.0
+],
+"ilk_yardim/yanik-kendine/uyari": [
+0.963,
+27.9,
+72.6
+],
+"ilk_yardim/yanik/adim-1": [
+1.334,
+-83.2,
+-34.8
+],
+"ilk_yardim/yanik/adim-2": [
+1.326,
+-89.4,
+-1.9
+],
+"ilk_yardim/yanik/adim-3": [
+1.039,
+-14.5,
+37.3
+],
+"ilk_yardim/yanik/adim-4": [
+1.234,
+-77.1,
+-16.0
+],
+"ilk_yardim/yanik/adim-5": [
+1.337,
+-25.5,
+-89.6
+],
+"ilk_yardim/yanik/adim-6": [
+1.416,
+-29.3,
+-58.8
+],
+"ilk_yardim/yanik/adim-7": [
+1.1,
+-16.7,
+27.2
+],
+"ilk_yardim/yanik/elektrik-yaniginda-1": [
+0.838,
+15.2,
+109.1
+],
+"ilk_yardim/yanik/elektrik-yaniginda-2": [
+1.75,
+-77.4,
+-155.5
+],
+"ilk_yardim/yanik/elektrik-yaniginda-3": [
+1.051,
+-36.4,
+47.3
+],
+"ilk_yardim/yanik/elektrik-yaniginda-4": [
+1.057,
+6.0,
+-10.0
+],
+"ilk_yardim/yanik/kimyasal-yanikta-1": [
+1.433,
+-151.7,
+-86.6
+],
+"ilk_yardim/yanik/kimyasal-yanikta-2": [
+1.061,
+-25.4,
+43.4
+],
+"ilk_yardim/yanik/kimyasal-yanikta-3": [
+0.974,
+-12.0,
+48.3
+],
+"ilk_yardim/yanik/kimyasal-yanikta-4": [
+1.057,
+6.0,
+-10.0
+],
+"ilk_yardim/yanik/uyari": [
+0.855,
+77.9,
+71.5
+],
+"ilk_yardim/yanik/yardim-ederken": [
+1.75,
+-95.4,
+-155.5
+],
+"tamir/bant-kelepce/adim-1": [
+0.911,
+26.7,
+97.1
+],
+"tamir/bant-kelepce/adim-2": [
+1.049,
+-14.8,
+41.0
+],
+"tamir/bant-kelepce/adim-3": [
+1.049,
+-14.8,
+-9.4
+],
+"tamir/bant-kelepce/adim-4": [
+0.958,
+7.7,
+69.2
+],
+"tamir/bant-kelepce/kirik-cadir-diregi-ya-da-sap-1": [
+1.137,
+-40.8,
+19.8
+],
+"tamir/bant-kelepce/kirik-cadir-diregi-ya-da-sap-2": [
+1.136,
+-40.7,
+-22.7
+],
+"tamir/bant-kelepce/kirik-cadir-diregi-ya-da-sap-3": [
+1.082,
+-37.7,
+12.7
+],
+"tamir/bant-kelepce/sizdiran-boru-ya-da-hortum-1": [
+1.145,
+-43.6,
+28.2
+],
+"tamir/bant-kelepce/sizdiran-boru-ya-da-hortum-2": [
+1.049,
+-14.8,
+83.5
+],
+"tamir/bant-kelepce/sizdiran-boru-ya-da-hortum-3": [
+1.015,
+6.8,
+61.3
+],
+"tamir/bant-kelepce/sizdiran-boru-ya-da-hortum-4": [
+1.049,
+-14.8,
+43.6
+],
+"tamir/bant-kelepce/sizdiran-boru-ya-da-hortum-5": [
+1.049,
+-14.8,
+9.8
+],
+"tamir/bant-kelepce/uyari": [
+1.418,
+16.3,
+-78.7
+],
+"tamir/cadir-branda/adim-1": [
+1.192,
+-57.7,
+-5.7
+],
+"tamir/cadir-branda/adim-2": [
+1.75,
+-50.0,
+-60.2
+],
+"tamir/cadir-branda/adim-3": [
+1.03,
+-14.1,
+33.2
+],
+"tamir/cadir-branda/adim-4": [
+1.673,
+-39.5,
+-39.9
+],
+"tamir/cadir-branda/adim-5": [
+1.001,
+-27.5,
+73.6
+],
+"tamir/cadir-branda/kose-ya-da-halka-koptuysa-1": [
+1.514,
+-115.3,
+-80.0
+],
+"tamir/cadir-branda/kose-ya-da-halka-koptuysa-2": [
+1.026,
+8.6,
+18.1
+],
+"tamir/cadir-branda/kose-ya-da-halka-koptuysa-3": [
+1.75,
+2.5,
+-52.0
+],
+"tamir/cadir-branda/uyari": [
+1.139,
+-18.2,
+9.6
+],
+"tamir/cadir-branda/yama-dik-1": [
+1.416,
+16.9,
+-29.7
+],
+"tamir/cadir-branda/yama-dik-2": [
+1.536,
+-111.2,
+-50.2
+],
+"tamir/cadir-branda/yama-dik-3": [
+1.162,
+-19.0,
+7.6
+],
+"tamir/cadir-branda/yama-dik-4": [
+1.185,
+-19.8,
+-16.4
+],
+"tamir/elektrik-salter/adim-1": [
+1.08,
+-38.1,
+27.9
+],
+"tamir/elektrik-salter/adim-2": [
+1.438,
+-131.5,
+-42.0
+],
+"tamir/elektrik-salter/adim-3": [
+1.066,
+-60.2,
+49.7
+],
+"tamir/elektrik-salter/adim-4": [
+1.111,
+-68.2,
+-0.0
+],
+"tamir/elektrik-salter/adim-5": [
+1.048,
+-24.5,
+37.5
+],
+"tamir/elektrik-salter/adim-6": [
+1.116,
+-27.7,
+17.2
+],
+"tamir/elektrik-salter/elektrik-carptiysa-1": [
+1.172,
+-10.2,
+15.8
+],
+"tamir/elektrik-salter/elektrik-carptiysa-2": [
+1.077,
+-28.0,
+50.8
+],
+"tamir/elektrik-salter/elektrik-carptiysa-3": [
+1.009,
+-0.1,
+49.3
+],
+"tamir/elektrik-salter/elektrik-carptiysa-4": [
+1.676,
+-124.7,
+-74.2
+],
+"tamir/elektrik-salter/sel-ya-da-depremden-sonra-eve-donunce": [
+1.012,
+36.7,
+48.3
+],
+"tamir/elektrik-salter/uyari": [
+1.575,
+-53.5,
+-107.6
+],
+"tamir/gaz-kokusu/adim-2": [
+1.143,
+-44.8,
+-7.4
+],
+"tamir/gaz-kokusu/adim-4": [
+1.053,
+-36.0,
+36.0
+],
+"tamir/gaz-kokusu/adim-5": [
+1.014,
+-13.5,
+47.9
+],
+"tamir/gaz-kokusu/adim-6": [
+1.074,
+-5.0,
+29.8
+],
+"tamir/gaz-kokusu/sokakta-kokuyorsa-ya-da-boru-hasarliysa": [
+1.071,
+5.5,
+30.8
+],
+"tamir/gaz-kokusu/tup-gaz-kokuyorsa-1": [
+1.368,
+-176.1,
+-22.5
+],
+"tamir/gaz-kokusu/tup-gaz-kokuyorsa-2": [
+0.949,
+-1.6,
+67.2
+],
+"tamir/gaz-kokusu/tup-gaz-kokuyorsa-3": [
+0.942,
+7.5,
+69.4
+],
+"tamir/gaz-kokusu/tup-gaz-kokuyorsa-4": [
+1.115,
+-98.0,
+17.5
+],
+"tamir/gaz-kokusu/uyari": [
+1.46,
+-46.8,
+-74.5
+],
+"tamir/hasarli-bina/adim-1": [
+1.284,
+-49.2,
+-17.0
+],
+"tamir/hasarli-bina/adim-2": [
+1.039,
+-14.4,
+40.4
+],
+"tamir/hasarli-bina/adim-3": [
+1.391,
+71.9,
+-29.5
+],
+"tamir/hasarli-bina/adim-4": [
+1.038,
+-14.4,
+40.7
+],
+"tamir/hasarli-bina/adim-5": [
+1.235,
+96.2,
+-11.4
+],
+"tamir/hasarli-bina/adim-6": [
+0.975,
+7.4,
+51.1
+],
+"tamir/hasarli-bina/esya-almak-icin-girmen-gerekiyorsa-1": [
+1.504,
+-121.9,
+-78.8
+],
+"tamir/hasarli-bina/esya-almak-icin-girmen-gerekiyorsa-2": [
+0.911,
+26.7,
+28.8
+],
+"tamir/hasarli-bina/esya-almak-icin-girmen-gerekiyorsa-3": [
+1.504,
+29.3,
+-63.7
+],
+"tamir/hasarli-bina/esya-almak-icin-girmen-gerekiyorsa-4": [
+1.001,
+-13.0,
+51.7
+],
+"tamir/hasarli-bina/esya-almak-icin-girmen-gerekiyorsa-5": [
+1.018,
+-34.1,
+22.6
+],
+"tamir/hasarli-bina/girme-bu-isaretlerden-biri-yeterli": [
+0.929,
+21.2,
+46.5
+],
+"tamir/hasarli-bina/hasar-tespit-sonucu-ne-demek": [
+0.975,
+7.4,
+51.1
+],
+"tamir/hasarli-bina/uyari": [
+1.198,
+-56.4,
+4.4
+],
+"tamir/ip-dugum/adim-1": [
+1.441,
+31.7,
+-65.5
+],
+"tamir/ip-dugum/adim-2": [
+1.057,
+-17.2,
+13.7
+],
+"tamir/ip-dugum/adim-3": [
+1.224,
+-33.5,
+-15.2
+],
+"tamir/ip-dugum/adim-4": [
+1.194,
+-24.7,
+-15.9
+],
+"tamir/ip-dugum/camadan-bagi-1": [
+1.018,
+-5.5,
+63.3
+],
+"tamir/ip-dugum/camadan-bagi-2": [
+1.018,
+-5.5,
+53.1
+],
+"tamir/ip-dugum/camadan-bagi-3": [
+1.057,
+-17.2,
+76.7
+],
+"tamir/ip-dugum/izbarco-bagi-1": [
+1.028,
+-10.9,
+41.4
+],
+"tamir/ip-dugum/izbarco-bagi-2": [
+1.011,
+-1.4,
+44.2
+],
+"tamir/ip-dugum/izbarco-bagi-3": [
+0.942,
+19.2,
+55.5
+],
+"tamir/ip-dugum/izbarco-bagi-4": [
+0.98,
+-3.0,
+49.3
+],
+"tamir/ip-dugum/uyari": [
+1.122,
+-64.6,
+25.9
+],
+"tamir/ip-dugum/volta-ve-iki-yarim-kroze-1": [
+1.111,
+-58.2,
+27.7
+],
+"tamir/ip-dugum/volta-ve-iki-yarim-kroze-2": [
+1.068,
+-33.7,
+34.8
+],
+"tamir/ip-dugum/volta-ve-iki-yarim-kroze-3": [
+1.068,
+-33.7,
+31.7
+],
+"tamir/kirik-cam/adim-1": [
+1.086,
+-22.7,
+14.2
+],
+"tamir/kirik-cam/adim-2": [
+0.911,
+26.7,
+97.1
+],
+"tamir/kirik-cam/adim-3": [
+1.15,
+-48.2,
+7.1
+],
+"tamir/kirik-cam/adim-4": [
+1.326,
+-18.6,
+-1.2
+],
+"tamir/kirik-cam/adim-5": [
+1.2,
+-104.4,
+19.0
+],
+"tamir/kirik-cam/adim-6": [
+1.421,
+-55.3,
+-16.4
+],
+"tamir/kirik-cam/cam-yalnizca-catladiysa-1": [
+1.488,
+-72.0,
+-27.1
+],
+"tamir/kirik-cam/cam-yalnizca-catladiysa-2": [
+1.095,
+-45.0,
+46.7
+],
+"tamir/kirik-cam/uyari": [
+1.37,
+80.7,
+-23.2
+],
+"tamir/lastik-degistirme/adim-1": [
+0.979,
+6.4,
+58.4
+],
+"tamir/lastik-degistirme/adim-2": [
+0.911,
+26.7,
+97.1
+],
+"tamir/lastik-degistirme/adim-3": [
+1.097,
+-6.0,
+23.0
+],
+"tamir/lastik-degistirme/adim-4": [
+1.123,
+-53.3,
+15.2
+],
+"tamir/lastik-degistirme/adim-5": [
+1.519,
+-94.1,
+-97.6
+],
+"tamir/lastik-degistirme/adim-6": [
+1.074,
+-50.1,
+29.8
+],
+"tamir/lastik-degistirme/adim-7": [
+1.457,
+-23.8,
+-49.4
+],
+"tamir/lastik-degistirme/adim-8": [
+1.159,
+-42.7,
+4.4
+],
+"tamir/lastik-degistirme/uyari": [
+1.75,
+-57.1,
+-181.1
+],
+"tamir/lastik-degistirme/yedek-yoksa-ya-da-yardim-cagiracaksan": [
+0.911,
+26.7,
+97.1
+],
+"tamir/su-borusu/adim-1": [
+0.97,
+36.1,
+61.1
+],
+"tamir/su-borusu/adim-2": [
+1.104,
+-45.6,
+23.3
+],
+"tamir/su-borusu/adim-3": [
+1.61,
+-203.3,
+-50.4
+],
+"tamir/su-borusu/adim-4": [
+1.537,
+23.7,
+-70.5
+],
+"tamir/su-borusu/adim-5": [
+0.92,
+35.5,
+76.0
+],
+"tamir/su-borusu/adim-6": [
+1.75,
+-64.6,
+-115.0
+],
+"tamir/su-borusu/boru-donduysa-1": [
+1.178,
+-78.5,
+30.3
+],
+"tamir/su-borusu/boru-donduysa-2": [
+1.704,
+-6.4,
+-97.6
+],
+"tamir/su-borusu/boru-donduysa-3": [
+1.049,
+-14.8,
+44.8
+],
+"tamir/su-borusu/boru-donduysa-4": [
+1.024,
+-7.3,
+-37.9
+],
+"tamir/su-borusu/depremden-ya-da-selden-sonra": [
+0.911,
+26.7,
+97.1
+],
+"tamir/su-borusu/uyari": [
+0.979,
+36.2,
+58.4
+],
+"tamir/telefon-arac-sarj/adim-1": [
+1.75,
+55.0,
+-70.4
+],
+"tamir/telefon-arac-sarj/adim-2": [
+0.933,
+8.1,
+72.0
+],
+"tamir/telefon-arac-sarj/adim-3": [
+1.155,
+-18.7,
+-46.1
+],
+"tamir/telefon-arac-sarj/adim-4": [
+1.038,
+17.8,
+40.7
+],
+"tamir/telefon-arac-sarj/adim-5": [
+1.155,
+-18.7,
+-26.4
+],
+"tamir/telefon-arac-sarj/adim-6": [
+1.75,
+-182.8,
+-112.8
+],
+"tamir/telefon-arac-sarj/uyari": [
+1.31,
+51.2,
+-65.8
+]
+}

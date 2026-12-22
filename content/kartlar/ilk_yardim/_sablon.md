@@ -2,10 +2,10 @@
 id: ilk_yardim/DOSYA-ADI
 baslik: BAŞLIK
 kategori: ilk_yardim
+kime: baskasina                     # kendine | baskasina — iki taraf için ayrı kart yazılır
 hayati: true
 anahtar_kelimeler: []
 es_anlamlilar: []
-sekmeler: [kendine, baskasina]
 kaynaklar: []
 kontrol_eden: null
 kontrol_tarihi: null
@@ -19,9 +19,8 @@ surum: 1
 ## Hemen yap
 1. [DOLDURULACAK]
 
-## Kendine
-
-## Başkasına
+## Yardım ederken
+- (İsteğe bağlı) yalnızca yardım edenin bilmesi gerekenler
 
 ## Yapma
 - [DOLDURULACAK]

@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Dolap yavaş açılır, gerekenler alınıp hemen çıkılır"><title>Dolap yavaş açılır, gerekenler alınıp hemen çıkılır</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Dolap yavaş açılır, gerekenler alınıp hemen çıkılır"><title>Dolap yavaş açılır, gerekenler alınıp hemen çıkılır</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><rect class="l f" x="60" y="60" width="150" height="240" rx="4"/><line class="ls" x1="135" y1="60" x2="135" y2="300"/><path class="l f" d="M135 60 L180 80 V280 L135 300"/><rect class="ls" x="80" y="120" width="40" height="30" rx="3"/><line class="ls" x1="120" y1="150" x2="150" y2="210" marker-end="url(#ok)"/><text x="135" y="330" class="ts" text-anchor="middle">dolabı yavaş aç</text><rect class="l f" x="290.0" y="192.0" width="80.0" height="88.0" rx="18"/><path class="l" d="M310.8 192.0 Q330 168.0 349.2 192.0"/><rect class="ls" x="304.4" y="232.0" width="51.2" height="32.0" rx="8"/><line class="l" x1="390" y1="200" x2="470" y2="200" marker-end="url(#ok)"/><path class="l" d="M480 300 V130 H560 V300"/><rect x="480" y="130" width="80" height="170" fill="#06223f" fill-opacity=".85"/><path class="l f" d="M560 300 L596.0 306 V116 L560 130 Z"/><text x="420" y="330" class="ts" text-anchor="middle">gerekeni al, hemen çık</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="398.8" y="348" width="187.2" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="410.8" y="369" class="ts">EŞYA 5 · KISA TUT</text></svg>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#ffe9a6"/><circle cx="300" cy="210" r="190" fill="#ffd763"/><g class="sahne" transform="translate(-34.1 22.6) scale(1.018)"><rect class="l f" x="60" y="60" width="150" height="240" rx="4" style="fill:#c98a55"/><rect class="ls f" x="140" y="72" width="60" height="216" rx="2" style="fill:#7a5232"/><path class="l f" d="M135 60 L180 80 V280 L135 300Z" style="fill:#e0a970"/><rect class="l f" x="188" y="116" width="40" height="40" rx="4" style="fill:#ffb703"/><path d="M236 160L250 232" fill="none" stroke="#fff" stroke-width="19" stroke-linecap="round" marker-end="url(#ob)"/><path d="M236 160L250 232" fill="none" stroke="#1457d9" stroke-width="10" stroke-linecap="round" marker-end="url(#ok)"/><path class="l" d="M310.8 192.0 Q330 161.6 349.2 192.0"/><rect class="l f" x="278.8" y="230.4" width="17.6" height="36.800000000000004" rx="8" style="fill:#a51226"/><rect class="l f" x="363.6" y="230.4" width="17.6" height="36.800000000000004" rx="8" style="fill:#a51226"/><rect class="l f" x="290.0" y="188.8" width="80.0" height="91.2" rx="17.6" style="fill:#d31f35"/><rect class="l f" x="302.8" y="235.2" width="54.400000000000006" height="33.6" rx="7.2" style="fill:#a51226"/><rect class="l f" x="322.0" y="230.4" width="16.0" height="11.200000000000001" rx="3" style="fill:#ffb703"/><path d="M330 200.0v20.8M319.6 210.39999999999998h20.8" stroke="#fff" stroke-width="7.2" stroke-linecap="round"/><path d="M390 200L470 200" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" marker-end="url(#ob)"/><path d="M390 200L470 200" fill="none" stroke="#1457d9" stroke-width="13" stroke-linecap="round" marker-end="url(#ok)"/><rect class="l f" x="480" y="130" width="80" height="170" rx="2" style="fill:#eaf8ff"/><path class="l f" d="M560 300 L596.0 310 V116 L560 130 Z" style="fill:#c98a55"/><circle class="" cx="588.8" cy="221.8" r="5" style="fill:#14212b"/></g></svg>

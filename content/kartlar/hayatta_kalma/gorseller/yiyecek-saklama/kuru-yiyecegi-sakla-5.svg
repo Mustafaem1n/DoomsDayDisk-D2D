@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Kavanozda nem ya da haşere izi var mı, ara ara kontrol edilir"><title>Kavanozda nem ya da haşere izi var mı, ara ara kontrol edilir</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Kavanozda nem ya da haşere izi var mı, ara ara kontrol edilir"><title>Kavanozda nem ya da haşere izi var mı, ara ara kontrol edilir</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M172.2 120.0 Q162.0 143.8 162.0 164.2 V276.4 Q162.0 290 179.0 290 H281.0 Q298.0 290 298.0 276.4 V164.2 Q298.0 143.8 287.8 120.0 Z"/><rect x="168.8" y="184.6" width="122.4" height="98.60000000000001" fill="#e9f3ff" fill-opacity=".22"/><rect class="l f" x="165.4" y="89.4" width="129.2" height="34.0" rx="4"/><line class="ls" x1="189.2" y1="96.2" x2="189.2" y2="116.6"/><line class="ls" x1="209.6" y1="96.2" x2="209.6" y2="116.6"/><line class="ls" x1="230.0" y1="96.2" x2="230.0" y2="116.6"/><line class="ls" x1="250.4" y1="96.2" x2="250.4" y2="116.6"/><line class="ls" x1="270.8" y1="96.2" x2="270.8" y2="116.6"/><path class="suf" stroke="#7fd3ff" stroke-width="2" d="M200 197.4 Q207.2 208.2 200 211.8 Q192.8 208.2 200 197.4Z"/><path class="suf" stroke="#7fd3ff" stroke-width="2" d="M260 177.4 Q267.2 188.2 260 191.8 Q252.8 188.2 260 177.4Z"/><ellipse class="ls f" cx="224.2" cy="250" rx="5.4" ry="4.5"/><ellipse class="ls f" cx="235.0" cy="250" rx="4.5" ry="3.6"/><ellipse class="ls f" cx="246.7" cy="250" rx="7.2" ry="5.4"/><line class="ls" x1="233.2" y1="250" x2="227.8" y2="259.0"/><line class="ls" x1="233.2" y1="250" x2="227.8" y2="241.0"/><line class="ls" x1="236.8" y1="250" x2="231.4" y2="259.0"/><line class="ls" x1="236.8" y1="250" x2="231.4" y2="241.0"/><line class="ls" x1="240.4" y1="250" x2="235.0" y2="259.0"/><line class="ls" x1="240.4" y1="250" x2="235.0" y2="241.0"/><circle class="l" cx="245" cy="215" r="85"/><circle cx="245" cy="215" r="81" fill="#e9f3ff" fill-opacity=".06"/><line class="y" x1="306.2" y1="276.2" x2="372.5" y2="342.5"/><line class="ls" x1="260" y1="190" x2="420" y2="130"/><circle cx="260" cy="190" r="4" fill="#e9f3ff"/><text x="428" y="136" class="t" text-anchor="start">nem</text><line class="ls" x1="250" y1="252" x2="420" y2="240"/><circle cx="250" cy="252" r="4" fill="#e9f3ff"/><text x="428" y="246" class="t" text-anchor="start">haşere izi</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="293.2" y="348" width="292.8" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="305.2" y="369" class="ts">KURU YİYECEK 5 · ARA ARA BAK</text></svg>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#cdebdf"/><circle cx="300" cy="210" r="190" fill="#a9dbc8"/><g class="sahne" transform="translate(-189.1 -94.0) scale(1.397)"><path class="l f" d="M172.2 120.0 Q162.0 143.8 162.0 164.2 V276.4 Q162.0 290 179.0 290 H281.0 Q298.0 290 298.0 276.4 V164.2 Q298.0 143.8 287.8 120.0 Z" style="fill:#e8f6fd"/><rect x="167.1" y="184.6" width="125.8" height="100.30000000000001" rx="11.9" fill="#d9a441"/><path class="l" d="M172.2 120.0 Q162.0 143.8 162.0 164.2 V276.4 Q162.0 290 179.0 290 H281.0 Q298.0 290 298.0 276.4 V164.2 Q298.0 143.8 287.8 120.0 Z"/><rect class="l f" x="165.4" y="86.0" width="129.2" height="37.4" rx="5" style="fill:#12806f"/><path fill="#4db5e8" stroke="#14212b" stroke-width="3" stroke-linejoin="round" d="M200 195.6 Q209.9 209.1 200 213.6 Q190.1 209.1 200 195.6Z"/><path fill="#4db5e8" stroke="#14212b" stroke-width="3" stroke-linejoin="round" d="M260 175.6 Q269.9 189.1 260 193.6 Q250.1 189.1 260 175.6Z"/><line class="ls" x1="231.4" y1="250" x2="226.0" y2="260.8"/><line class="ls" x1="231.4" y1="250" x2="226.0" y2="239.2"/><line class="ls" x1="236.8" y1="250" x2="231.4" y2="260.8"/><line class="ls" x1="236.8" y1="250" x2="231.4" y2="239.2"/><line class="ls" x1="242.2" y1="250" x2="236.8" y2="260.8"/><line class="ls" x1="242.2" y1="250" x2="236.8" y2="239.2"/><ellipse cx="222.4" cy="250" rx="6.3" ry="5.4" fill="#14212b"/><ellipse cx="235.0" cy="250" rx="6.3" ry="5.4" fill="#14212b"/><ellipse cx="247.6" cy="250" rx="9.0" ry="7.2" fill="#14212b"/><path d="M307.9 277.9L372.5 342.5" stroke="#14212b" stroke-width="22" stroke-linecap="round"/><path d="M325.75 295.75L372.5 342.5" stroke="#ff7a1a" stroke-width="11" stroke-linecap="round"/><circle cx="245" cy="215" r="85" fill="#e8f6fd" fill-opacity=".35" stroke="#14212b" stroke-width="9"/><line class="ls" x1="260" y1="190" x2="420" y2="130"/><circle cx="260" cy="190" r="6" fill="#14212b"/><text x="428" y="137" class="t" text-anchor="start">nem</text><line class="ls" x1="250" y1="252" x2="420" y2="240"/><circle cx="250" cy="252" r="6" fill="#14212b"/><text x="428" y="247" class="t" text-anchor="start">haşere izi</text></g></svg>

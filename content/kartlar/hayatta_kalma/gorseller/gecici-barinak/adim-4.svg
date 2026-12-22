@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="İp bel yüksekliğinde bağlı; alt kenar kazıklarla yerde"><title>İp bel yüksekliğinde bağlı; alt kenar kazıklarla yerde</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="İp bel yüksekliğinde bağlı; alt kenar kazıklarla yerde"><title>İp bel yüksekliğinde bağlı; alt kenar kazıklarla yerde</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><line class="l" x1="20" y1="280" x2="580" y2="280"/><g opacity=".5"><line class="ls" x1="30" y1="284" x2="20" y2="294"/><line class="ls" x1="50" y1="284" x2="40" y2="294"/><line class="ls" x1="70" y1="284" x2="60" y2="294"/><line class="ls" x1="90" y1="284" x2="80" y2="294"/><line class="ls" x1="110" y1="284" x2="100" y2="294"/><line class="ls" x1="130" y1="284" x2="120" y2="294"/><line class="ls" x1="150" y1="284" x2="140" y2="294"/><line class="ls" x1="170" y1="284" x2="160" y2="294"/><line class="ls" x1="190" y1="284" x2="180" y2="294"/><line class="ls" x1="210" y1="284" x2="200" y2="294"/><line class="ls" x1="230" y1="284" x2="220" y2="294"/><line class="ls" x1="250" y1="284" x2="240" y2="294"/><line class="ls" x1="270" y1="284" x2="260" y2="294"/><line class="ls" x1="290" y1="284" x2="280" y2="294"/><line class="ls" x1="310" y1="284" x2="300" y2="294"/><line class="ls" x1="330" y1="284" x2="320" y2="294"/><line class="ls" x1="350" y1="284" x2="340" y2="294"/><line class="ls" x1="370" y1="284" x2="360" y2="294"/><line class="ls" x1="390" y1="284" x2="380" y2="294"/><line class="ls" x1="410" y1="284" x2="400" y2="294"/><line class="ls" x1="430" y1="284" x2="420" y2="294"/><line class="ls" x1="450" y1="284" x2="440" y2="294"/><line class="ls" x1="470" y1="284" x2="460" y2="294"/><line class="ls" x1="490" y1="284" x2="480" y2="294"/><line class="ls" x1="510" y1="284" x2="500" y2="294"/><line class="ls" x1="530" y1="284" x2="520" y2="294"/><line class="ls" x1="550" y1="284" x2="540" y2="294"/><line class="ls" x1="570" y1="284" x2="560" y2="294"/></g><line class="l" x1="100" y1="280" x2="100" y2="100"/><line class="l" x1="500" y1="280" x2="500" y2="100"/><line class="l" x1="100" y1="200" x2="500" y2="200"/><circle class="l f" cx="300" cy="141.3" r="13.299999999999999"/><line class="l" x1="300" y1="154.60000000000002" x2="300" y2="215.4"/><path class="l" d="M275.3 204.0 L300 167.9 L324.7 204.0"/><path class="l" d="M281.0 280 L300 215.4 L319.0 280"/><line class="k" x1="250" y1="200" x2="250" y2="280"/><text x="244" y="245" class="ts" text-anchor="end">bel hizası</text><path class="l f" d="M160 280 l-8 -26 h16 z"/><path class="l f" d="M300 280 l-8 -26 h16 z"/><path class="l f" d="M440 280 l-8 -26 h16 z"/><text x="300" y="318" class="ts" text-anchor="middle">alt kenar kazıkla</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="427.6" y="348" width="158.4" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="439.6" y="369" class="ts">ADIM 4 · BAĞLA</text></svg>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#cdebdf"/><circle cx="300" cy="210" r="190" fill="#a9dbc8"/><g class="sahne" transform="translate(-71.3 5.5) scale(1.238)"><g class="tasar"><rect x="-500" y="280" width="1600" height="600" fill="#7fbfa4"/><path class="l" d="M-500 280H1100"/></g><path d="M100.0 276.0L100.0 60.0M500.0 276.0L500.0 60.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="29.0"/><path d="M100.0 276.0L100.0 60.0M500.0 276.0L500.0 60.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#a06a3c" stroke-width="20.0"/><path class="l f" d="M112 200H488L520 276H80Z" style="fill:#3f8fb5"/><path d="M100 200H500" style="stroke:#14212b;stroke-width:18;fill:none;stroke-linecap:round;stroke-linejoin:round"/><path d="M100 200H500" style="stroke:#ffb703;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round"/><path d="M289.6 224.7L287.4 290.2M310.4 224.7L312.6 290.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="25.1"/><path d="M289.6 224.7L287.4 290.2M310.4 224.7L312.6 290.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3d5266" stroke-width="16.1"/><path d="M278.1 169.5L268.9 213.2M321.9 169.5L331.1 213.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="20.5"/><path d="M278.1 169.5L268.9 213.2M321.9 169.5L331.1 213.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="11.5"/><path d="M278.1 169.5L273.5 191.3M321.9 169.5L326.5 191.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="23.9"/><path d="M278.1 169.5L273.5 191.3M321.9 169.5L326.5 191.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#12806f" stroke-width="14.9"/><path d="M290.8 174.1L290.8 215.5L309.2 215.5L309.2 174.1M300.0 174.1L300.0 213.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="34.3"/><path d="M290.8 174.1L290.8 215.5L309.2 215.5L309.2 174.1M300.0 174.1L300.0 213.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#12806f" stroke-width="25.3"/><g transform="translate(300.0 135.0) rotate(0)"><circle r="20.7" fill="#eeb084" stroke="#14212b" stroke-width="6.0"/><path d="M-20.7 2.1C-23.8 -16.6 -10.3 -23.8 0.0 -22.8C10.3 -23.8 23.8 -16.6 20.7 2.1C17.6 -4.1 15.5 -7.2 12.4 -10.3C4.1 -6.2 -8.3 -6.2 -14.5 -10.3C-17.6 -6.2 -18.6 -2.1 -20.7 2.1Z" fill="#4a2c1c" stroke="#14212b" stroke-width="2.5" stroke-linejoin="round"/><path d="M-8.3 3.1v.1M8.3 3.1v.1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#14212b" stroke-width="3.1"/><path d="M-4.6 11.4q4.6 2.5 9.1 0.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#14212b" stroke-width="3.1"/></g><line class="k" x1="210" y1="200" x2="210" y2="296"/><text x="200" y="180" class="t" text-anchor="middle">bel hizası</text><path class="l f" d="M90 296 l-9 -30 h18 z" style="fill:#3a4650"/><path class="l f" d="M430 296 l-9 -30 h18 z" style="fill:#3a4650"/><path class="l f" d="M510 296 l-9 -30 h18 z" style="fill:#3a4650"/></g></svg>

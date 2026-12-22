@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Isınan yer sarılı tutulur; yeniden donacaksa çözülmeye çalışılmaz"><title>Isınan yer sarılı tutulur; yeniden donacaksa çözülmeye çalışılmaz</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#ffe0d6"/><circle cx="300" cy="210" r="190" fill="#ffc9ba"/><g class="sahne" transform="translate(-128.5 -61.0) scale(1.329)"><path d="M167.2 322.4L170.4 258.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="49.2"/><path d="M164.0 264.8L164.0 229.6L202.4 229.6L202.4 264.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="52.4"/><path d="M151.2 226.4L144.8 168.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="28.4"/><path d="M173.6 220.0L175.2 149.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="28.4"/><path d="M196.0 220.0L202.4 156.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="28.4"/><path d="M215.2 226.4L231.2 178.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="26.8"/><path d="M205.6 268.0L250.4 248.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="31.6"/><path d="M167.2 322.4L170.4 258.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="38.4"/><path d="M164.0 264.8L164.0 229.6L202.4 229.6L202.4 264.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="41.6"/><path d="M151.2 226.4L144.8 168.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="17.6"/><path d="M173.6 220.0L175.2 149.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="17.6"/><path d="M196.0 220.0L202.4 156.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="17.6"/><path d="M215.2 226.4L231.2 178.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="16.0"/><path d="M205.6 268.0L250.4 248.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="20.8"/><rect class="l f" x="144.8" y="293.6" width="48.0" height="41.6" rx="8.0" style="fill:#8fa1b3"/><rect x="120" y="130" width="130" height="150" rx="8" fill="#fff" fill-opacity=".62" stroke="#14212b" stroke-width="5"/><path class="beyaz" d="M135.6 220.0l15.6 -45.0M151.2 235.0l20.8 -60.0"/><path d="M430.0 160.0L480.2 189.0M459.1 176.8l4.5 18.0M459.1 176.8l17.9 -5.1M430.0 160.0L430.0 218.0M430.0 193.6l-13.3 12.9M430.0 193.6l13.3 12.9M430.0 160.0L379.8 189.0M400.9 176.8l-17.9 -5.1M400.9 176.8l-4.5 18.0M430.0 160.0L379.8 131.0M400.9 143.2l-4.5 -18.0M400.9 143.2l-17.9 5.1M430.0 160.0L430.0 102.0M430.0 126.4l13.3 -12.9M430.0 126.4l-13.3 -12.9M430.0 160.0L480.2 131.0M459.1 143.2l17.9 5.1M459.1 143.2l4.5 -18.0" fill="none" stroke="#14212b" stroke-width="15" stroke-linecap="round"/><path d="M430.0 160.0L480.2 189.0M459.1 176.8l4.5 18.0M459.1 176.8l17.9 -5.1M430.0 160.0L430.0 218.0M430.0 193.6l-13.3 12.9M430.0 193.6l13.3 12.9M430.0 160.0L379.8 189.0M400.9 176.8l-17.9 -5.1M400.9 176.8l-4.5 18.0M430.0 160.0L379.8 131.0M400.9 143.2l-4.5 -18.0M400.9 143.2l-17.9 5.1M430.0 160.0L430.0 102.0M430.0 126.4l13.3 -12.9M430.0 126.4l-13.3 -12.9M430.0 160.0L480.2 131.0M459.1 143.2l17.9 5.1M459.1 143.2l4.5 -18.0" fill="none" stroke="#bfe6fb" stroke-width="8" stroke-linecap="round"/><g fill="none" stroke="#fff" stroke-width="23"><circle cx="430" cy="160" r="86"/><path d="M369.2 99.2L490.8 220.8"/></g><g fill="none" stroke="#d31f35" stroke-width="14"><circle cx="430" cy="160" r="86"/><path d="M369.2 99.2L490.8 220.8"/></g></g></svg>

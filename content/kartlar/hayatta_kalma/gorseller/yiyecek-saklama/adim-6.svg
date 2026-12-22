@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Soğuktan çıkan bozulabilir yiyecek 2 saat içinde; 32 derecenin üstünde 1 saat içinde yenir"><title>Soğuktan çıkan bozulabilir yiyecek 2 saat içinde; 32 derecenin üstünde 1 saat içinde yenir</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Soğuktan çıkan bozulabilir yiyecek 2 saat içinde; 32 derecenin üstünde 1 saat içinde yenir"><title>Soğuktan çıkan bozulabilir yiyecek 2 saat içinde; 32 derecenin üstünde 1 saat içinde yenir</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><line class="k" x1="300" y1="30" x2="300" y2="290"/><circle class="l f" cx="150" cy="150" r="75"/><line class="ls" x1="150.0" y1="88.5" x2="150" y2="75"/><line class="ls" x1="211.5" y1="150.0" x2="225" y2="150"/><line class="ls" x1="150.0" y1="211.5" x2="150" y2="225"/><line class="ls" x1="88.5" y1="150.0" x2="75" y2="150"/><line class="l" x1="150" y1="150" x2="182.25" y2="131.25"/><line class="ls" x1="150" y1="150" x2="150" y2="90.0"/><circle cx="150" cy="150" r="4" fill="#e9f3ff"/><text x="150" y="270" class="tb" text-anchor="middle">2 saat</text><text x="150" y="305" class="ts" text-anchor="middle">soğuktan çıkan et, süt, yemek</text><circle class="a" cx="345" cy="80" r="22"/><line class="ls" x1="375.0" y1="80.0" x2="389.0" y2="80.0"/><line class="ls" x1="366.2132034355964" y1="101.21320343559643" x2="376.1126983722081" y2="111.11269837220809"/><line class="ls" x1="345.0" y1="110.0" x2="345.0" y2="124.0"/><line class="ls" x1="323.7867965644036" y1="101.21320343559643" x2="313.8873016277919" y2="111.11269837220809"/><line class="ls" x1="315.0" y1="80.0" x2="301.0" y2="80.0"/><line class="ls" x1="323.7867965644036" y1="58.78679656440357" x2="313.8873016277919" y2="48.88730162779191"/><line class="ls" x1="345.0" y1="50.0" x2="345.0" y2="36.0"/><line class="ls" x1="366.2132034355964" y1="58.78679656440357" x2="376.11269837220806" y2="48.8873016277919"/><text x="400" y="86" class="t" text-anchor="start">32 °C üstü</text><circle class="l f" cx="450" cy="175" r="60"/><line class="ls" x1="450.0" y1="125.80000000000001" x2="450" y2="115"/><line class="ls" x1="499.2" y1="175.0" x2="510" y2="175"/><line class="ls" x1="450.0" y1="224.2" x2="450" y2="235"/><line class="ls" x1="400.8" y1="175.0" x2="390" y2="175"/><line class="l" x1="450" y1="175" x2="465.0" y2="149.2"/><line class="ls" x1="450" y1="175" x2="450" y2="127.0"/><circle cx="450" cy="175" r="4" fill="#e9f3ff"/><text x="450" y="270" class="tb" text-anchor="middle">1 saat</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="389.20000000000005" y="348" width="196.79999999999998" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="401.20000000000005" y="369" class="ts">ADIM 6 · SAATİ SAY</text></svg>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#cdebdf"/><circle cx="300" cy="210" r="190" fill="#a9dbc8"/><g class="sahne" transform="translate(-26.9 22.7) scale(1.106)"><line class="k" x1="300" y1="20" x2="300" y2="320"/><circle class="l f" cx="140" cy="110" r="82"/><line class="ls" x1="140.0" y1="46.04" x2="140.0" y2="36.2"/><line class="ls" x1="203.96" y1="110.0" x2="213.8" y2="110.0"/><line class="ls" x1="140.0" y1="173.96" x2="140.0" y2="183.8"/><line class="ls" x1="76.03999999999999" y1="110.0" x2="66.2" y2="110.0"/><line class="l" x1="140" y1="110" x2="175.26" y2="89.5"/><line x1="140" y1="110" x2="140" y2="44.39999999999999" stroke="#d31f35" stroke-width="5" stroke-linecap="round"/><circle cx="140" cy="110" r="5" fill="#14212b"/><text x="140" y="236" class="tb" text-anchor="middle">2 saat</text><text x="140" y="276" class="t" text-anchor="middle">soğuktan çıkan</text><text x="140" y="306" class="t" text-anchor="middle">et, süt, yemek</text><circle class="l f" cx="460" cy="110" r="82"/><line class="ls" x1="460.0" y1="46.04" x2="460.0" y2="36.2"/><line class="ls" x1="523.96" y1="110.0" x2="533.8" y2="110.0"/><line class="ls" x1="460.0" y1="173.96" x2="460.0" y2="183.8"/><line class="ls" x1="396.04" y1="110.0" x2="386.2" y2="110.0"/><line class="l" x1="460" y1="110" x2="480.5" y2="74.74000000000001"/><line x1="460" y1="110" x2="460" y2="44.39999999999999" stroke="#d31f35" stroke-width="5" stroke-linecap="round"/><circle cx="460" cy="110" r="5" fill="#14212b"/><text x="460" y="236" class="tb" text-anchor="middle">1 saat</text><path d="M370.0 280.0L384.0 280.0" stroke="#ff7a1a" stroke-width="9" stroke-linecap="round"/><path d="M363.0 297.0L372.9 306.9" stroke="#ff7a1a" stroke-width="9" stroke-linecap="round"/><path d="M346.0 304.0L346.0 318.0" stroke="#ff7a1a" stroke-width="9" stroke-linecap="round"/><path d="M329.0 297.0L319.1 306.9" stroke="#ff7a1a" stroke-width="9" stroke-linecap="round"/><path d="M322.0 280.0L308.0 280.0" stroke="#ff7a1a" stroke-width="9" stroke-linecap="round"/><path d="M329.0 263.0L319.1 253.1" stroke="#ff7a1a" stroke-width="9" stroke-linecap="round"/><path d="M346.0 256.0L346.0 242.0" stroke="#ff7a1a" stroke-width="9" stroke-linecap="round"/><path d="M363.0 263.0L372.9 253.1" stroke="#ff7a1a" stroke-width="9" stroke-linecap="round"/><circle class="l f" cx="346" cy="280" r="14" style="fill:#ffd23f"/><text x="386" y="290" class="t" text-anchor="start">32 °C üstü</text></g></svg>

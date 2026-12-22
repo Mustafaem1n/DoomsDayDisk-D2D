@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Baş ağrısı, baş dönmesi, bulantı, halsizlik: karbonmonoksit olabilir"><title>Baş ağrısı, baş dönmesi, bulantı, halsizlik: karbonmonoksit olabilir</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Baş ağrısı, baş dönmesi, bulantı, halsizlik: karbonmonoksit olabilir"><title>Baş ağrısı, baş dönmesi, bulantı, halsizlik: karbonmonoksit olabilir</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><circle class="l f" cx="170" cy="95.60000000000002" r="19.599999999999998"/><line class="l" x1="170" y1="115.20000000000002" x2="170" y2="204.8"/><path class="l" d="M128.0 76.0 L170 134.8 L212.0 76.0"/><path class="l" d="M142.0 300 L170 204.8 L198.0 300"/><path class="ls" d="M130 66 q20 -14 40 0 q20 14 40 0 M120 52 q30 -20 60 0 q30 20 60 0"/><line class="ls" x1="205" y1="92" x2="300" y2="70"/><circle cx="205" cy="92" r="4" fill="#e9f3ff"/><text x="308" y="76" class="t" text-anchor="start">baş ağrısı</text><line class="ls" x1="190" y1="110" x2="300" y2="120"/><circle cx="190" cy="110" r="4" fill="#e9f3ff"/><text x="308" y="126" class="t" text-anchor="start">baş dönmesi</text><line class="ls" x1="175" y1="160" x2="300" y2="170"/><circle cx="175" cy="160" r="4" fill="#e9f3ff"/><text x="308" y="176" class="t" text-anchor="start">bulantı, halsizlik</text><text x="300" y="250" class="t" text-anchor="start">grip sanma</text><circle class="l f" cx="520" cy="212.4" r="8.4"/><line class="l" x1="520" y1="220.8" x2="520" y2="259.2"/><path class="l" d="M502.0 204.0 L520 229.2 L538.0 204.0"/><path class="l" d="M508.0 300 L520 259.2 L532.0 300"/><text x="520" y="160" class="ts" text-anchor="middle">yanındakilerde</text><text x="520" y="182" class="ts" text-anchor="middle">de var mı?</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="408.4" y="348" width="177.6" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="420.4" y="369" class="ts">ADIM 1 · FARK ET</text></svg>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#cdebdf"/><circle cx="300" cy="210" r="190" fill="#a9dbc8"/><g class="sahne" transform="translate(4.9 20.8) scale(1.034)"><path class="l f" d="M70 340Q76 262 170 256H230Q324 262 330 340Z" style="fill:#8fa1b3"/><path d="M200.0 230.0L200.0 262.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="53.0"/><path d="M200.0 230.0L200.0 262.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#d98f60" stroke-width="44.0"/><g transform="translate(200.0 150.0) rotate(0)"><circle r="82.0" fill="#eeb084" stroke="#14212b" stroke-width="6.0"/><path d="M-82.0 8.2C-94.3 -65.6 -41.0 -94.3 0.0 -90.2C41.0 -94.3 94.3 -65.6 82.0 8.2C69.7 -16.4 61.5 -28.7 49.2 -41.0C16.4 -24.6 -32.8 -24.6 -57.4 -41.0C-69.7 -24.6 -73.8 -8.2 -82.0 8.2Z" fill="#4a2c1c" stroke="#14212b" stroke-width="9.8" stroke-linejoin="round"/><path d="M-32.8 12.3v.1M32.8 12.3v.1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#14212b" stroke-width="12.3"/><path d="M-18.0 50.8q18.0 -13.1 36.1 0.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#14212b" stroke-width="12.3"/></g><path d="M66.0 330.0L40.0 236.0L112.0 146.0M334.0 330.0L360.0 236.0L288.0 146.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="43.0"/><path d="M66.0 330.0L40.0 236.0L112.0 146.0M334.0 330.0L360.0 236.0L288.0 146.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="34.0"/><path class="ses" d="M120 34q26 -26 52 0t52 0t52 0"/><line class="ls" x1="284" y1="96" x2="390" y2="60"/><circle cx="284" cy="96" r="6" fill="#14212b"/><text x="398" y="67" class="t" text-anchor="start">baş ağrısı</text><line class="ls" x1="284" y1="126" x2="390" y2="126"/><circle cx="284" cy="126" r="6" fill="#14212b"/><text x="398" y="133" class="t" text-anchor="start">baş dönmesi</text><line class="ls" x1="262" y1="300" x2="390" y2="200"/><circle cx="262" cy="300" r="6" fill="#14212b"/><text x="398" y="207" class="t" text-anchor="start">bulantı</text><path d="M493.7 296.6L492.3 336.5M506.3 296.6L507.7 336.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="16.2"/><path d="M493.7 296.6L492.3 336.5M506.3 296.6L507.7 336.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3d5266" stroke-width="9.8"/><path d="M486.7 263.0L481.1 289.6M513.3 263.0L518.9 289.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="13.4"/><path d="M486.7 263.0L481.1 289.6M513.3 263.0L518.9 289.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="7.0"/><path d="M486.7 263.0L483.9 276.3M513.3 263.0L516.1 276.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="15.5"/><path d="M486.7 263.0L483.9 276.3M513.3 263.0L516.1 276.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8fa1b3" stroke-width="9.1"/><path d="M494.4 265.8L494.4 291.0L505.6 291.0L505.6 265.8M500.0 265.8L500.0 289.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="24.4"/><path d="M494.4 265.8L494.4 291.0L505.6 291.0L505.6 265.8M500.0 265.8L500.0 289.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8fa1b3" stroke-width="15.4"/><g transform="translate(500.0 242.0) rotate(0)"><circle r="12.6" fill="#eeb084" stroke="#14212b" stroke-width="4.0"/><path d="M-12.6 1.3C-14.5 -10.1 -6.3 -14.5 0.0 -13.9C6.3 -14.5 14.5 -10.1 12.6 1.3C10.7 -2.5 9.4 -4.4 7.6 -6.3C2.5 -3.8 -5.0 -3.8 -8.8 -6.3C-10.7 -3.8 -11.3 -1.3 -12.6 1.3Z" fill="#4a2c1c" stroke="#14212b" stroke-width="2.1" stroke-linejoin="round"/><path d="M-5.0 1.9v.1M5.0 1.9v.1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#14212b" stroke-width="2.6"/><path d="M-2.8 6.9q2.8 1.5 5.5 0.0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#14212b" stroke-width="2.6"/></g></g></svg>

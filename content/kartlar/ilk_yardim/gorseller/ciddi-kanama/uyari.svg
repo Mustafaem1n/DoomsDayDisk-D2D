@@ -1,21 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Fışkıran kanama dakikalar içinde öldürebilir; 112 aranır ve hemen bastırılır"><title>Fışkıran kanama dakikalar içinde öldürebilir; 112 aranır ve hemen bastırılır</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
-</style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M30.0 240.0 L330.0 234.0 Q360.0 240.0 380.0 230.0 L402.0 226.0 Q412.0 214.0 398.0 204.0 L360.0 200.0 L330.0 194.0 L30.0 190.0 Z"/><ellipse cx="260" cy="214" rx="22.0" ry="9.0" fill="#ff5a52"/><path d="M250 228.0 q5 8 0 12 q-5 -4 0 -12z" fill="#ff5a52"/><path d="M268 238.0 q5 8 0 12 q-5 -4 0 -12z" fill="#ff5a52"/><path d="M260 252.0 q5 8 0 12 q-5 -4 0 -12z" fill="#ff5a52"/><path d="M260 205 q-14.0 -50.0 -34.0 -30.0" style="stroke:#ff5a52;stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:10 8"/><path d="M260 205 q4.2 -50.0 10.2 -30.0" style="stroke:#ff5a52;stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:10 8"/><path d="M260 205 q16.8 -50.0 40.8 -30.0" style="stroke:#ff5a52;stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:10 8"/><text x="510" y="110" class="ts" text-anchor="middle">dakikalar içinde</text><text x="510" y="134" class="ts" text-anchor="middle">öldürebilir</text><text x="510" y="200" class="t" text-anchor="middle">112 · bastır</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="370.0" y="348" width="216.0" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="382.0" y="369" class="ts">UYARI · CİDDİ KANAMA</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Koldan kan fışkırıyor"><title>Koldan kan fışkırıyor</title><style>
+.c{stroke:#14212b;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
+.i{stroke:#14212b;stroke-width:4.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.y{font:900 40px system-ui,-apple-system,"Segoe UI",sans-serif;fill:#14212b}
+.bas{animation:bas 1.5s ease-in-out infinite}@keyframes bas{0%,100%{transform:translateY(-9px)}45%,65%{transform:translateY(0)}}
+.in{animation:in 2.4s ease-in-out infinite}@keyframes in{0%,15%{transform:translateY(-26px)}55%,100%{transform:translateY(0)}}
+.kay{animation:kay 1.5s ease-in infinite}@keyframes kay{0%{transform:translateY(24px);opacity:0}40%{opacity:1}100%{transform:translateY(-34px);opacity:0}}
+.tit{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}@keyframes tit{to{transform:scale(1.06,.93)}}
+.vana{animation:vana 3.2s ease-in-out infinite;transform-origin:300px 262px}@keyframes vana{0%,18%{transform:rotate(90deg)}50%,100%{transform:rotate(0)}}
+.don{animation:don 2.6s ease-in-out infinite;transform-origin:212px 206px}@keyframes don{0%{transform:rotate(-38deg)}60%,100%{transform:rotate(0)}}
+.son{animation:son 3.2s ease-in-out infinite}@keyframes son{0%,45%{opacity:0}56%,100%{opacity:1}}
+.nab{animation:nab 1.4s ease-out infinite}@keyframes nab{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="600" height="420" fill="#ffc4b8"/><circle cx="300" cy="215" r="190" fill="#ffab9b"/><path d="M280 262C276 190 250 120 196 92" fill="none" stroke="#d31f35" stroke-width="20" stroke-linecap="round"/><path d="M286 262C290 170 300 110 316 62" fill="none" stroke="#d31f35" stroke-width="24" stroke-linecap="round"/><path d="M294 262C306 190 350 130 404 116" fill="none" stroke="#d31f35" stroke-width="20" stroke-linecap="round"/><path d="M160 104c15 19.5 13.5 33.0 0 33.0s-15 -13.5 0 -33.0z" fill="#d31f35"/><path d="M120 150c12 15.600000000000001 10.8 26.400000000000002 0 26.400000000000002s-12 -10.8 0 -26.400000000000002z" fill="#d31f35"/><path d="M330 14c14 18.2 12.6 30.800000000000004 0 30.800000000000004s-14 -12.6 0 -30.800000000000004z" fill="#d31f35"/><path d="M444 128c16 20.8 14.4 35.2 0 35.2s-16 -14.4 0 -35.2z" fill="#d31f35"/><path d="M478 180c12 15.600000000000001 10.8 26.400000000000002 0 26.400000000000002s-12 -10.8 0 -26.400000000000002z" fill="#d31f35"/><path d="M236 40c11 14.3 9.9 24.200000000000003 0 24.200000000000003s-11 -9.9 0 -24.200000000000003z" fill="#d31f35"/><clipPath id="k"><path d="M70 252C190 246 320 258 400 268C425 268 432 262 440 256C456 236 494 232 504 246C510 258 494 266 486 270C520 270 566 276 562 298C560 314 548 318 540 320C524 336 440 338 400 332C310 346 190 352 70 348Z"/></clipPath><path class="c" d="M70 252C190 246 320 258 400 268C425 268 432 262 440 256C456 236 494 232 504 246C510 258 494 266 486 270C520 270 566 276 562 298C560 314 548 318 540 320C524 336 440 338 400 332C310 346 190 352 70 348Z" fill="#eeb084" /><g clip-path="url(#k)"><path d="M60 322C190 326 320 320 400 308C460 312 520 312 570 304V370H60Z" fill="#d98f60"/></g><path d="M70 252C190 246 320 258 400 268C425 268 432 262 440 256C456 236 494 232 504 246C510 258 494 266 486 270C520 270 566 276 562 298C560 314 548 318 540 320C524 336 440 338 400 332C310 346 190 352 70 348Z" fill="none" class="c"/><path class="i" d="M486 270C474 274 462 275 452 274M560 296C540 299 520 298 504 296M540 319C524 320 510 319 498 316"/><path class="c" d="M-20 236H96C108 266 108 334 96 364H-20Z" fill="#8fa1b3" /><path class="i" d="M74 240C84 270 84 330 74 360"/><path class="" d="M242 258C266 244 310 246 330 261C332 278 322 300 316 292C310 278 304 280 300 294C298 332 286 334 283 312C280 284 272 280 266 292C260 304 248 292 242 258Z" fill="#d31f35" /><path d="M262 262C278 256 296 256 310 264" stroke="#a51226" stroke-width="7" stroke-linecap="round" fill="none"/></svg>

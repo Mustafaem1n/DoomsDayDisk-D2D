@@ -2,10 +2,10 @@
 id: ilk_yardim/hava-yolu-tikanmasi
 baslik: Hava yolu tıkanması (boğulma)
 kategori: ilk_yardim
+kime: baskasina
 hayati: true
 anahtar_kelimeler: [boğulma, tıkanma, heimlich, karın basısı, sırt vuruşu, nefes alamıyor, boğazına kaçtı, yabancı cisim, öksürük]
-es_anlamlilar: [boğazında kaldı, boğazına bir şey kaçtı, yemek boğazında kaldı, nefes borusuna kaçtı, nefes alamıyor, konuşamıyor, boğuluyor, bebek boğuluyor, çocuk boğuluyor, heimlich manevrası, heimlik, morardı, kendi kendine heimlich]
-sekmeler: [kendine, baskasina]
+es_anlamlilar: [boğazında kaldı, boğazına bir şey kaçtı, yemek boğazında kaldı, nefes borusuna kaçtı, nefes alamıyor, konuşamıyor, boğuluyor, bebek boğuluyor, çocuk boğuluyor, heimlich manevrası, heimlik, morardı]
 kaynaklar:
   - ad: "MEB İlk Yardım (Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı, 2025, kapsamında), Solunum Yolu Tıkanıklığı"
     url: "https://ilkyardim.meb.gov.tr/ilk-yardim-uygulamalari/solunum-yolu-tikanikligi/"
@@ -21,10 +21,6 @@ kaynaklar:
     erisim_tarihi: 2026-12-09
   - ad: "MedlinePlus (ABD Ulusal Tıp Kütüphanesi), Choking - adult or child over 1 year"
     url: "https://medlineplus.gov/ency/article/000049.htm"
-    lisans: "A.D.A.M., Inc. telifli içerik (MedlinePlus ansiklopedisi); metin alınmadı, kendi cümlemizle"
-    erisim_tarihi: 2026-12-09
-  - ad: "MedlinePlus (ABD Ulusal Tıp Kütüphanesi), Heimlich maneuver on self"
-    url: "https://medlineplus.gov/ency/article/001983.htm"
     lisans: "A.D.A.M., Inc. telifli içerik (MedlinePlus ansiklopedisi); metin alınmadı, kendi cümlemizle"
     erisim_tarihi: 2026-12-09
 kontrol_eden: null
@@ -52,13 +48,7 @@ surum: 1
 4. 5 göğüs basısı: başı aşağıda kalsın. İki parmakla göğüs kemiğinin alt kısmına 5 kez bas.
 5. Sürdür: cisim çıkana kadar 5 sırt vuruşu, 5 göğüs basısı. 112'yi arat. Bebek bayılırsa "Kalp masajı — çocuk ve bebek" kartına geç.
 
-## Kendine
-- Öksür: güçlü öksürmeye çalış.
-- Göster: konuşamıyorsan elini boğazına götür, çevredekilere boğulduğunu göster.
-- Kendine karın basısı: bir elini yumruk yap, göbeğinin üstüne, kaburgalarının altına koy. Öbür elinle kavra, içeri ve yukarı doğru sertçe bastır.
-- Sandalye: karnının üst kısmını sandalye sırtına ya da masa kenarına dayayıp kendini sertçe üstüne bastır. Cisim çıkana kadar tekrarla.
-
-## Başkasına
+## Çocukta ve hamilede
 - Çocukta (1 yaşından büyük): aynı adımları uygula; boyuna göre arkasında diz çök.
 - Hamile ya da çok kilolu kişide: karın yerine göğüs basısı yap. Kollarını göğsüne sar, yumruğunu göğüs kemiğinin ortasına koy, geriye doğru sertçe bastır.
 
@@ -78,7 +68,7 @@ KONTROLCÜ İÇİN, KAYNAKLAR ARASINDAKİ FARKLAR:
   a) Bilinci kapanınca: MEB "şah damarından nabız ve solunum değerlendirilir". RCUK/ERC 2025 halktan nabız kontrolü beklemiyor (yetişkin kalp masajı kartıyla da uyumsuz olur). Kaçınılabilir fark olduğu için nabız karta konmadı; "bayılırsa kalp masajına başla" yazıldı.
   b) Bebekte göğüs basısı: MEB iki parmak; RCUK/ERC 2025 iki başparmakla sararak. Ekip kararıyla MEB: iki parmak (çocuk-bebek kalp masajı kartıyla aynı).
   c) 112 zamanı: MEB bilinç kapanınca "tıbbi yardım istenir"; RCUK/ERC 5 karın basısından sonra cisim çıkmadıysa ara. Kartta ERC'nin zamanı (MEB ile çelişmiyor, daha erken).
-  d) 1 yaşından büyük çocuk: MEB ayrıca anlatmıyor. RCUK/ERC çocukta da sırt vuruşu ve karın basısı; MedlinePlus çocukta diz çökmeyi söylüyor. "Başkasına" sekmesinde bu iki kaynakla yazıldı.
+  d) 1 yaşından büyük çocuk: MEB ayrıca anlatmıyor. RCUK/ERC çocukta da sırt vuruşu ve karın basısı; MedlinePlus çocukta diz çökmeyi söylüyor. "Çocukta ve hamilede" bölümünde bu iki kaynakla yazıldı.
   e) Bebekte sırt vuruşunun gücü: MEB "hafifçe vurulur". Kartta güç belirtilmedi; kontrolcü karar versin.
 - Uyarı: MEB (kısmi tıkanma: öksürür, konuşur, dokunulmaz, öksürmeye teşvik edilir; tam tıkanma: nefes alamaz, konuşamaz, morarır), RCUK/ERC (öksürmeye teşvik; öksüremezse sırt vuruşu, sonra karın basısı).
 - Hemen yap 1: RCUK/ERC ("Boğuluyor musun?" diye sor; öksürmeye teşvik et), MEB (yakından izlenir), MedlinePlus (güçlü öksürüp konuşabiliyorsa ilk yardım yapma).
@@ -88,8 +78,8 @@ KONTROLCÜ İÇİN, KAYNAKLAR ARASINDAKİ FARKLAR:
 - Hemen yap 6: MEB (bilinç kapanırsa sert zemine yatırılır, 112, temel yaşam desteği), RCUK/ERC (cevapsız kalırsa CPR'a başla, arandığından emin ol), MedlinePlus (bayılan kişide karın basısı değil göğüs basısı). Bkz. not a.
 - Hemen yap 7: RCUK/ERC (karın basısı ya da göğüs basısıyla kurtarılan herkes sağlık çalışanınca değerlendirilmeli; yaralanma olabilir).
 - Bebekte 1–5: MEB (kolun üzerine ters; çene kavranıp boyundan tutulur; baş gövdeden aşağıda; el bileğinin iç kısmıyla kürek kemikleri arasına 5 vuruş; başı kavranarak diğer kola sırt üstü çevrilir; cisim çıktı mı bakılır; başı aşağıda; 2 parmakla göğüs kemiğinin alt kısmına 5 bası; çıkana kadar dönüşümlü; 112), RCUK/ERC çocuk (görünen cismi tek süpürmeyle çıkar). "Avucunun alt kısmı" MEB'in "el bileğinin iç kısmı"nın sadeleştirmesi. Bkz. not b, e.
-- Kendine: MedlinePlus Heimlich on self (yumruk kaburgaların altına, göbeğin üstüne; diğer elle kavra; hızlı yukarı hareketle bastır; masa kenarı, sandalye ya da korkuluğa karnın üst kısmıyla yüklen; sandalye sırtı küçük bir çalışmada daha yüksek basınç üretti; çıkana kadar tekrarla; kendine karın basısı kurtarıcılara da açık bir işarettir). "Öksür" RCUK/ERC. "Elini boğazına götür" MEB'in tam tıkanma belirtisi (ellerini boynuna götürür) ve MedlinePlus'ın "işaret" notundan.
-- Başkasına: MedlinePlus (çocukta diz çökmek gerekebilir; hamile ya da obez kişide karın yerine göğüs basısı: kollar göğse, yumruk göğüs kemiğinin ortasına, geriye doğru), RCUK/ERC çocuk (sırt vuruşu ve karın basısı). Bkz. not d.
+- Kendine: bu bölüm "hava-yolu-tikanmasi-kendine.md" kartına taşındı; MedlinePlus "Heimlich maneuver on self" kaynağı da oraya alındı.
+- Çocukta ve hamilede: MedlinePlus (çocukta diz çökmek gerekebilir; hamile ya da obez kişide karın yerine göğüs basısı: kollar göğse, yumruk göğüs kemiğinin ortasına, geriye doğru), RCUK/ERC çocuk (sırt vuruşu ve karın basısı). Bkz. not d.
 - Yapma 1: MEB (kısmi tıkanmada dokunulmaz), MedlinePlus. 2: RCUK/ERC ve MedlinePlus (körlemesine parmak süpürmesi yapma). "Daha derine itebilirsin" bizim açıklamamız. 3: MEB ve RCUK/ERC (bebekte göğüs basısı). 4: MedlinePlus (karın basısı bilinci açık kişi için; bayılana göğüs basısı/CPR).
 - Ne zaman yardım çağır 3: RCUK/ERC (bası yapılan herkes değerlendirilmeli). Belirtiler (öksürük, nefes darlığı, yutkunma zorluğu) bizim eklememiz; kontrolcü onaylasın.
 Mayo Clinic 403, Red Cross 410, St John 404 verdi; kullanılmadı. -->

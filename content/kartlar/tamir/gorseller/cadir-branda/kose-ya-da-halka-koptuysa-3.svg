@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Çivinin altına kapak konuyor, bağlantılar en fazla 30 cm arayla"><title>Çivinin altına kapak konuyor, bağlantılar en fazla 30 cm arayla</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Çivinin altına kapak konuyor, bağlantılar en fazla 30 cm arayla"><title>Çivinin altına kapak konuyor, bağlantılar en fazla 30 cm arayla</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><rect class="l f" x="40" y="110" width="260" height="36" rx="4"/><rect x="40" y="96" width="260" height="14" fill="#e9f3ff" fill-opacity=".14" stroke="#e9f3ff" stroke-width="2"/><line class="l" x1="80" y1="72.0" x2="80" y2="132.0"/><line class="l" x1="68.0" y1="72.0" x2="92.0" y2="72.0"/><path class="l" d="M58.0 94.0 L62.0 82 L98.0 82 L102.0 94.0"/><line class="l" x1="170" y1="72.0" x2="170" y2="132.0"/><line class="l" x1="158.0" y1="72.0" x2="182.0" y2="72.0"/><path class="l" d="M148.0 94.0 L152.0 82 L188.0 82 L192.0 94.0"/><line class="l" x1="260" y1="72.0" x2="260" y2="132.0"/><line class="l" x1="248.0" y1="72.0" x2="272.0" y2="72.0"/><path class="l" d="M238.0 94.0 L242.0 82 L278.0 82 L282.0 94.0"/><line class="ls" x1="84" y1="200" x2="166" y2="200" marker-end="url(#ok)" marker-start="url(#ok)"/><text x="125" y="230" class="ts" text-anchor="middle">en fazla 30 cm</text><text x="460" y="120" class="ts" text-anchor="middle">çivinin altına</text><text x="460" y="144" class="ts" text-anchor="middle">pul ya da şişe kapağı</text><text x="460" y="200" class="ts" text-anchor="middle">ya da brandayı</text><text x="460" y="224" class="ts" text-anchor="middle">çıtaya sarıp çak</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="398.8" y="348" width="187.2" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="410.8" y="369" class="ts">KÖŞE 3 · YÜKÜ YAY</text></svg>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#ffe9a6"/><circle cx="300" cy="210" r="190" fill="#ffd763"/><g class="sahne" transform="translate(2.5 -52.0) scale(1.75)"><rect class="l f" x="40" y="110" width="260" height="40" rx="4" style="fill:#c98a55"/><rect class="l f" x="40" y="94" width="260" height="18" rx="3" style="fill:#3f8fb5"/><path d="M80.0 72.0L80.0 132.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="12.4"/><path d="M80.0 72.0L80.0 132.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#90a4ae" stroke-width="6.0"/><path class="l f" d="M56.0 95.0 L61.0 82 H99.0 L104.0 95.0Z" style="fill:#d31f35"/><rect class="l f" x="65.0" y="66.0" width="30.0" height="9.0" rx="2" style="fill:#90a4ae"/><path d="M170.0 72.0L170.0 132.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="12.4"/><path d="M170.0 72.0L170.0 132.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#90a4ae" stroke-width="6.0"/><path class="l f" d="M146.0 95.0 L151.0 82 H189.0 L194.0 95.0Z" style="fill:#d31f35"/><rect class="l f" x="155.0" y="66.0" width="30.0" height="9.0" rx="2" style="fill:#90a4ae"/><path d="M260.0 72.0L260.0 132.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="12.4"/><path d="M260.0 72.0L260.0 132.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#90a4ae" stroke-width="6.0"/><path class="l f" d="M236.0 95.0 L241.0 82 H279.0 L284.0 95.0Z" style="fill:#d31f35"/><rect class="l f" x="245.0" y="66.0" width="30.0" height="9.0" rx="2" style="fill:#90a4ae"/><line class="olcu" x1="84" y1="200" x2="166" y2="200"/><path class="olcu" d="M84.0 188.0L84.0 212.0"/><path class="olcu" d="M166.0 188.0L166.0 212.0"/><text x="125" y="230" class="ts" text-anchor="middle">en fazla 30 cm</text></g></svg>

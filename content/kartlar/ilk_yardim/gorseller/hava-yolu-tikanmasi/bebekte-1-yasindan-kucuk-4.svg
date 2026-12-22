@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Başı aşağıda kalan bebeğin göğüs kemiğinin alt kısmına iki parmakla 5 kez basılır"><title>Başı aşağıda kalan bebeğin göğüs kemiğinin alt kısmına iki parmakla 5 kez basılır</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Başı aşağıda kalan bebeğin göğüs kemiğinin alt kısmına iki parmakla 5 kez basılır"><title>Başı aşağıda kalan bebeğin göğüs kemiğinin alt kısmına iki parmakla 5 kez basılır</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l" d="M160 290 L460 262"/><path class="ls" d="M160 302 L460 274"/><g transform="rotate(-6 300 270)"><circle class="l f" cx="170" cy="243.0" r="31.5"/><path class="l f" d="M200.0 267.0 Q215.0 216.0 275.0 219.0 Q347.0 222.0 356.0 255.0 Q350.0 276.0 275.0 276.0 L209.0 276.0 Z"/><path class="l" d="M347.0 243.0 q20 -10 34 6 M344.0 261.0 q22 -2 36 14"/></g><rect class="l f" x="250.8" y="170.0" width="9.600000000000001" height="56.0" rx="6"/><rect class="l f" x="263.6" y="173.2" width="9.600000000000001" height="52.800000000000004" rx="6"/><rect class="l f" x="242.8" y="130.0" width="38.400000000000006" height="41.6" rx="14"/><text x="500" y="110" class="tb" text-anchor="middle">5 ×</text><text x="500" y="150" class="ts" text-anchor="middle">iki parmakla</text><text x="500" y="174" class="ts" text-anchor="middle">göğüs kemiğinin</text><text x="500" y="198" class="ts" text-anchor="middle">alt kısmı</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="331.6" y="348" width="254.39999999999998" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="343.6" y="369" class="ts">BEBEK 4 · 5 GÖĞÜS BASISI</text></svg>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#ffe0d6"/><circle cx="300" cy="210" r="190" fill="#ffc9ba"/><g class="sahne" transform="translate(-81.1 17.5) scale(1.161)"><path d="M140.0 312.0L420.0 284.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="35.0"/><path d="M140.0 312.0L420.0 284.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="26.0"/><path d="M424.0 283.0L510.0 274.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="47.0"/><path d="M424.0 283.0L510.0 274.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#12806f" stroke-width="38.0"/><g transform="rotate(-6 300 270)"><path d="M326.0 256.0L362.0 235.0L392.0 265.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="28.5"/><path d="M326.0 256.0L362.0 235.0L392.0 265.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="19.5"/><path d="M230.0 250.0L320.0 253.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="55.5"/><path d="M230.0 250.0L320.0 253.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#ffd98a" stroke-width="46.5"/><path d="M239.0 253.0L266.0 268.0L296.0 265.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="22.5"/><path d="M239.0 253.0L266.0 268.0L296.0 265.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="13.5"/><g transform="translate(170.0 245.5) rotate(-90)"><circle r="34.5" fill="#eeb084" stroke="#14212b" stroke-width="6.0"/><path d="M-3.5 -32.8q3.5 12.1 12.1 6.9" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#14212b" stroke-width="5.2"/><path d="M17.2 -2.8v8.3M21.4 17.2h6.9" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#14212b" stroke-width="5.2"/></g></g><path d="M278.0 131.6L306.8 74.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="34.6"/><path d="M278.0 131.6L306.8 74.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="25.6"/><path d="M310.0 69.2L334.0 26.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="44.2"/><path d="M310.0 69.2L334.0 26.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#12806f" stroke-width="35.2"/><path d="M256.4 219.6L259.6 158.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="19.4"/><path d="M269.2 219.6L272.4 158.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="19.4"/><path d="M262.0 152.4L278.0 149.2L273.2 136.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="39.4"/><path d="M250.8 155.6L242.8 170.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="18.6"/><path d="M256.4 219.6L259.6 158.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="10.4"/><path d="M269.2 219.6L272.4 158.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="10.4"/><path d="M262.0 152.4L278.0 149.2L273.2 136.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="30.4"/><path d="M250.8 155.6L242.8 170.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="9.6"/><path class="ls" d="M263.6 214.8l3.2 -49.6"/><text x="500" y="110" class="tb" text-anchor="middle">5 ×</text></g></svg>

@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="İçme suyu, konserve ve bozulmayan gıda"><title>İçme suyu, konserve ve bozulmayan gıda</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="İçme suyu, konserve ve bozulmayan gıda"><title>İçme suyu, konserve ve bozulmayan gıda</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M63.6 280 V172.0 Q63.6 148.0 80.4 138.4 V121.6 H99.6 V138.4 Q116.4 148.0 116.4 172.0 V280 Z"/><rect class="suf" x="66.0" y="184.0" width="48.0" height="93.6"/><path class="l f" d="M123.6 280 V172.0 Q123.6 148.0 140.4 138.4 V121.6 H159.6 V138.4 Q176.4 148.0 176.4 172.0 V280 Z"/><rect class="suf" x="126.0" y="184.0" width="48.0" height="93.6"/><rect class="l f" x="240" y="200" width="60" height="80" rx="6"/><line class="ls" x1="240" y1="216" x2="300" y2="216"/><rect class="l f" x="320" y="200" width="60" height="80" rx="6"/><line class="ls" x1="320" y1="216" x2="380" y2="216"/><rect class="l f" x="420" y="210" width="120" height="70" rx="10"/><text x="120" y="320" class="ts" text-anchor="middle">su</text><text x="320" y="320" class="ts" text-anchor="middle">konserve</text><text x="480" y="320" class="ts" text-anchor="middle">kuru gıda</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="446.8" y="348" width="139.2" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="458.8" y="369" class="ts">ADIM 1 · KOY</text></svg>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#cdebdf"/><circle cx="300" cy="210" r="190" fill="#a9dbc8"/><g class="sahne" transform="translate(26.7 97.1) scale(0.911)"><rect class="l f" x="0.0" y="0" width="190.7" height="250" rx="20"/><g transform="translate(95.3 109.0) scale(1.27)"><path class="l f" d="M-41.84 50 V-14.799999999999997 Q-41.84 -29.200000000000003 -31.759999999999998 -34.959999999999994 V-42.16 H-20.240000000000002 V-34.959999999999994 Q-10.16 -29.200000000000003 -10.16 -14.799999999999997 V50 Z" style="fill:#e8f6fd"/><rect class="suf" x="-39.68" y="-10.479999999999997" width="27.36" height="58.32"/><path class="l" d="M-41.84 50 V-14.799999999999997 Q-41.84 -29.200000000000003 -31.759999999999998 -34.959999999999994 V-42.16 H-20.240000000000002 V-34.959999999999994 Q-10.16 -29.200000000000003 -10.16 -14.799999999999997 V50 Z"/><rect class="l f" x="-33.92" y="-52.239999999999995" width="15.84" height="10.799999999999999" rx="3" style="fill:#1457d9"/><path class="l f" d="M10.16 50 V-14.799999999999997 Q10.16 -29.200000000000003 20.240000000000002 -34.959999999999994 V-42.16 H31.759999999999998 V-34.959999999999994 Q41.84 -29.200000000000003 41.84 -14.799999999999997 V50 Z" style="fill:#e8f6fd"/><rect class="suf" x="12.32" y="-10.479999999999997" width="27.36" height="58.32"/><path class="l" d="M10.16 50 V-14.799999999999997 Q10.16 -29.200000000000003 20.240000000000002 -34.959999999999994 V-42.16 H31.759999999999998 V-34.959999999999994 Q41.84 -29.200000000000003 41.84 -14.799999999999997 V50 Z"/><rect class="l f" x="18.08" y="-52.239999999999995" width="15.84" height="10.799999999999999" rx="3" style="fill:#1457d9"/></g><text x="95.3" y="234" class="ts" text-anchor="middle">su</text><rect class="l f" x="204.7" y="0" width="190.7" height="250" rx="20"/><g transform="translate(300.0 109.0) scale(1.27)"><path class="l f" d="M-62.5 -30.0 L-62.5 38.4 A28.5 7.6 0 0 0 -5.5 38.4 V-30.0 Z" style="fill:#cfd8dc"/><path class="ls f" d="M-62.5 -8.719999999999999Q-34 0.3999999999999986 -5.5 -8.719999999999999V24.72Q-34 33.84 -62.5 24.72Z" style="fill:#d31f35"/><ellipse class="l f" cx="-34" cy="-30.0" rx="28.5" ry="7.6" style="fill:#e9eff2"/><path class="l f" d="M5.5 -30.0 L5.5 38.4 A28.5 7.6 0 0 0 62.5 38.4 V-30.0 Z" style="fill:#cfd8dc"/><path class="ls f" d="M5.5 -8.719999999999999Q34 0.3999999999999986 62.5 -8.719999999999999V24.72Q34 33.84 5.5 24.72Z" style="fill:#d31f35"/><ellipse class="l f" cx="34" cy="-30.0" rx="28.5" ry="7.6" style="fill:#e9eff2"/></g><text x="300.0" y="234" class="ts" text-anchor="middle">konserve</text><rect class="l f" x="409.3" y="0" width="190.7" height="250" rx="20"/><g transform="translate(504.7 109.0) scale(1.27)"><path class="l f" d="M-38.0 50.0 Q-47.1 4.4 -27.4 -33.6 L27.4 -33.6 Q47.1 4.4 38.0 50.0 Z" style="fill:#e3c08a"/><path class="l f" d="M-10.6 -32.1 L-15.2 -51.8 L15.2 -51.8 L10.6 -32.1Z" style="fill:#c89f63"/></g><text x="504.7" y="234" class="ts" text-anchor="middle">kuru gıda</text></g></svg>

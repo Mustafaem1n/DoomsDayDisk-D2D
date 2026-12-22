@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Yumruk göbeğin üstüne, kaburgaların altına konur, öbür elle kavranıp içeri ve yukarı bastırılır"><title>Yumruk göbeğin üstüne, kaburgaların altına konur, öbür elle kavranıp içeri ve yukarı bastırılır</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#ffe0d6"/><circle cx="300" cy="210" r="190" fill="#ffc9ba"/><g class="sahne" transform="translate(-35.4 -10.5) scale(1.309)"><g class="tasar"><rect x="-500" y="300" width="1600" height="600" fill="#f3ab98"/><path class="l" d="M-500 300H1100"/></g><path d="M220.0 191.9L205.1 242.5L201.6 290.8L215.4 293.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="28.5"/><path d="M220.0 191.9L205.1 242.5L201.6 290.8L215.4 293.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3d5266" stroke-width="19.5"/><path d="M220.0 191.9L234.9 242.5L236.1 290.8L249.9 293.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="28.5"/><path d="M220.0 191.9L234.9 242.5L236.1 290.8L249.9 293.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3d5266" stroke-width="19.5"/><path d="M220.0 180.4L235.3 99.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="50.4"/><path d="M220.0 180.4L235.3 99.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8fa1b3" stroke-width="41.4"/><g transform="translate(243.4 54.6) rotate(6)"><circle r="24.1" fill="#eeb084" stroke="#14212b" stroke-width="6.0"/><path d="M7.2 -23.7C-12.1 -30.2 -29.0 -12.1 -24.1 4.8C-22.9 12.1 -19.3 15.7 -14.5 19.3C-15.0 7.2 -12.1 2.4 -7.2 -2.4C-6.0 -10.9 9.7 -8.5 17.4 -17.4C15.0 -21.3 10.9 -22.9 7.2 -23.7Z" fill="#4a2c1c" stroke="#14212b" stroke-width="2.9" stroke-linejoin="round"/><path d="M12.1 0.5v.1M10.1 13.3h7.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#14212b" stroke-width="3.6"/></g><path d="M236.1 95.3L254.1 145.3L240.0 151.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="21.0"/><path d="M236.1 95.3L254.1 145.3L240.0 151.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="12.0"/><path d="M236.1 95.3L254.1 145.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="27.0"/><path d="M236.1 95.3L254.1 145.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8fa1b3" stroke-width="18.0"/><circle class="l f" cx="244" cy="151.0" r="15" style="fill:#eeb084"/><path class="ls" d="M238.5 147.0h11M238.5 154.0h11"/><path d="M314 181.0 Q274 171.0 262 131.0" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" marker-end="url(#ob)"/><path d="M314 181.0 Q274 171.0 262 131.0" fill="none" stroke="#1457d9" stroke-width="13" stroke-linecap="round" marker-end="url(#ok)"/></g></svg>

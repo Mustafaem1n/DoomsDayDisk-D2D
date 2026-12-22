@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Beze sarılı buz en fazla 20 dakika tutulur, 2–3 saatte bir tekrarlanabilir"><title>Beze sarılı buz en fazla 20 dakika tutulur, 2–3 saatte bir tekrarlanabilir</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#ffe0d6"/><circle cx="300" cy="210" r="190" fill="#ffc9ba"/><g class="sahne" transform="translate(-17.8 48.9) scale(1.129)"><clipPath id="kl40_250_100"><path d="M40.0 196.0 C140.0 192.0 240.0 196.0 328.0 203.0 C346.0 204.0 352.0 200.0 360.0 193.0 C372.0 180.0 398.0 180.0 403.0 190.0 C407.0 199.0 396.0 205.0 386.0 208.0 C412.0 207.0 440.0 212.0 438.0 225.0 C436.0 236.0 424.0 238.0 420.0 239.0 C408.0 249.0 358.0 249.0 328.0 245.0 C240.0 253.0 140.0 255.0 40.0 250.0 Z"/></clipPath><path class="l f" d="M40.0 196.0 C140.0 192.0 240.0 196.0 328.0 203.0 C346.0 204.0 352.0 200.0 360.0 193.0 C372.0 180.0 398.0 180.0 403.0 190.0 C407.0 199.0 396.0 205.0 386.0 208.0 C412.0 207.0 440.0 212.0 438.0 225.0 C436.0 236.0 424.0 238.0 420.0 239.0 C408.0 249.0 358.0 249.0 328.0 245.0 C240.0 253.0 140.0 255.0 40.0 250.0 Z" style="fill:#eeb084"/><path clip-path="url(#kl40_250_100)" d="M40.0 236.0C140.0 238.0 240.0 236.0 330.0 230.0C370.0 234.0 410.0 234.0 450.0 230.0V270H40Z" fill="#d98f60"/><path class="l" d="M40.0 196.0 C140.0 192.0 240.0 196.0 328.0 203.0 C346.0 204.0 352.0 200.0 360.0 193.0 C372.0 180.0 398.0 180.0 403.0 190.0 C407.0 199.0 396.0 205.0 386.0 208.0 C412.0 207.0 440.0 212.0 438.0 225.0 C436.0 236.0 424.0 238.0 420.0 239.0 C408.0 249.0 358.0 249.0 328.0 245.0 C240.0 253.0 140.0 255.0 40.0 250.0 Z"/><path class="ls" d="M436.0 225.0C424.0 227.0 410.0 227.0 400.0 226.0M386.0 208.0C378.0 210.0 370.0 210.0 364.0 209.0"/><path class="l f tasar" d="M-500 188.0H84.0Q94.0 223.0 84.0 258.0H-500Z" style="fill:#8fa1b3"/><g transform="rotate(-12 230 160)"><rect class="l f" x="230" y="160" width="33.6" height="33.6" rx="8" style="fill:#cdeefb"/><path class="beyaz" d="M237.2 177.6v-9.600000000000001h9.600000000000001"/></g><g transform="rotate(10 258.8 168.0)"><rect class="l f" x="260.4" y="166.4" width="33.6" height="33.6" rx="8" style="fill:#cdeefb"/><path class="beyaz" d="M267.6 184.0v-9.600000000000001h9.600000000000001"/></g><rect x="214" y="150" width="110" height="70" rx="8" fill="#fff" fill-opacity=".62" stroke="#14212b" stroke-width="5"/><path class="beyaz" d="M227.2 192.0l13.2 -21.0M240.4 199.0l17.6 -28.0"/><circle class="l f" cx="440" cy="60" r="40"/><line class="ls" x1="440.0" y1="28.799999999999997" x2="440.0" y2="24.0"/><line class="ls" x1="471.2" y1="60.0" x2="476.0" y2="60.0"/><line class="ls" x1="440.0" y1="91.2" x2="440.0" y2="96.0"/><line class="ls" x1="408.8" y1="60.0" x2="404.0" y2="60.0"/><line class="l" x1="440" y1="60" x2="440" y2="36.0"/><line x1="440" y1="60" x2="440" y2="100" stroke="#d31f35" stroke-width="5" stroke-linecap="round"/><circle cx="440" cy="60" r="5" fill="#14212b"/><text x="440" y="134" class="t" text-anchor="middle">en fazla 20 dk</text><text x="440" y="166" class="t" text-anchor="middle">2–3 saatte bir</text></g></svg>

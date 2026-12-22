@@ -94,3 +94,32 @@ def test_ikonu_olmayan_kart_listede_false(tmp_path, monkeypatch):
     _cizimsiz_kart(tmp_path, monkeypatch)
     kartlar = istemci.get("/api/kartlar", params={"kategori": "ilk_yardim"}).json()
     assert [k["ikon"] for k in kartlar] == [False]
+
+
+def test_ilk_yardim_kartlari_kime_alanini_tasiyor():
+    kartlar = istemci.get("/api/kartlar", params={"kategori": "ilk_yardim"}).json()
+    assert kartlar
+    assert all(k["kime"] in ("kendine", "baskasina") for k in kartlar)
+
+
+def test_kime_suzgeci():
+    baskasina = {k["ad"] for k in istemci.get(
+        "/api/kartlar", params={"kategori": "ilk_yardim", "kime": "baskasina"}).json()}
+    assert {"ciddi-kanama", "cpr-yetiskin"} <= baskasina
+    kendine = istemci.get("/api/kartlar", params={"kategori": "ilk_yardim", "kime": "kendine"}).json()
+    assert all(k["kime"] == "kendine" for k in kendine)
+    assert "ciddi-kanama-kendine" in {k["ad"] for k in kendine}
+    assert not baskasina & {k["ad"] for k in kendine}
+
+
+def test_gecersiz_kime_400():
+    assert istemci.get("/api/kartlar", params={"kime": "herkese"}).status_code == 400
+
+
+def test_ilk_yardim_kartlarinda_sekme_yok():
+    """Kendine ve başkasına ayrı kartlar: kart içinde sekme bölümü kalmamalı."""
+    for k in istemci.get("/api/kartlar", params={"kategori": "ilk_yardim"}).json():
+        j = istemci.get(f"/api/kartlar/ilk_yardim/{k['ad']}").json()
+        assert "sekmeler" not in j, k["ad"]
+        basliklar = {s.strip() for s in j["govde"].split("\n") if s.startswith("## ")}
+        assert not basliklar & {"## Kendine", "## Başkasına"}, k["ad"]

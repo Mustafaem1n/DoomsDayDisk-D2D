@@ -2,6 +2,7 @@
 id: ilk_yardim/cpr-cocuk-bebek
 baslik: Kalp masajı (CPR) — çocuk ve bebek
 kategori: ilk_yardim
+kime: baskasina
 hayati: true
 anahtar_kelimeler: [cpr, kalp masajı, çocuk, bebek, nefes yok, kalp durması, temel yaşam desteği, suni solunum, şok cihazı]
 es_anlamlilar: [bebek nefes almıyor, çocuk nefes almıyor, bebek uyanmıyor, çocuk bayıldı uyanmıyor, bebeğe kalp masajı, çocuğa kalp masajı, bebeğin kalbi durdu, bebek morardı, çocuk cevap vermiyor, bebeğe suni teneffüs, bebek kalp masajı nasıl yapılır]
@@ -72,7 +73,7 @@ KONTROLCÜ İÇİN, KAYNAKLAR ARASINDAKİ FARKLAR (ekip kararı: kaçınılmaz f
   e) Derinlik: MEB çocukta 5 cm, bebekte 4 cm (ikisi de göğüs yüksekliğinin üçte biri); RCUK/ERC en az göğsün üçte biri, hiçbir yaşta 6 cm'yi aşmadan. Kartta üçte bir + MEB'in cm değerleri.
   f) Yaş sınırı: MEB çocuk 1–8, bebek 0–12 ay. RCUK/ERC: kurtarıcı kişiyi yetişkin sayıyorsa yetişkin algoritması, değilse çocuk algoritması; ergende yetişkin derinliği. Kartta MEB yaşları + MEB'in "yetişkin görünümündeyse iki elle" notu ve uyarıda "iri görünüyorsa yetişkin kartı".
   g) Oranda fark yok: ikisinde de eğitimsiz kurtarıcı için 30:2 (ERC'de 15:2 yalnızca çocuk TYD eğitimi alanlar için).
-  h) Kendine / Başkasına sekmeleri bu kartta yok: CPR kişinin kendine uygulanamaz.
+  h) Bu kartın yalnızca "başkasına" hâli var: CPR kişinin kendine uygulanamaz.
 - Uyarı: MEB (2 nefes, 30:2; yetişkin görünümündeki çocukta yetişkin gibi iki elle bası), RCUK/ERC (kurtarıcı kişiyi yetişkin sayıyorsa yetişkin algoritması).
 - Hemen yap 1: MEB. 2: MEB (çocukta omuzlara dokunup sorulur; bebekte alkış gibi sesli uyaran), RCUK/ERC (sözlü ve dokunsal uyaran; acı verici uyaran kullanma). 3: MEB (yüksek sesle yardım çağrılır, 112 aratılır, şok cihazı istenir), RCUK/ERC (ikinci kurtarıcı arar ve OED getirir). 4: MEB (sert zemine sırt üstü; ağız içi gözle kontrol, görünen cisim çıkarılır; baş geri-çene yukarı; 10 saniye bak-dinle-hisset), RCUK/ERC (en fazla 10 saniye). 5: MEB (göğsü yükseltecek kadar, her biri 1 saniye, 2 nefes), RCUK/ERC (yaklaşık 1 saniye, göğüs görünür şekilde kalkacak kadar). 6: MEB (göğüs kemiğinin alt yarısı; üçte bir), RCUK/ERC (her yaşta göğüs kemiğinin alt yarısı; üçte bir; 100–120). 7: MEB (30:2; yaşamsal refleks ya da tıbbi yardım gelene kadar kesintisiz; yalnızsa 5 tur sonra kendisi arar).
 - Çocukta 1–3: MEB (burun alındaki elin parmaklarıyla kapatılır; ağız içine alınır; tek elin topuğu; parmaklar göğse değmez; dirsek bükülmez; yetişkin görünümündeyse iki el; 5 cm).

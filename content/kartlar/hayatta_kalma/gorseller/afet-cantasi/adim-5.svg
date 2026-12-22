@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 384" role="img" aria-label="Düdük, çakı, makas, kâğıt, kalem, koli bandı"><title>Düdük, çakı, makas, kâğıt, kalem, koli bandı</title><style>
-.l{stroke:#e9f3ff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.ls{stroke:#e9f3ff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.k{stroke:#9cc9ff;stroke-width:2;fill:none;stroke-dasharray:7 7}
-.f{fill:#0f3d6e}
-.t{fill:#e9f3ff;font:700 19px system-ui,-apple-system,sans-serif;letter-spacing:.04em}
-.tb{fill:#e9f3ff;font:800 30px system-ui,-apple-system,sans-serif}
-.ts{fill:#bcd9ff;font:500 16px system-ui,-apple-system,sans-serif}
-.a{fill:#ffb347;stroke:#ffd27a;stroke-width:2}
-.su{stroke:#7fd3ff;stroke-width:3.5;fill:none;stroke-linecap:round}
-.suf{fill:#7fd3ff;fill-opacity:.3}
-.y{stroke:#ff5a52;stroke-width:10;fill:none;stroke-linecap:round}
-.ok{stroke:#5fe08a;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.no{fill:#0f3d6e;stroke:#e9f3ff;stroke-width:2}
-.nt{fill:#e9f3ff;font:800 18px system-ui,-apple-system,sans-serif}
-.dm{fill:#d7e3ef;fill-opacity:.55}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Düdük, çakı, makas, kâğıt, kalem, koli bandı"><title>Düdük, çakı, makas, kâğıt, kalem, koli bandı</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
-<pattern id="iz" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)"/></pattern>
-<pattern id="iz5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="rgba(255,255,255,.13)"/></pattern>
-<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e9f3ff"/></marker>
-</defs><rect width="600" height="384" fill="#0f3d6e"/><rect width="600" height="384" fill="url(#iz)"/><rect width="600" height="384" fill="url(#iz5)"/><path class="l f" d="M75.0 73.0 H129.0 A26 26 0 1 1 129.0 109.0 H75.0 Z"/><circle class="ls" cx="141.6" cy="101.8" r="7.2"/><rect class="ls" x="85.8" y="73.0" width="12.6" height="9.0" rx="0"/><path class="l f" d="M260 70 L400 70 L420 90 L260 90 Z"/><rect class="l f" x="240" y="90" width="80" height="22" rx="8"/><circle class="l" cx="470" cy="90" r="18"/><circle class="l" cx="520" cy="90" r="18"/><line class="l" x1="480" y1="105" x2="560" y2="190"/><line class="l" x1="510" y1="105" x2="440" y2="190"/><rect class="l f" x="70" y="210" width="120" height="80" rx="4"/><line class="l" x1="240" y1="260" x2="380" y2="200"/><circle class="l" cx="470" cy="250" r="40"/><circle class="ls" cx="470" cy="250" r="18"/><text x="100" y="150" class="ts" text-anchor="middle">düdük</text><text x="330" y="140" class="ts" text-anchor="middle">çakı</text><text x="500" y="220" class="ts" text-anchor="middle">makas</text><text x="130" y="320" class="ts" text-anchor="middle">kâğıt</text><text x="310" y="300" class="ts" text-anchor="middle">kalem</text><text x="470" y="320" class="ts" text-anchor="middle">koli bandı</text><line x1="0" y1="342" x2="600" y2="342" stroke="#9cc9ff" stroke-width="1.5"/><rect x="437.2" y="348" width="148.8" height="30" class="f" stroke="#9cc9ff" stroke-width="1.5"/><text x="449.2" y="369" class="ts">ADIM 5 · ARAÇ</text></svg>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#cdebdf"/><circle cx="300" cy="210" r="190" fill="#a9dbc8"/><g class="sahne" transform="translate(26.7 29.0) scale(0.91)"><rect class="l f" x="0.0" y="0.0" width="190.7" height="193.0" rx="20"/><g transform="translate(95.3 80.5) scale(1.22)"><path class="l f" d="M-49.00000000000001 -27.0 H17.0 A28.6 28.6 0 1 1 17.0 30.200000000000003 C-5.0 30.200000000000003 -11.600000000000001 12.600000000000001 -13.8 3.8 H-49.00000000000001 Z" style="fill:#ff7a1a"/><circle class="l f" cx="19.200000000000003" cy="1.5999999999999996" r="9.9" style="fill:#14212b"/><rect class="" x="-31.400000000000006" y="-27.0" width="17.6" height="9.9" rx="0" style="fill:#14212b"/></g><text x="95.3" y="177.0" class="ts" text-anchor="middle">düdük</text><rect class="l f" x="204.7" y="0.0" width="190.7" height="193.0" rx="20"/><g transform="translate(300.0 80.5) scale(1.22)"><path class="l f" d="M-10 -4L-2 -30Q36 -46 60 -22L4 6Z" style="fill:#cfd8dc"/><rect class="l f" x="-62" y="-6" width="76" height="28" rx="13" style="fill:#d31f35"/><path d="M-34 0V16M-42 8H-26" stroke="#fff" stroke-width="5"/></g><text x="300.0" y="177.0" class="ts" text-anchor="middle">çakı</text><rect class="l f" x="409.3" y="0.0" width="190.7" height="193.0" rx="20"/><g transform="translate(504.7 80.5) scale(1.22)"><path d="M-20.0 18.0L34.0 -48.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="15.4"/><path d="M-20.0 18.0L34.0 -48.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#cfd8dc" stroke-width="9.0"/><path d="M20.0 18.0L-34.0 -48.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="15.4"/><path d="M20.0 18.0L-34.0 -48.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#cfd8dc" stroke-width="9.0"/><circle cx="-26" cy="34" r="15" fill="none" stroke="#14212b" stroke-width="17"/><circle cx="-26" cy="34" r="15" fill="none" stroke="#d31f35" stroke-width="8"/><circle cx="26" cy="34" r="15" fill="none" stroke="#14212b" stroke-width="17"/><circle cx="26" cy="34" r="15" fill="none" stroke="#d31f35" stroke-width="8"/><circle class="" cx="0" cy="-6" r="5" style="fill:#14212b"/></g><text x="504.7" y="177.0" class="ts" text-anchor="middle">makas</text><rect class="l f" x="0.0" y="207.0" width="190.7" height="193.0" rx="20"/><g transform="translate(95.3 287.5) scale(1.22)"><rect class="l f" x="-38" y="-50" width="76" height="100" rx="6"/><line class="ls" x1="-24" y1="-28" x2="24" y2="-28"/><line class="ls" x1="-24" y1="-10" x2="24" y2="-10"/><line class="ls" x1="-24" y1="8" x2="24" y2="8"/><line class="ls" x1="-24" y1="26" x2="24" y2="26"/></g><text x="95.3" y="384.0" class="ts" text-anchor="middle">kâğıt</text><rect class="l f" x="204.7" y="207.0" width="190.7" height="193.0" rx="20"/><g transform="translate(300.0 287.5) scale(1.22)"><g transform="rotate(-38)"><path class="l f" d="M46 -10L68 0L46 10Z" style="fill:#ffe2b8"/><rect class="l f" x="-52" y="-10" width="98" height="20" rx="3" style="fill:#ffb703"/><rect class="l f" x="-64" y="-10" width="16" height="20" rx="4" style="fill:#ff9fb8"/></g></g><text x="300.0" y="384.0" class="ts" text-anchor="middle">kalem</text><rect class="l f" x="409.3" y="207.0" width="190.7" height="193.0" rx="20"/><g transform="translate(504.7 287.5) scale(1.22)"><path class="l f" d="M18 -6 L78 20 L70 42 L8 20Z" style="fill:#9aa7b0"/><circle class="l f" cx="-18" cy="0" r="42" style="fill:#9aa7b0"/><circle class="l f" cx="-18" cy="0" r="21.0" style="fill:#e8d3b0"/></g><text x="504.7" y="384.0" class="ts" text-anchor="middle">koli bandı</text></g></svg>

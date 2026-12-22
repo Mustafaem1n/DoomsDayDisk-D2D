@@ -2,10 +2,10 @@
 id: ilk_yardim/kirik-cikik
 baslik: Kırık ve çıkık
 kategori: ilk_yardim
+kime: baskasina
 hayati: false
 anahtar_kelimeler: [kırık, çıkık, kemik kırığı, açık kırık, tespit, atel, kol askısı, omuz çıkığı, bacak kırığı, kol kırığı]
 es_anlamlilar: [kolu kırıldı, bacağı kırıldı, kemiği kırıldı, kemik dışarı çıktı, omzu çıktı, kolu çıktı, eklem çıktı, bileği kırıldı, parmağı kırıldı, kolunu oynatamıyor, bacağına basamıyor, kolu eğri duruyor, atel nasıl yapılır, kol askısı nasıl yapılır, sargı bezi askı]
-sekmeler: [kendine, baskasina]
 kaynaklar:
   - ad: "MEB İlk Yardım (Sağlık Bakanlığı İlk Yardım Uygulamaları Beceri Rehberi ve İlk Yardım Eğitim Kitabı, 2025, kapsamında), Kırık, Çıkık ve Burkulmalar"
     url: "https://ilkyardim.meb.gov.tr/ilk-yardim-uygulamalari/kirik-cikik-ve-burkulmalar/"
@@ -60,14 +60,7 @@ surum: 1
 - Ağızdan yiyecek içecek verme.
 - Buzu beze sarıp en fazla 20 dakika tut, 112'yi ara.
 
-## Kendine
-- Kolunsa havlu ya da tişörtle askı yap, o kolu kullanma.
-- Bacağınsa üstüne basma, yük verme.
-- Yüzüğünü, saatini hemen çıkar.
-- Yiyip içme; ameliyat gerekebilir.
-- Kendin araç kullanma; birinden götürmesini iste ya da 112'yi ara.
-
-## Başkasına
+## Yardım ederken
 - Küçük çocuk kolunu ya da bacağını oynatmıyor, üstüne basmıyorsa kırık varmış gibi davran.
 - Kalça, leğen kemiği ya da uyluk yaralısını ancak tehlike varsa taşı; tek başınaysan giysisinden (omuzlarından ya da kemerinden) tutup sürükle.
 - Boyun ya da sırt yaralanması olabilirse hiç kıpırdatma.
@@ -108,8 +101,8 @@ KONTROLCÜ İÇİN, KAYNAKLAR ARASINDAKİ FARKLAR:
 - Kol askısı 1–4: MEB (üçgen sargı, eşarp, kravat vb.; koltuk altına yumuşak malzeme; üçgenin tepesi dirsek tarafına, tabanı gövdeyle aynı hizada; el dirsek hizasında bükülü göğsün alt kısmında; iki uç boyuna düğümlenir; parmaklar görünür; kol geniş bandajla gövdeye sabitlenir), NHS (havluyla askı).
 - Bacakta 1–5: MEB uyluk ve kaval kemiği tespiti (bacaklar arasına dolgu; bilekler sekiz şeklinde; şeritler kımıldatmadan doğal boşluklardan, bel, diz ve bilek arkasından geçirilir; dolgulu sert malzeme koltuk altından ayağa; ayaklardan yukarı bağlanır; düğümler tespit malzemesinin üstüne, aynı tarafa; sert malzeme yoksa sağlam bacak destek olur; bilek ve ayak tespitinde ayakkabı çıkarılmadan bağları çözülür), NHS (bacağın çevresine giysi ya da battaniyeyle destek).
 - Çıkıkta: MEB (bulunduğu şekilde tespit; yerine oturtulmaz; ağızdan hiçbir şey verilmez; 20 dakikayı aşmayan buz; 112), MedlinePlus Dislocation (bulunduğu konumda atel ya da askı; yerine takmaya çalışma; ağızdan bir şey verme), NHS Dislocated shoulder (kolu askıya al ya da havluyla destekle; üst kolu oynatma).
-- Kendine: NHS (havluyla askı; kolu kullanma; bacağa yük verme; yüzük ve saat çıkar; ameliyat gerekebileceği için yiyip içme; acile kendin araç kullanarak gitme).
-- Başkasına: MedlinePlus Broken bone (küçük çocuk kolunu ya da bacağını kullanmıyorsa kırık say; kalça, leğen, uyluk yaralısını zorunlu değilse taşıma, gerekirse gömleğin omuzlarından, kemerden ya da paçadan çekerek güvenli yere sürükle; omurga yaralanması şüphesinde kıpırdatma).
+- Kendine: bu bölüm "kirik-cikik-kendine.md" kartına taşındı.
+- Yardım ederken: MedlinePlus Broken bone (küçük çocuk kolunu ya da bacağını kullanmıyorsa kırık say; kalça, leğen, uyluk yaralısını zorunlu değilse taşıma, gerekirse gömleğin omuzlarından, kemerden ya da paçadan çekerek güvenli yere sürükle; omurga yaralanması şüphesinde kıpırdatma).
 - Yapma: MEB (düzeltilmez, yerine oturtulmaz; fazla sıkılmaz; ağızdan bir şey verilmez), MedlinePlus (kemiğin hareketini test etme; yaraya üfleme, kurcalama; buzu doğrudan deriye koyma), NHS (yiyip içme).
 - Ne zaman yardım çağır: MedlinePlus (kemik deriden çıkmış; ciddi kanama; yaralı eklemin altı solgun, soğuk, nemli ya da mavi; baş, boyun, sırt, kalça, leğen, uyluk; bilinç kaybı; olay yerinde tam sabitleyemiyorsan), NHS kırık bacak (bükük ya da dönük bacak; soğuk terli deri; hızlı ya da zayıf nabız; hızlı yüzeysel nefes; solgun ya da morumsu deri), MEB (112).
 British Red Cross kırık sayfası 404 verdi; RCUK/ERC 2025 ilk yardım sayfasında kırık bölümü yok. -->

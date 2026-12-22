@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Üstü tutuşan kişi koşmaz; yere yatıp yuvarlanır, yüzünü elleriyle kapatır"><title>Üstü tutuşan kişi koşmaz; yere yatıp yuvarlanır, yüzünü elleriyle kapatır</title><style>
+.l{stroke:#14212b;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ls{stroke:#14212b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k{stroke:#14212b;stroke-width:4;fill:none;stroke-dasharray:10 9;stroke-linecap:round;opacity:.6}
+.kesik{stroke:#14212b;stroke-width:4;stroke-dasharray:9 8}
+.ayrac{stroke:#14212b;stroke-width:5}
+.olcu{stroke:#14212b;stroke-width:6;stroke-linecap:round}
+.f{fill:#fff}
+text{paint-order:stroke;stroke:#fff;stroke-width:6;stroke-linejoin:round}
+.t{fill:#14212b;font:800 25px system-ui,-apple-system,sans-serif}
+.tb{fill:#14212b;font:900 40px system-ui,-apple-system,sans-serif}
+.ts{fill:#14212b;font:700 22px system-ui,-apple-system,sans-serif}
+.nt{fill:#fff;stroke:none;font:900 23px system-ui,-apple-system,sans-serif}
+.no{fill:#14212b}
+.beyaz{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.catlak{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dil{stroke:#d31f35;stroke-width:4;fill:none;stroke-linecap:round}
+.su{stroke:#2a93cc;stroke-width:7;fill:none;stroke-linecap:round}
+.suf{fill:#4db5e8}
+.y{stroke:#d31f35;stroke-width:8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dm{fill:#8b949b;fill-opacity:.78}
+.gece{fill:#fff;stroke:none;font:800 26px system-ui,-apple-system,sans-serif}
+.ses{stroke:#1457d9;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 1.4s ease-out infinite}
+.sicak{stroke:#ff7a1a;stroke-width:8;fill:none;stroke-linecap:round;animation:nab 1.8s ease-out infinite}
+.duman{stroke:#fff;stroke-width:12;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.koku{stroke:#b07a00;stroke-width:9;fill:none;stroke-linecap:round;animation:nab 2.2s ease-out infinite}
+.titre{stroke:#1457d9;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:sars .25s linear infinite alternate}
+.titrek{animation:tit .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.kivil{animation:nab .7s steps(2) infinite}
+.aksu{animation:aksu .6s linear infinite}
+@keyframes nab{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes tit{to{transform:scale(1.06,.93)}}
+@keyframes sars{to{transform:translateX(4px)}}
+@keyframes aksu{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<marker id="ob" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round"/></marker>
+<marker id="ok" viewBox="0 0 40 40" refX="16" refY="20" markerUnits="userSpaceOnUse" markerWidth="46" markerHeight="46" orient="auto"><path d="M10 4L34 20L10 36Z" fill="#1457d9"/></marker>
+</defs><rect x="-600" width="1800" height="420" fill="#ffe0d6"/><circle cx="300" cy="210" r="190" fill="#ffc9ba"/><g class="sahne" transform="translate(-101.6 -86.4) scale(1.562)"><g class="tasar"><rect x="-500" y="290" width="1600" height="600" fill="#f3ab98"/><path class="l" d="M-500 290H1100"/></g><path d="M284.8 269.1L414.0 274.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="33.7"/><path d="M284.8 269.1L414.0 274.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3d5266" stroke-width="24.7"/><path d="M417.8 274.8L421.6 255.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="24.2"/><path d="M417.8 274.8L421.6 255.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="15.2"/><path d="M159.4 265.3L277.2 267.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="47.0"/><path d="M159.4 265.3L277.2 267.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8fa1b3" stroke-width="38.0"/><path d="M167.0 267.2L254.4 274.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#14212b" stroke-width="22.3"/><path d="M167.0 267.2L254.4 274.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#eeb084" stroke-width="13.3"/><g transform="translate(110.0 259.6) rotate(-90)"><circle r="26.6" fill="#eeb084" stroke="#14212b" stroke-width="6.0"/><path d="M8.0 -26.1C-13.3 -33.2 -31.9 -13.3 -26.6 5.3C-25.3 13.3 -21.3 17.3 -16.0 21.3C-16.5 8.0 -13.3 2.7 -8.0 -2.7C-6.6 -12.0 10.6 -9.3 19.2 -19.2C16.5 -23.4 12.0 -25.3 8.0 -26.1Z" fill="#4a2c1c" stroke="#14212b" stroke-width="3.2" stroke-linejoin="round"/><path d="M13.3 -2.1v6.4M16.5 13.3h5.3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#14212b" stroke-width="4.0"/></g><g transform="translate(330 270) scale(0.7)"><g class="titrek"><path d="M0 0C-32 -5 -36 -36 -12 -66C-8 -50 4 -48 3 -78C34 -52 36 -8 0 0Z" fill="#ff7a1a" stroke="#14212b" stroke-width="8.6" stroke-linejoin="round"/><path d="M0 -5C-15 -8 -15 -24 -2 -40C13 -26 15 -9 0 -5Z" fill="#ffd23f"/></g></g><g transform="translate(380 276) scale(0.5)"><g class="titrek"><path d="M0 0C-32 -5 -36 -36 -12 -66C-8 -50 4 -48 3 -78C34 -52 36 -8 0 0Z" fill="#ff7a1a" stroke="#14212b" stroke-width="10.0" stroke-linejoin="round"/><path d="M0 -5C-15 -8 -15 -24 -2 -40C13 -26 15 -9 0 -5Z" fill="#ffd23f"/></g></g><path d="M200 120 Q270 70 340 120" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" marker-end="url(#ob)"/><path d="M200 120 Q270 70 340 120" fill="none" stroke="#1457d9" stroke-width="13" stroke-linecap="round" marker-end="url(#ok)"/><path d="M340 160 Q270 200 200 160" fill="none" stroke="#fff" stroke-width="19" stroke-linecap="round" marker-end="url(#ob)"/><path d="M340 160 Q270 200 200 160" fill="none" stroke="#1457d9" stroke-width="10" stroke-linecap="round" marker-end="url(#ok)"/></g></svg>

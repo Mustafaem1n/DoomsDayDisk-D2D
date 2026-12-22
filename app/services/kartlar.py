@@ -1,6 +1,7 @@
 """Kart servisi: content/kartlar/<kategori>/<ad>.md dosyalarını API olarak sunar.
 
   GET /api/kartlar?kategori=hayatta_kalma  -> kart listesi (ikon: liste karosunun çizimi var mı)
+  GET /api/kartlar?kategori=ilk_yardim&kime=kendine -> yalnızca kendine uygulanan ilk yardım kartları
   GET /api/kartlar/{kategori}/{ad}         -> tek kart (başlık alanları + Markdown gövde + çizim listesi)
   GET /api/kartlar/{kategori}/{ad}/gorsel/{anahtar}.svg -> kartın çizimi
 
@@ -22,6 +23,7 @@ from fastapi.responses import FileResponse
 router = APIRouter(tags=["kartlar"])
 
 KATEGORILER = {"ilk_yardim", "hayatta_kalma", "tamir"}
+KIMLER = {"kendine", "baskasina"}   # ilk yardım kartı kime uygulanır (YAML: kime)
 AD_KURALI = re.compile(r"^[a-z0-9-]+$")
 
 
@@ -52,10 +54,14 @@ def tum_kartlar() -> list:
 
 
 @router.get("")
-def listele(kategori: Optional[str] = None):
+def listele(kategori: Optional[str] = None, kime: Optional[str] = None):
+    if kime is not None and kime not in KIMLER:
+        raise HTTPException(400, "kime: kendine ya da baskasina olmalı")
     sonuc = []
     for k in tum_kartlar():
         if kategori and k.get("kategori") != kategori:
+            continue
+        if kime and k.get("kime") != kime:
             continue
         kat, ad = k["id"].split("/", 1)
         sonuc.append({
@@ -64,6 +70,7 @@ def listele(kategori: Optional[str] = None):
             "baslik": k["baslik"],
             "durum": k.get("durum", "taslak"),
             "hayati": bool(k.get("hayati")),
+            "kime": k.get("kime"),
             "ikon": (_kok() / kat / "gorseller" / ad / "ikon.svg").is_file(),
         })
     return sonuc
