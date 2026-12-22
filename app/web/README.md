@@ -7,7 +7,7 @@ Tek web uygulaması, iki görünüm:
 | Klasör | Adres | Kim kullanır | Kural |
 |---|---|---|---|
 | `basit/` | `/basit/` | Cihazın kendi ekranı (7" dokunmatik, 720×1280 dikey) | 6 büyük kutucuk, her karta **en fazla 3 dokunuş**, büyük yazı, yüksek kontrast |
-| `tam/` | `/` | Wi-Fi'ye bağlanan telefon | Arama kutusu, harita, asistan sohbeti, Hayattayım |
+| `tam/` | `/` | Wi-Fi'ye bağlanan telefon | "Ne oldu?" araması ve kartlar hazır; harita, asistan sohbeti, Hayattayım sonraki aşamalarda |
 
 ## Nasıl denenir
 
@@ -23,13 +23,22 @@ Tek web uygulaması, iki görünüm:
 - "Sonraki" düğmesinde sıradaki adımın adı yazar; ilerleme çubuğu bölümlere göre öbeklenir.
 - Kaynaklar tek satırdır, dokununca tamamı açılır. TASLAK uyarısı ve "Kontrol eden" her zaman görünür.
 
+## Tam mod (telefon)
+
+- Tek dosya: `tam/index.html`. Ana sayfa (arama + üç bölüm), liste ve kart ekranı; adresler dosyanın içinde yazılı.
+- Kart basit moddaki gibi adım adımdır. Altta her zaman 112, önceki ve sıradaki adımın adı durur.
+- Uzun metinde `sigdir()` önce yazıyı ve çizimi küçültür; yine sığmazsa ekran kaydırılır ve aşağı ok çıkar.
+- Kısa ekranda (≤ 650 px) bölüm düğmeleri gizlenir, ilerleme çubuğu kalır.
+- Kaynaklar ve kontrol eden "i" düğmesindedir; TASLAK uyarısı ve teşhis notu her adımda görünür.
+- Kart gövdesini bölme kuralı (`ekranlariKur`, `slug`, `fiilAyir`) iki modda da vardır: birini değiştirirseniz diğerini de değiştirin.
+
 ## Yapılacaklar
 
 ### Aşama 1
 - [x] Basit mod iskeleti: 6 kutucuk, durum çubuğu, sahte tuş kısayolları, kablo çekildi uyarısı
-- [ ] Kutucuklardan kart listelerine ve karta geçiş (≤ 3 dokunuş)
-- [ ] Kart görünümü: uyarı kutusu, adımlar, "Kendine uygulanır / Başkasına uygulanır" etiketi (ana sayfada İlk yardım: Kendime | Başkasına), kaynak, kontrol eden
-- [ ] Tam mod: arama kutusu → `/api/arama` sonuçları
+- [x] Kutucuklardan kart listelerine ve karta geçiş (≤ 3 dokunuş)
+- [x] Kart görünümü: uyarı kutusu, adımlar, "Kendine uygulanır / Başkasına uygulanır" etiketi (ana sayfada İlk yardım: Kendime | Başkasına), kaynak, kontrol eden
+- [x] Tam mod: arama kutusu → `/api/arama` sonuçları, listeler ve adım adım kart
 - [ ] Telefonla bağlantı testi (etkin nokta üzerinden `http://<ip>`)
 
 ### Aşama 2

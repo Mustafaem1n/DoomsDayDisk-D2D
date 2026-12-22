@@ -74,9 +74,10 @@ def sim_tus(tus: str, uzun: bool = False):
 
 
 # ------------------------------------------------------------------ Servisler
-from app.services import kartlar  # noqa: E402
+from app.services import arama, kartlar  # noqa: E402
 
 app.include_router(kartlar.router, prefix="/api/kartlar")
+app.include_router(arama.router, prefix="/api/arama")
 
 
 # ------------------------------------------------------------------ Arayüz
